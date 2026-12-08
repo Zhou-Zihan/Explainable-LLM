@@ -1,0 +1,59 @@
+{
+  "judges": {
+    "A": "anthropic/claude-opus-5.5",
+    "B": "google/gemini-3.1-pro-preview"
+  },
+  "responses": 30,
+  "element.supported": {
+    "n": 215,
+    "percent_agreement": 0.9953488372093023,
+    "cohen_kappa": 0.976113765137207,
+    "gwet_ac1": 0.9942242340394094
+  },
+  "element.category_correct": {
+    "n": 215,
+    "percent_agreement": 0.9906976744186047,
+    "cohen_kappa": 0.7455621301775158,
+    "gwet_ac1": 0.9903451063160967
+  },
+  "tuple.link_asserted": {
+    "n": 59,
+    "percent_agreement": 0.9830508474576272,
+    "cohen_kappa": 0.960640426951301,
+    "gwet_ac1": 0.9702395964691047
+  },
+  "coverage.main_diagnosis": {
+    "n": 30,
+    "percent_agreement": 0.9333333333333333,
+    "cohen_kappa": 0.0,
+    "gwet_ac1": 0.9318697956093869
+  },
+  "coverage.final_answer": {
+    "n": 30,
+    "percent_agreement": 1.0,
+    "cohen_kappa": 1.0,
+    "gwet_ac1": 1.0
+  },
+  "coverage.management": {
+    "n": 30,
+    "percent_agreement": 0.9666666666666667,
+    "cohen_kappa": 0.9386503067484663,
+    "gwet_ac1": 0.9593036400633055
+  },
+  "coverage.complications": {
+    "n": 30,
+    "percent_agreement": 0.7666666666666667,
+    "cohen_kappa": 0.6832579185520363,
+    "gwet_ac1": 0.6930572472594397
+  },
+  "coverage.key_findings": {
+    "n": 30,
+    "percent_agreement": 0.8333333333333334,
+    "cohen_kappa": 0.24623115577889476,
+    "gwet_ac1": 0.8208242086402547
+  },
+  "disputed_items": 19,
+  "tuples_total": 59,
+  "tuples_fully_agreed": 55,
+  "spot_check": 11
+}

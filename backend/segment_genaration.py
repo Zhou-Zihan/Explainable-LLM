@@ -5,9 +5,11 @@ from prompt_library import zero_shot_dialogue_generation_prompt
 # input - database/usmle2022.json
 # output -
 
-ORGANIZATION =  "org-icQvaPmup2kmIfTdyeCk6pNi"
-API_BASE = "https://api.jarvis73.com/v1"
-API_KEY = "sk-REDACTED"
+import os
+# API credentials are read from the environment (see the repository-level .env, which is gitignored).
+ORGANIZATION = os.environ.get("OPENAI_ORGANIZATION")
+API_BASE = os.environ.get("OPENAI_BASE_URL", "https://api.zjuqx.cn/v1")
+API_KEY = os.environ["OPENAI_API_KEY"]
 
 def read_json(filename):
     with open(filename, 'r', encoding='utf-8') as f:

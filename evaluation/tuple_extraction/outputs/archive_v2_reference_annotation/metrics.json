@@ -1,0 +1,426 @@
+{
+  "agreement_between_llm_annotators": {
+    "entity_category_kappa": 0.9830827067669176,
+    "entities_matched_by_text": 297,
+    "entity_type_conflicts": 3,
+    "entity_f1_type_sensitive": 0.7798408488063661,
+    "tuple_f1": 0.49572649572649574,
+    "tuples_A": 125,
+    "tuples_B": 109,
+    "tuples_agreed": 58,
+    "tuples_to_review": 118
+  },
+  "extraction": {
+    "agreed": {
+      "entity": {
+        "Symptom": {
+          "precision": 0.5777777777777777,
+          "recall": 0.3151515151515151,
+          "f1": 0.4078431372549019,
+          "tp": 52,
+          "n_pred": 90,
+          "n_gold": 165
+        },
+        "Diagnosis": {
+          "precision": 0.5294117647058824,
+          "recall": 0.4186046511627907,
+          "f1": 0.4675324675324676,
+          "tp": 18,
+          "n_pred": 34,
+          "n_gold": 43
+        },
+        "Complication": {
+          "precision": 0.15,
+          "recall": 0.2,
+          "f1": 0.17142857142857143,
+          "tp": 3,
+          "n_pred": 20,
+          "n_gold": 15
+        },
+        "Treatment-Medication": {
+          "precision": 0.29411764705882354,
+          "recall": 0.8333333333333334,
+          "f1": 0.4347826086956522,
+          "tp": 5,
+          "n_pred": 17,
+          "n_gold": 6
+        },
+        "Treatment-Examination": {
+          "precision": 0.35,
+          "recall": 0.875,
+          "f1": 0.4999999999999999,
+          "tp": 7,
+          "n_pred": 20,
+          "n_gold": 8
+        },
+        "Treatment-Other": {
+          "precision": 0.42857142857142855,
+          "recall": 0.5,
+          "f1": 0.4615384615384615,
+          "tp": 3,
+          "n_pred": 7,
+          "n_gold": 6
+        },
+        "micro": {
+          "precision": 0.46808510638297873,
+          "recall": 0.36213991769547327,
+          "f1": 0.4083526682134571,
+          "tp": 88,
+          "n_pred": 188,
+          "n_gold": 243
+        }
+      },
+      "relation": {
+        "Symptom->Diagnosis": {
+          "precision": 0.34782608695652173,
+          "recall": 0.16842105263157894,
+          "f1": 0.22695035460992907,
+          "tp": 32,
+          "n_pred": 92,
+          "n_gold": 190
+        },
+        "Diagnosis->Complication": {
+          "precision": 0.15,
+          "recall": 0.2,
+          "f1": 0.17142857142857143,
+          "tp": 3,
+          "n_pred": 20,
+          "n_gold": 15
+        },
+        "Diagnosis->Treatment-Medication": {
+          "precision": 0.29411764705882354,
+          "recall": 0.8333333333333334,
+          "f1": 0.4347826086956522,
+          "tp": 5,
+          "n_pred": 17,
+          "n_gold": 6
+        },
+        "Diagnosis->Treatment-Examination": {
+          "precision": 0.19047619047619047,
+          "recall": 0.4,
+          "f1": 0.25806451612903225,
+          "tp": 4,
+          "n_pred": 21,
+          "n_gold": 10
+        },
+        "Diagnosis->Treatment-Other": {
+          "precision": 0.42857142857142855,
+          "recall": 0.42857142857142855,
+          "f1": 0.42857142857142855,
+          "tp": 3,
+          "n_pred": 7,
+          "n_gold": 7
+        },
+        "micro": {
+          "precision": 0.29936305732484075,
+          "recall": 0.20614035087719298,
+          "f1": 0.24415584415584415,
+          "tp": 47,
+          "n_pred": 157,
+          "n_gold": 228
+        }
+      },
+      "tuple": {
+        "T1": {
+          "precision": 0.3333333333333333,
+          "recall": 0.05,
+          "f1": 0.08695652173913045,
+          "tp": 1,
+          "n_pred": 3,
+          "n_gold": 20
+        },
+        "T2": {
+          "precision": 0.2,
+          "recall": 0.4,
+          "f1": 0.26666666666666666,
+          "tp": 2,
+          "n_pred": 10,
+          "n_gold": 5
+        },
+        "T3": {
+          "precision": 0.2857142857142857,
+          "recall": 0.3333333333333333,
+          "f1": 0.30769230769230765,
+          "tp": 2,
+          "n_pred": 7,
+          "n_gold": 6
+        },
+        "T4": {
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333,
+          "f1": 0.3333333333333333,
+          "tp": 3,
+          "n_pred": 9,
+          "n_gold": 9
+        },
+        "T5": {
+          "precision": 0.5,
+          "recall": 0.2857142857142857,
+          "f1": 0.36363636363636365,
+          "tp": 2,
+          "n_pred": 4,
+          "n_gold": 7
+        },
+        "T6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "n_pred": 6,
+          "n_gold": 10
+        },
+        "T7": {
+          "precision": 0.0,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "n_pred": 7,
+          "n_gold": 0
+        },
+        "T8": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "n_pred": 10,
+          "n_gold": 1
+        },
+        "T9": {
+          "precision": 0.0,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "n_pred": 3,
+          "n_gold": 0
+        },
+        "micro": {
+          "precision": 0.1694915254237288,
+          "recall": 0.1724137931034483,
+          "f1": 0.17094017094017094,
+          "tp": 10,
+          "n_pred": 59,
+          "n_gold": 58
+        }
+      }
+    },
+    "union": {
+      "entity": {
+        "Symptom": {
+          "precision": 0.7444444444444445,
+          "recall": 0.2637795275590551,
+          "f1": 0.38953488372093026,
+          "tp": 67,
+          "n_pred": 90,
+          "n_gold": 254
+        },
+        "Diagnosis": {
+          "precision": 0.7941176470588235,
+          "recall": 0.2727272727272727,
+          "f1": 0.4060150375939849,
+          "tp": 27,
+          "n_pred": 34,
+          "n_gold": 99
+        },
+        "Complication": {
+          "precision": 0.45,
+          "recall": 0.15789473684210525,
+          "f1": 0.23376623376623376,
+          "tp": 9,
+          "n_pred": 20,
+          "n_gold": 57
+        },
+        "Treatment-Medication": {
+          "precision": 0.4117647058823529,
+          "recall": 0.6363636363636364,
+          "f1": 0.5,
+          "tp": 7,
+          "n_pred": 17,
+          "n_gold": 11
+        },
+        "Treatment-Examination": {
+          "precision": 0.6,
+          "recall": 0.631578947368421,
+          "f1": 0.6153846153846154,
+          "tp": 12,
+          "n_pred": 20,
+          "n_gold": 19
+        },
+        "Treatment-Other": {
+          "precision": 0.5714285714285714,
+          "recall": 0.2857142857142857,
+          "f1": 0.38095238095238093,
+          "tp": 4,
+          "n_pred": 7,
+          "n_gold": 14
+        },
+        "micro": {
+          "precision": 0.6702127659574468,
+          "recall": 0.2775330396475771,
+          "f1": 0.3925233644859813,
+          "tp": 126,
+          "n_pred": 188,
+          "n_gold": 454
+        }
+      },
+      "relation": {
+        "Symptom->Diagnosis": {
+          "precision": 0.6195652173913043,
+          "recall": 0.15363881401617252,
+          "f1": 0.24622030237580994,
+          "tp": 57,
+          "n_pred": 92,
+          "n_gold": 371
+        },
+        "Diagnosis->Complication": {
+          "precision": 0.35,
+          "recall": 0.109375,
+          "f1": 0.16666666666666666,
+          "tp": 7,
+          "n_pred": 20,
+          "n_gold": 64
+        },
+        "Diagnosis->Treatment-Medication": {
+          "precision": 0.4117647058823529,
+          "recall": 0.5,
+          "f1": 0.45161290322580644,
+          "tp": 7,
+          "n_pred": 17,
+          "n_gold": 14
+        },
+        "Diagnosis->Treatment-Examination": {
+          "precision": 0.42857142857142855,
+          "recall": 0.2903225806451613,
+          "f1": 0.34615384615384615,
+          "tp": 9,
+          "n_pred": 21,
+          "n_gold": 31
+        },
+        "Diagnosis->Treatment-Other": {
+          "precision": 0.42857142857142855,
+          "recall": 0.16666666666666666,
+          "f1": 0.24,
+          "tp": 3,
+          "n_pred": 7,
+          "n_gold": 18
+        },
+        "micro": {
+          "precision": 0.5286624203821656,
+          "recall": 0.16666666666666666,
+          "f1": 0.2534351145038168,
+          "tp": 83,
+          "n_pred": 157,
+          "n_gold": 498
+        }
+      },
+      "tuple": {
+        "T1": {
+          "precision": 0.6666666666666666,
+          "recall": 0.04878048780487805,
+          "f1": 0.0909090909090909,
+          "tp": 2,
+          "n_pred": 3,
+          "n_gold": 41
+        },
+        "T2": {
+          "precision": 0.3,
+          "recall": 0.1111111111111111,
+          "f1": 0.16216216216216217,
+          "tp": 3,
+          "n_pred": 10,
+          "n_gold": 27
+        },
+        "T3": {
+          "precision": 0.42857142857142855,
+          "recall": 0.25,
+          "f1": 0.3157894736842105,
+          "tp": 3,
+          "n_pred": 7,
+          "n_gold": 12
+        },
+        "T4": {
+          "precision": 0.7777777777777778,
+          "recall": 0.2413793103448276,
+          "f1": 0.368421052631579,
+          "tp": 7,
+          "n_pred": 9,
+          "n_gold": 29
+        },
+        "T5": {
+          "precision": 0.5,
+          "recall": 0.14285714285714285,
+          "f1": 0.22222222222222224,
+          "tp": 2,
+          "n_pred": 4,
+          "n_gold": 14
+        },
+        "T6": {
+          "precision": 0.16666666666666666,
+          "recall": 0.023809523809523808,
+          "f1": 0.041666666666666664,
+          "tp": 1,
+          "n_pred": 6,
+          "n_gold": 42
+        },
+        "T7": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "n_pred": 7,
+          "n_gold": 3
+        },
+        "T8": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "n_pred": 10,
+          "n_gold": 4
+        },
+        "T9": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "n_pred": 3,
+          "n_gold": 4
+        },
+        "micro": {
+          "precision": 0.3050847457627119,
+          "recall": 0.10227272727272728,
+          "f1": 0.15319148936170213,
+          "tp": 18,
+          "n_pred": 59,
+          "n_gold": 176
+        }
+      }
+    }
+  },
+  "consistency": {
+    "runs_per_case": 5,
+    "cases": 30,
+    "entity_jaccard_fuzzy": {
+      "mean": 0.6672434188332022,
+      "sd": 0.21646111543034371
+    },
+    "tuple_jaccard_fuzzy": {
+      "mean": 0.4725793650793651,
+      "sd": 0.33755689917240084
+    },
+    "entity_jaccard_exact": {
+      "mean": 0.5901979717478943,
+      "sd": 0.21581636505873017
+    },
+    "tuple_jaccard_exact": {
+      "mean": 0.2575,
+      "sd": 0.2689829094116493
+    },
+    "mean_sd_of_tuple_count": 0.478578431088208
+  },
+  "human_review": {
+    "disputed_total": 118,
+    "disputed_decided": 0,
+    "spot_checked": 0,
+    "spot_check_accept_rate": null
+  }
+}

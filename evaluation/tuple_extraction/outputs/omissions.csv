@@ -1,0 +1,220 @@
+case_key,run,judge,omitted reasoning step
+0,0,A,exposure to a child with facial rash and fever (slapped cheek / fifth disease)
+0,0,A,timing of exposure aligns with symptom onset
+0,0,A,blanching erythematous papular rash suggests viral etiology
+0,0,A,"ruling out Lyme disease (no erythema migrans), Ehrlichia, adenovirus, coxsackievirus"
+0,0,B,exposure to a child with a facial rash and fever
+1,0,A,oral contraceptive use in a young woman as a risk factor for hepatic adenoma
+1,0,A,4x4-cm liver mass on ultrasound as a finding
+1,0,A,normal LFTs and AFP arguing against hepatocellular carcinoma
+1,0,A,negative hepatitis B/C serology
+1,0,A,"exclusion of HCC, hydatid cyst and metastatic ovarian cancer"
+1,0,B,Oral contraceptive use
+1,0,B,Normal liver function tests
+1,0,B,Normal serum alpha-fetoprotein
+1,0,B,4x4-cm mass on ultrasound
+12,0,A,lack of remorse / unconcern about consequences as hallmark of antisocial personality disorder
+12,0,A,age 20 with prior conduct disorder history meets antisocial personality disorder criteria
+12,0,A,superficial charm and apparent sincerity as antisocial trait
+12,0,A,driving under the influence as impulsivity
+12,0,B,lack of remorse / unconcerned about debts and consequences
+12,0,B,age consideration (20 years old)
+12,0,B,charming and interactive / superficial charm
+14,0,A,prominent apical diastolic rumble suggesting mitral stenosis
+14,0,A,irregular pulse of 130/min suggesting atrial fibrillation/flutter
+14,0,A,atrial fibrillation/flutter as an arrhythmia associated with valvular disease
+14,0,A,family history of early myocardial infarction cited as reason to evaluate the heart
+14,0,B,irregular pulse
+14,0,B,diastolic rumble
+14,0,B,mitral stenosis
+14,0,B,atrial fibrillation or flutter
+16,0,A,ability to fall asleep quickly as evidence for narcolepsy
+16,0,A,quick recovery without loss of consciousness supporting cataplexy/narcolepsy
+16,0,A,primary hypersomnia ruled out by lack of cataplexy
+16,0,A,seizure disorder ruled out by absence of loss of consciousness and postictal confusion
+16,0,A,"sleep paralysis ruled out because it occurs at sleep-wake transitions, not with emotional triggers"
+16,0,A,vasovagal syndrome ruled out because no fainting or hemodynamic drop
+16,0,B,ability to fall asleep quickly
+16,0,B,recovers quickly and does not lose consciousness
+16,0,B,"ruling out primary hypersomnia, seizure disorder, sleep paralysis, and vasovagal syndrome"
+19,0,A,Giardia excluded because it causes non-bloody diarrhea without fever
+19,0,A,Candida excluded as not causing this acute presentation
+19,0,A,Enterovirus excluded because it does not cause bloody diarrhea
+19,0,A,Campylobacter linked to undercooked poultry
+19,0,A,hyperactive bowel sounds and pain worsening with oral intake cited as supporting an infectious GI etiology
+19,0,B,"Differential diagnosis rejection of Giardia lamblia, Candida albicans, and Enterovirus"
+20,0,A,"Prior Campylobacter jejuni enteritis (fever, abdominal pain, diarrhea) as the triggering infection"
+20,0,A,Reactive arthritis framed as a post-infectious complication of the Campylobacter infection
+20,0,A,Temporal relationship of knee symptoms after the GI infection was treated
+20,0,B,prior Campylobacter jejuni infection
+20,0,B,history of gastrointestinal symptoms
+32,0,A,chest X-ray confirming the large left pleural effusion not captured as a finding
+32,0,A,atrial fibrillation with rapid ventricular response contributing to respiratory distress
+32,0,A,"pleural fluid analysis to determine the cause (infection, malignancy, heart failure)"
+32,0,A,thoracentesis provides symptomatic relief
+32,0,B,atrial fibrillation with rapid ventricular response contributing to respiratory distress
+34,0,A,"loud S1, opening snap and apical diastolic rumbling murmur as evidence for mitral stenosis"
+34,0,A,irregularly irregular rhythm as evidence for atrial fibrillation
+34,0,A,thromboembolism as complication of atrial fibrillation
+34,0,A,pulmonary congestion as cause of dyspnea/hemoptysis
+34,0,B,irregularly irregular rhythm
+34,0,B,loud S1
+34,0,B,diastolic murmur with snapping sound
+34,0,B,pulmonary congestion
+34,0,B,thromboembolism
+36,0,A,"normal CBC, electrolytes, TSH, LFTs and ESR used to point toward vitamin D deficiency"
+36,0,A,osteoporosis history and calcium supplementation cited as context raising suspicion for vitamin D deficiency
+36,0,A,vitamin D deficiency causing muscle weakness and generalized pain
+36,0,B,Normal laboratory findings supporting the diagnosis
+36,0,B,History of osteoporosis and calcium supplementation as risk factors for vitamin D deficiency
+39,0,A,MRI if x-ray inconclusive or avascular necrosis suspected
+39,0,A,3-year joint stiffness suggesting degenerative condition
+39,0,A,absence of trauma
+39,0,A,pain affecting daily activities
+39,0,B,MRI if X-ray inconclusive or suspicion of avascular necrosis
+48,0,A,AIDS history with antiretroviral non-adherence as key risk factor
+48,0,A,prior pneumonia history
+48,0,A,differential of PCP vs bacterial pneumonia
+48,0,A,"complications: respiratory failure, sepsis, worsening AIDS"
+48,0,B,History of AIDS and non-adherence to antiretroviral therapy
+48,0,B,Pneumocystis jirovecii pneumonia (PCP) or bacterial pneumonia
+48,0,B,"Complications: respiratory failure, sepsis, worsening of AIDS-related condition"
+48,0,B,Risk of airborne transmission
+54,0,A,history of two small strokes as evidence for vascular dementia
+54,0,A,long-standing hypertension as risk factor
+54,0,A,left hand weakness 1/5 suggesting right hemisphere CVA
+54,0,A,elevated BP 196/112 indicating poorly controlled hypertension
+54,0,A,Alzheimer disease considered less likely due to stroke history and focal deficits
+54,0,A,ALS and corticobasal degeneration rejected as not fitting
+54,0,A,neurosyphilis less likely given absence of systemic symptoms or risk factors
+54,0,B,history of strokes
+54,0,B,history of hypertension
+54,0,B,left-sided weakness
+54,0,B,elevated blood pressure
+70,0,A,left ventricular hypertrophy on ECG as support for coarctation
+70,0,A,mild cardiomegaly with left ventricular prominence on chest x-ray
+70,0,A,strong brachial pulses (upper/lower pulse differential)
+70,0,A,LV works harder against narrowed segment leading to LVH
+70,0,B,chest X-ray findings of mild cardiomegaly with left ventricular prominence
+70,0,B,ECG showing left ventricular hypertrophy
+73,0,A,elevated total cholesterol 264 mg/dL
+73,0,A,obesity (BMI 32) as cardiovascular risk factor
+73,0,A,family history of premature MI increasing cardiovascular risk
+73,0,A,statin therapy considered if lifestyle changes fail
+73,0,A,knee pain judged unrelated to lipid management
+73,0,B,BMI 32 / obesity as a cardiovascular risk factor
+73,0,B,Family history of myocardial infarction as a cardiovascular risk factor
+73,0,B,Consideration of statins if lifestyle modifications fail
+76,0,A,"jugular venous distention, tender hepatomegaly, pitting edema as evidence of right heart failure/constriction"
+76,0,A,right heart failure as a possible diagnosis
+76,0,A,unresolved pericardial effusion as a concern
+76,0,B,"jugular venous distention, tender hepatomegaly, and pitting edema"
+76,0,B,right heart failure
+76,0,B,pericardial effusion
+77,0,A,absence of pain suggesting a benign rather than life-threatening condition
+77,0,A,compressible veins below the knees on examination
+77,0,A,history of two pregnancies as a risk factor
+77,0,A,chronic venous insufficiency as a related diagnosis
+77,0,A,duplex ultrasound used to assess reflux and severity and to guide treatment
+77,0,B,chronic venous insufficiency
+77,0,B,history of pregnancies
+77,0,B,compressible veins below the knees
+83,0,A,uvula deviated to the left
+83,0,A,erythema and edema of the soft palate
+83,0,A,tender anterior cervical lymphadenopathy
+83,0,A,white exudate on the right tonsil suggesting bacterial infection
+83,0,B,erythema and edema of the soft palate
+83,0,B,deviation of the uvula to the left
+83,0,B,tender anterior cervical lymphadenopathy
+83,0,B,white exudate on the right tonsil
+85,0,A,obesity (BMI 37) as risk factor supporting mechanical low back pain
+85,0,A,pain resolves with rest/analgesics and normal exam suggesting non-specific musculoskeletal origin
+85,0,A,"complications of unaddressed obesity: chronic pain, decreased mobility, osteoarthritis"
+85,0,B,obesity / high BMI as a key finding
+85,0,B,normal physical examination
+85,0,B,pain resolves with rest and analgesics
+85,0,B,"chronic pain, decreased mobility, and osteoarthritis as potential complications"
+86,0,A,irregular uterine shape cited as most concerning finding
+86,0,A,patient age (46) raising concern for hyperplasia/malignancy
+86,0,A,anemia attributed to chronic blood loss from bleeding (complication)
+86,0,A,thyroid/prolactin hormonal causes considered and deprioritized
+86,0,A,blood in cervical os
+86,0,B,irregular shape of the uterus
+86,0,B,endometrial hyperplasia or malignancy
+91,0,A,coarse breath sounds in lung bases supporting acute chest syndrome
+91,0,A,vaso-occlusive crisis as an alternative explanation
+91,0,A,very low reticulocyte count suggesting inadequate bone marrow response
+91,0,A,leukopenia
+91,0,B,vaso-occlusive crisis
+91,0,B,coarse breath sounds
+91,0,B,low reticulocyte count
+91,0,B,leukopenia
+91,0,B,vaginal bleeding
+92,0,A,"fever, hypotension, rhonchi and right lower lobe infiltrate cited as evidence of pneumonia"
+92,0,A,Parkinson disease as the cause of dysphagia and aspiration risk
+92,0,A,lethargy and decreased ambulation interpreted as functional decline
+92,0,A,swallowing evaluation used to guide dietary modifications and prevent future aspiration pneumonia
+92,0,B,"fever, hypotension, rhonchi, and right lower lobe infiltrate as evidence for pneumonia"
+92,0,B,Parkinson's disease as the underlying risk factor for dysphagia and aspiration
+94,0,A,cardiac complications from chemotherapy and radiation as the rationale for echocardiography
+94,0,A,prior radiation and chemotherapy treatment history as a key finding
+94,0,A,thyroid cancer screening recommendation after neck radiation
+94,0,A,cardiovascular disease complication
+94,0,A,pulmonary complications
+94,0,A,secondary breast and lung cancer risk
+94,0,B,cardiovascular disease risk
+94,0,B,pulmonary complications risk
+94,0,B,thyroid screening
+96,0,A,history of breast cancer as key risk factor for metastasis
+96,0,A,fever raising concern for infectious/inflammatory process
+96,0,A,complication: permanent neurological deficits if compression not addressed
+96,0,A,"specific neuro signs: 3/5 right leg weakness, hyperactive right reflexes, bilateral sensory deficits"
+96,0,B,history of breast cancer
+96,0,B,fever raising concern for infectious or inflammatory process
+96,0,B,permanent neurological deficits
+97,0,A,non-palpable spleen suggesting functional asplenia and increased infection risk
+97,0,A,"recent hospitalization with recurrent, more severe symptoms"
+97,0,A,MRI rationale: evaluates bone marrow edema and abscess formation
+97,0,B,recent hospitalization for vaso-occlusive crisis
+97,0,B,absence of splenomegaly increasing risk for infections
+99,0,A,tachycardia / systemic inflammatory response
+99,0,A,right lower quadrant tenderness on exam
+99,0,A,analgesia does not significantly interfere with surgical evaluation
+99,0,A,pain rating 6/10 justifies strong analgesic
+99,0,B,tachycardia
+99,0,B,sudden onset of pain
+99,0,B,right lower quadrant tenderness
+100,0,A,elevated BUN and creatinine as evidence of acute kidney injury
+100,0,A,hyperkalemia
+100,0,A,"fluid overload (jugular venous distention, pedal edema)"
+100,0,A,bladder distention on ultrasound
+100,0,A,stroke/neurological deficits as cause of inability to void
+100,0,A,bethanechol rejected as ineffective for significant obstruction
+100,0,B,elevated serum urea nitrogen and creatinine
+100,0,B,hyperkalemia
+100,0,B,bladder distention
+100,0,B,signs of fluid overload
+103,0,A,age and hysterectomy cited as supporting menopause
+103,0,A,no progestin needed due to hysterectomy
+103,0,A,"positive PPD suggests latent TB, unrelated to symptoms"
+103,0,A,sleep-disrupting hot flushes indicate need for HRT
+103,0,B,history of hysterectomy eliminating the need for progestin
+103,0,B,positive PPD skin test indicating latent tuberculosis
+107,0,A,white patches do not scrape off (key distinguishing finding)
+107,0,A,"infant otherwise healthy, feeding well, normal hydration and vitals suggesting non-severe condition"
+107,0,A,complication: feeding difficulties and discomfort if untreated
+107,0,B,lesions do not scrape off
+107,0,B,feeding difficulties
+107,0,B,discomfort
+119,0,A,nebulized racemic epinephrine for croup
+119,0,A,supplemental oxygen
+119,0,A,"complications: airway obstruction, respiratory failure, hypoxia (SpO2 89%)"
+119,0,A,"findings: preceding runny nose/URI, fever, tachypnea, labored breathing, age"
+119,0,B,fever
+119,0,B,tachypnea
+119,0,B,labored breathing
+119,0,B,runny nose
+119,0,B,airway obstruction
+119,0,B,respiratory failure
+119,0,B,hypoxia
+119,0,B,nebulized racemic epinephrine

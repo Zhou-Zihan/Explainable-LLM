@@ -1,0 +1,365 @@
+{
+  "responses": 30,
+  "generator": "openai/gpt-4o-mini",
+  "temperature": 0.0,
+  "judges": {
+    "A": "anthropic/claude-opus-5.5",
+    "B": "google/gemini-3.1-pro-preview"
+  },
+  "judge_agreement": {
+    "judges": {
+      "A": "anthropic/claude-opus-5.5",
+      "B": "google/gemini-3.1-pro-preview"
+    },
+    "responses": 30,
+    "element.supported": {
+      "n": 215,
+      "percent_agreement": 0.9953488372093023,
+      "cohen_kappa": 0.976113765137207,
+      "gwet_ac1": 0.9942242340394094
+    },
+    "element.category_correct": {
+      "n": 215,
+      "percent_agreement": 0.9906976744186047,
+      "cohen_kappa": 0.7455621301775158,
+      "gwet_ac1": 0.9903451063160967
+    },
+    "tuple.link_asserted": {
+      "n": 59,
+      "percent_agreement": 0.9830508474576272,
+      "cohen_kappa": 0.960640426951301,
+      "gwet_ac1": 0.9702395964691047
+    },
+    "coverage.main_diagnosis": {
+      "n": 30,
+      "percent_agreement": 0.9333333333333333,
+      "cohen_kappa": 0.0,
+      "gwet_ac1": 0.9318697956093869
+    },
+    "coverage.final_answer": {
+      "n": 30,
+      "percent_agreement": 1.0,
+      "cohen_kappa": 1.0,
+      "gwet_ac1": 1.0
+    },
+    "coverage.management": {
+      "n": 30,
+      "percent_agreement": 0.9666666666666667,
+      "cohen_kappa": 0.9386503067484663,
+      "gwet_ac1": 0.9593036400633055
+    },
+    "coverage.complications": {
+      "n": 30,
+      "percent_agreement": 0.7666666666666667,
+      "cohen_kappa": 0.6832579185520363,
+      "gwet_ac1": 0.6930572472594397
+    },
+    "coverage.key_findings": {
+      "n": 30,
+      "percent_agreement": 0.8333333333333334,
+      "cohen_kappa": 0.24623115577889476,
+      "gwet_ac1": 0.8208242086402547
+    },
+    "disputed_items": 19,
+    "tuples_total": 59,
+    "tuples_fully_agreed": 55,
+    "spot_check": 11
+  },
+  "human_review": {
+    "disputed": 19,
+    "undecided": 19,
+    "spot_checked": 0,
+    "spot_check_agreement_with_judges": null
+  },
+  "accuracy": {
+    "lower": {
+      "tuple_accuracy": 0.6271186440677966,
+      "n_tuples": 59,
+      "by_template": {
+        "T1": {
+          "n": 3,
+          "accuracy": 1.0
+        },
+        "T2": {
+          "n": 10,
+          "accuracy": 0.5
+        },
+        "T3": {
+          "n": 7,
+          "accuracy": 0.5714285714285714
+        },
+        "T4": {
+          "n": 9,
+          "accuracy": 1.0
+        },
+        "T5": {
+          "n": 4,
+          "accuracy": 1.0
+        },
+        "T6": {
+          "n": 6,
+          "accuracy": 0.5
+        },
+        "T7": {
+          "n": 7,
+          "accuracy": 0.42857142857142855
+        },
+        "T8": {
+          "n": 10,
+          "accuracy": 0.5
+        },
+        "T9": {
+          "n": 3,
+          "accuracy": 0.3333333333333333
+        }
+      },
+      "elements": {
+        "Symptom": {
+          "n": 90,
+          "supported": 1.0,
+          "category_correct": 1.0
+        },
+        "Diagnosis": {
+          "n": 60,
+          "supported": 1.0,
+          "category_correct": 1.0
+        },
+        "Complication": {
+          "n": 21,
+          "supported": 0.6190476190476191,
+          "category_correct": 0.9523809523809523
+        },
+        "Treatment-Medication": {
+          "n": 17,
+          "supported": 0.5294117647058824,
+          "category_correct": 0.8235294117647058
+        },
+        "Treatment-Examination": {
+          "n": 20,
+          "supported": 0.7,
+          "category_correct": 1.0
+        },
+        "Treatment-Other": {
+          "n": 7,
+          "supported": 0.7142857142857143,
+          "category_correct": 0.8571428571428571
+        },
+        "all": {
+          "n": 215,
+          "supported": 0.8883720930232558,
+          "category_correct": 0.9767441860465116
+        }
+      },
+      "error_counts": {
+        "element not in response": 19,
+        "category error": 5,
+        "relation not asserted": 19
+      }
+    },
+    "upper": {
+      "tuple_accuracy": 0.6440677966101694,
+      "n_tuples": 59,
+      "by_template": {
+        "T1": {
+          "n": 3,
+          "accuracy": 1.0
+        },
+        "T2": {
+          "n": 10,
+          "accuracy": 0.6
+        },
+        "T3": {
+          "n": 7,
+          "accuracy": 0.5714285714285714
+        },
+        "T4": {
+          "n": 9,
+          "accuracy": 1.0
+        },
+        "T5": {
+          "n": 4,
+          "accuracy": 1.0
+        },
+        "T6": {
+          "n": 6,
+          "accuracy": 0.5
+        },
+        "T7": {
+          "n": 7,
+          "accuracy": 0.42857142857142855
+        },
+        "T8": {
+          "n": 10,
+          "accuracy": 0.5
+        },
+        "T9": {
+          "n": 3,
+          "accuracy": 0.3333333333333333
+        }
+      },
+      "elements": {
+        "Symptom": {
+          "n": 90,
+          "supported": 1.0,
+          "category_correct": 1.0
+        },
+        "Diagnosis": {
+          "n": 60,
+          "supported": 1.0,
+          "category_correct": 1.0
+        },
+        "Complication": {
+          "n": 21,
+          "supported": 0.6666666666666666,
+          "category_correct": 0.9523809523809523
+        },
+        "Treatment-Medication": {
+          "n": 17,
+          "supported": 0.5294117647058824,
+          "category_correct": 0.8823529411764706
+        },
+        "Treatment-Examination": {
+          "n": 20,
+          "supported": 0.7,
+          "category_correct": 1.0
+        },
+        "Treatment-Other": {
+          "n": 7,
+          "supported": 0.7142857142857143,
+          "category_correct": 1.0
+        },
+        "all": {
+          "n": 215,
+          "supported": 0.8930232558139535,
+          "category_correct": 0.986046511627907
+        }
+      },
+      "error_counts": {
+        "element not in response": 18,
+        "relation not asserted": 18,
+        "category error": 3
+      }
+    }
+  },
+  "completeness": {
+    "lower": {
+      "main_diagnosis": {
+        "distribution": {
+          "covered": 28,
+          "partial": 2
+        },
+        "n_applicable": 30,
+        "score": 0.9666666666666667,
+        "fully_covered": 0.9333333333333333
+      },
+      "final_answer": {
+        "distribution": {
+          "covered": 30
+        },
+        "n_applicable": 30,
+        "score": 1.0,
+        "fully_covered": 1.0
+      },
+      "management": {
+        "distribution": {
+          "not_applicable": 7,
+          "covered": 18,
+          "partial": 5
+        },
+        "n_applicable": 23,
+        "score": 0.8913043478260869,
+        "fully_covered": 0.782608695652174
+      },
+      "complications": {
+        "distribution": {
+          "covered": 5,
+          "not_applicable": 14,
+          "partial": 6,
+          "not_covered": 5
+        },
+        "n_applicable": 16,
+        "score": 0.5,
+        "fully_covered": 0.3125
+      },
+      "key_findings": {
+        "distribution": {
+          "partial": 28,
+          "covered": 1,
+          "not_covered": 1
+        },
+        "n_applicable": 30,
+        "score": 0.5,
+        "fully_covered": 0.03333333333333333
+      }
+    },
+    "upper": {
+      "main_diagnosis": {
+        "distribution": {
+          "covered": 30
+        },
+        "n_applicable": 30,
+        "score": 1.0,
+        "fully_covered": 1.0
+      },
+      "final_answer": {
+        "distribution": {
+          "covered": 30
+        },
+        "n_applicable": 30,
+        "score": 1.0,
+        "fully_covered": 1.0
+      },
+      "management": {
+        "distribution": {
+          "not_applicable": 7,
+          "covered": 19,
+          "partial": 4
+        },
+        "n_applicable": 23,
+        "score": 0.9130434782608695,
+        "fully_covered": 0.8260869565217391
+      },
+      "complications": {
+        "distribution": {
+          "covered": 8,
+          "not_applicable": 10,
+          "partial": 6,
+          "not_covered": 6
+        },
+        "n_applicable": 20,
+        "score": 0.55,
+        "fully_covered": 0.4
+      },
+      "key_findings": {
+        "distribution": {
+          "partial": 25,
+          "covered": 5
+        },
+        "n_applicable": 30,
+        "score": 0.5833333333333334,
+        "fully_covered": 0.16666666666666666
+      }
+    }
+  },
+  "consistency": {
+    "runs_per_case": 5,
+    "cases": 30,
+    "entity_jaccard_fuzzy": {
+      "mean": 0.6672434188332022,
+      "sd": 0.21646111543034371
+    },
+    "tuple_jaccard_fuzzy": {
+      "mean": 0.4725793650793651,
+      "sd": 0.33755689917240084
+    },
+    "entity_jaccard_exact": {
+      "mean": 0.5901979717478943,
+      "sd": 0.21581636505873017
+    },
+    "tuple_jaccard_exact": {
+      "mean": 0.2575,
+      "sd": 0.2689829094116493
+    },
+    "mean_sd_of_tuple_count": 0.478578431088208
+  }
+}

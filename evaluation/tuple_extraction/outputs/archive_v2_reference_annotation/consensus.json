@@ -1,0 +1,3647 @@
+{
+  "0": {
+    "agreed": [
+      {
+        "id": "0-AG0",
+        "tuple": {
+          "Symptom": [
+            "joint pain in hands",
+            "blanching erythematous papular rash",
+            "exposure to child with facial rash and fever",
+            "short onset of symptoms"
+          ],
+          "Diagnosis": [
+            "parvovirus B19 infection"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "joint pain",
+            "hand joint pain",
+            "rash",
+            "blanching erythematous papular rash",
+            "recent exposure to child with facial rash and fever",
+            "short period of symptom development",
+            "adult woman"
+          ],
+          "Diagnosis": [
+            "Parvovirus B19 infection"
+          ]
+        },
+        "spot_check": false
+      }
+    ],
+    "disputed": [
+      {
+        "id": "0-A1",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "blanching erythematous papular rash",
+            "joint pain in hands"
+          ],
+          "Diagnosis": [
+            "viral infection"
+          ]
+        }
+      },
+      {
+        "id": "0-A2",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "parvovirus B19 infection"
+          ],
+          "Complication": [
+            "joint pain in adults"
+          ]
+        }
+      }
+    ]
+  },
+  "1": {
+    "agreed": [
+      {
+        "id": "1-AG0",
+        "tuple": {
+          "Symptom": [
+            "right upper quadrant abdominal pain",
+            "dull ache",
+            "hepatomegaly",
+            "normal liver function tests",
+            "normal serum α-fetoprotein",
+            "negative hepatitis B and C serology",
+            "4×4-cm mass in right lobe of liver",
+            "female",
+            "oral contraceptive use"
+          ],
+          "Diagnosis": [
+            "hepatic adenoma"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "34-year-old woman",
+            "worsening right upper quadrant abdominal pain",
+            "dull ache",
+            "constant pain",
+            "hepatomegaly",
+            "normal liver function tests",
+            "normal serum alpha-fetoprotein levels",
+            "negative hepatitis B serology",
+            "negative hepatitis C serology",
+            "4x4-cm mass in the right lobe of the liver on abdominal ultrasound",
+            "oral contraceptive use"
+          ],
+          "Diagnosis": [
+            "hepatic adenoma"
+          ]
+        },
+        "spot_check": false
+      }
+    ],
+    "disputed": []
+  },
+  "12": {
+    "agreed": [
+      {
+        "id": "12-AG0",
+        "tuple": {
+          "Symptom": [
+            "truancy",
+            "shoplifting",
+            "running away from home",
+            "threatening a coworker with a hammer",
+            "driving under the influence",
+            "impulsivity",
+            "aggression",
+            "unconcerned about difficulties and debts",
+            "lack of remorse",
+            "age 20",
+            "charming and interactive",
+            "apparent sincerity in wanting to change"
+          ],
+          "Diagnosis": [
+            "antisocial personality disorder"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "history of truancy",
+            "shoplifting",
+            "running away from home",
+            "threatening a coworker with a hammer",
+            "driving under the influence",
+            "impulsivity",
+            "aggression",
+            "unconcerned about difficulties and debts",
+            "lack of remorse",
+            "age 20 years",
+            "evidence of conduct disorder in childhood or adolescence",
+            "charming and interactive",
+            "apparent sincerity in wanting to change"
+          ],
+          "Diagnosis": [
+            "Antisocial Personality Disorder"
+          ]
+        },
+        "spot_check": false
+      }
+    ],
+    "disputed": [
+      {
+        "id": "12-A1",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "truancy",
+            "shoplifting",
+            "running away from home"
+          ],
+          "Diagnosis": [
+            "conduct disorder in childhood or adolescence"
+          ]
+        }
+      }
+    ]
+  },
+  "14": {
+    "agreed": [
+      {
+        "id": "14-AG0",
+        "tuple": {
+          "Symptom": [
+            "prominent diastolic rumble over apical area",
+            "gradually increasing shortness of breath",
+            "fatigue",
+            "chest heaviness with exertion"
+          ],
+          "Diagnosis": [
+            "mitral stenosis"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "prominent diastolic rumble over the apical area"
+          ],
+          "Diagnosis": [
+            "mitral stenosis"
+          ]
+        },
+        "spot_check": false
+      },
+      {
+        "id": "14-AG1",
+        "tuple": {
+          "Symptom": [
+            "irregular pulse of 130/min",
+            "rapid heart rate",
+            "palpitations",
+            "prominent diastolic rumble over apical area"
+          ],
+          "Diagnosis": [
+            "atrial fibrillation or flutter"
+          ],
+          "Treatment-Examination": [
+            "ECG"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "irregular pulse of 130/minute",
+            "prominent diastolic rumble over the apical area"
+          ],
+          "Diagnosis": [
+            "atrial fibrillation or flutter"
+          ],
+          "Treatment-Examination": [
+            "ECG"
+          ]
+        },
+        "spot_check": false
+      }
+    ],
+    "disputed": [
+      {
+        "id": "14-A2",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "prominent diastolic rumble over apical area"
+          ],
+          "Diagnosis": [
+            "valvular heart disease"
+          ]
+        }
+      },
+      {
+        "id": "14-A3",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "valvular heart disease"
+          ],
+          "Complication": [
+            "atrial fibrillation or flutter"
+          ]
+        }
+      },
+      {
+        "id": "14-B0",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "gradually increasing shortness of breath",
+            "fatigue",
+            "chest heaviness with exertion",
+            "trouble sleeping",
+            "recent onset of rapid heart rate",
+            "palpitations",
+            "irregular pulse of 130/minute",
+            "prominent diastolic rumble over the apical area"
+          ],
+          "Diagnosis": [
+            "possible valvular heart disease with arrhythmia"
+          ],
+          "Treatment-Examination": [
+            "ECG"
+          ]
+        }
+      }
+    ]
+  },
+  "16": {
+    "agreed": [
+      {
+        "id": "16-AG0",
+        "tuple": {
+          "Symptom": [
+            "sudden loss of muscle control triggered by laughter"
+          ],
+          "Diagnosis": [
+            "cataplexy"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "sudden loss of muscle control triggered by laughter"
+          ],
+          "Diagnosis": [
+            "cataplexy"
+          ]
+        },
+        "spot_check": false
+      },
+      {
+        "id": "16-AG1",
+        "tuple": {
+          "Symptom": [
+            "cataplexy",
+            "excessive daytime sleepiness",
+            "ability to fall asleep quickly",
+            "quick recovery",
+            "no loss of consciousness"
+          ],
+          "Diagnosis": [
+            "narcolepsy"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "cataplexy",
+            "excessive daytime sleepiness",
+            "ability to fall asleep quickly",
+            "quick recovery",
+            "no loss of consciousness"
+          ],
+          "Diagnosis": [
+            "narcolepsy"
+          ]
+        },
+        "spot_check": true
+      }
+    ],
+    "disputed": [
+      {
+        "id": "16-A2",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "narcolepsy"
+          ],
+          "Complication": [
+            "cataplexy"
+          ]
+        }
+      }
+    ]
+  },
+  "19": {
+    "agreed": [
+      {
+        "id": "19-AG0",
+        "tuple": {
+          "Symptom": [
+            "fever",
+            "crampy abdominal pain",
+            "diarrhea 8 to 10 episodes daily",
+            "grossly bloody stool",
+            "abdominal pain worsens with oral intake",
+            "hyperactive bowel sounds"
+          ],
+          "Diagnosis": [
+            "infectious gastrointestinal etiology"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "fever",
+            "crampy abdominal pain",
+            "diarrhea with high frequency",
+            "grossly bloody stool",
+            "abdominal pain worsens with oral intake",
+            "hyperactive bowel sounds"
+          ],
+          "Diagnosis": [
+            "infectious gastrointestinal etiology"
+          ]
+        },
+        "spot_check": true
+      },
+      {
+        "id": "19-AG1",
+        "tuple": {
+          "Symptom": [
+            "bloody diarrhea",
+            "fever",
+            "abdominal pain"
+          ],
+          "Diagnosis": [
+            "bacterial infection"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "bloody diarrhea",
+            "fever",
+            "abdominal pain"
+          ],
+          "Diagnosis": [
+            "bacterial infection"
+          ]
+        },
+        "spot_check": false
+      },
+      {
+        "id": "19-AG2",
+        "tuple": {
+          "Symptom": [
+            "fever",
+            "bloody diarrhea",
+            "abdominal pain",
+            "crampy abdominal pain",
+            "diarrhea 8 to 10 episodes daily"
+          ],
+          "Diagnosis": [
+            "Campylobacter jejuni gastroenteritis"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "fever",
+            "bloody diarrhea",
+            "significant abdominal pain"
+          ],
+          "Diagnosis": [
+            "Campylobacter jejuni bacterial gastroenteritis"
+          ]
+        },
+        "spot_check": false
+      }
+    ],
+    "disputed": []
+  },
+  "20": {
+    "agreed": [],
+    "disputed": [
+      {
+        "id": "20-A0",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "fever",
+            "abdominal pain",
+            "diarrhea",
+            "stool culture growth of Campylobacter jejuni"
+          ],
+          "Diagnosis": [
+            "Campylobacter jejuni infection"
+          ]
+        }
+      },
+      {
+        "id": "20-A1",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "Campylobacter jejuni infection"
+          ],
+          "Treatment-Medication": [
+            "ciprofloxacin"
+          ]
+        }
+      },
+      {
+        "id": "20-A2",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "Campylobacter jejuni infection"
+          ],
+          "Complication": [
+            "reactive arthritis"
+          ]
+        }
+      },
+      {
+        "id": "20-A3",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "left knee pain",
+            "left knee swelling",
+            "erythema",
+            "warmth",
+            "history of gastrointestinal infection with Campylobacter"
+          ],
+          "Diagnosis": [
+            "reactive arthritis"
+          ],
+          "Treatment-Examination": [
+            "HLA-B27 assay"
+          ]
+        }
+      },
+      {
+        "id": "20-B0",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "fever",
+            "abdominal pain",
+            "diarrhea"
+          ],
+          "Diagnosis": [
+            "Campylobacter jejuni infection"
+          ],
+          "Treatment-Medication": [
+            "ciprofloxacin"
+          ]
+        }
+      },
+      {
+        "id": "20-B1",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "fever",
+            "abdominal pain",
+            "diarrhea"
+          ],
+          "Diagnosis": [
+            "Campylobacter jejuni infection"
+          ],
+          "Complication": [
+            "reactive arthritis"
+          ]
+        }
+      },
+      {
+        "id": "20-B2",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "left knee pain",
+            "left knee swelling",
+            "erythema",
+            "warmth",
+            "marked synovitis",
+            "history of gastrointestinal symptoms"
+          ],
+          "Diagnosis": [
+            "reactive arthritis"
+          ],
+          "Treatment-Examination": [
+            "Human leukocyte antigen-B27 assay"
+          ]
+        }
+      }
+    ]
+  },
+  "32": {
+    "agreed": [],
+    "disputed": [
+      {
+        "id": "32-A0",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "worsening shortness of breath",
+            "respiratory distress",
+            "hypoxia",
+            "dullness to percussion on the left",
+            "large left pleural effusion on chest x-ray"
+          ],
+          "Diagnosis": [
+            "pleural effusion"
+          ],
+          "Treatment-Other": [
+            "thoracentesis"
+          ]
+        }
+      },
+      {
+        "id": "32-A1",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "pleural effusion"
+          ],
+          "Treatment-Examination": [
+            "pleural fluid analysis"
+          ]
+        }
+      },
+      {
+        "id": "32-A2",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "irregularly irregular pulse",
+            "tachycardia",
+            "ECG atrial fibrillation with rapid ventricular response"
+          ],
+          "Diagnosis": [
+            "atrial fibrillation with rapid ventricular response"
+          ]
+        }
+      },
+      {
+        "id": "32-B0",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "worsening shortness of breath",
+            "respiratory distress",
+            "hypoxia",
+            "left-sided dullness to percussion",
+            "large left pleural effusion on chest x-ray"
+          ],
+          "Diagnosis": [
+            "large pleural effusion"
+          ],
+          "Treatment-Examination": [
+            "thoracentesis"
+          ]
+        }
+      }
+    ]
+  },
+  "34": {
+    "agreed": [
+      {
+        "id": "34-AG0",
+        "tuple": {
+          "Symptom": [
+            "dyspnea",
+            "wheezing",
+            "hemoptysis",
+            "loud S1",
+            "diastolic murmur at apex",
+            "snapping sound preceding murmur"
+          ],
+          "Diagnosis": [
+            "mitral stenosis"
+          ],
+          "Treatment-Examination": [
+            "echocardiography"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "diastolic murmur at the apex",
+            "snapping sound preceding the murmur",
+            "loud S1"
+          ],
+          "Diagnosis": [
+            "mitral stenosis"
+          ],
+          "Treatment-Examination": [
+            "echocardiography"
+          ]
+        },
+        "spot_check": false
+      },
+      {
+        "id": "34-AG1",
+        "tuple": {
+          "Symptom": [
+            "irregularly irregular rhythm"
+          ],
+          "Diagnosis": [
+            "mitral stenosis"
+          ],
+          "Complication": [
+            "atrial fibrillation"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "diastolic murmur at the apex",
+            "snapping sound preceding the murmur",
+            "loud S1",
+            "irregularly irregular rhythm"
+          ],
+          "Diagnosis": [
+            "mitral stenosis"
+          ],
+          "Complication": [
+            "atrial fibrillation"
+          ]
+        },
+        "spot_check": false
+      },
+      {
+        "id": "34-AG2",
+        "tuple": {
+          "Symptom": [
+            "dyspnea",
+            "hemoptysis"
+          ],
+          "Diagnosis": [
+            "mitral stenosis"
+          ],
+          "Complication": [
+            "pulmonary congestion"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "dyspnea",
+            "hemoptysis"
+          ],
+          "Diagnosis": [
+            "mitral stenosis"
+          ],
+          "Complication": [
+            "pulmonary congestion"
+          ]
+        },
+        "spot_check": false
+      },
+      {
+        "id": "34-AG3",
+        "tuple": {
+          "Symptom": [
+            "dyspnea",
+            "hemoptysis"
+          ],
+          "Diagnosis": [
+            "mitral stenosis"
+          ],
+          "Complication": [
+            "pulmonary hypertension"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "dyspnea",
+            "hemoptysis"
+          ],
+          "Diagnosis": [
+            "mitral stenosis"
+          ],
+          "Complication": [
+            "pulmonary hypertension"
+          ]
+        },
+        "spot_check": false
+      },
+      {
+        "id": "34-AG4",
+        "tuple": {
+          "Diagnosis": [
+            "atrial fibrillation"
+          ],
+          "Complication": [
+            "thromboembolism"
+          ]
+        },
+        "alt_B": {
+          "Diagnosis": [
+            "atrial fibrillation"
+          ],
+          "Complication": [
+            "thromboembolism"
+          ]
+        },
+        "spot_check": true
+      },
+      {
+        "id": "34-AG5",
+        "tuple": {
+          "Symptom": [
+            "irregularly irregular rhythm"
+          ],
+          "Diagnosis": [
+            "atrial fibrillation"
+          ],
+          "Treatment-Other": [
+            "rate control"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "irregularly irregular rhythm",
+            "tachycardia"
+          ],
+          "Diagnosis": [
+            "atrial fibrillation"
+          ],
+          "Treatment-Other": [
+            "rate control"
+          ]
+        },
+        "spot_check": false
+      }
+    ],
+    "disputed": [
+      {
+        "id": "34-A5",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "pulmonary congestion"
+          ],
+          "Treatment-Medication": [
+            "diuretics"
+          ]
+        }
+      },
+      {
+        "id": "34-B3",
+        "source": "B",
+        "tuple": {
+          "Diagnosis": [
+            "mitral stenosis"
+          ],
+          "Complication": [
+            "increased left atrial pressure and size"
+          ]
+        }
+      },
+      {
+        "id": "34-B5",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "dyspnea",
+            "hemoptysis",
+            "mild hypoxemia",
+            "decreased breath sounds",
+            "crackles"
+          ],
+          "Diagnosis": [
+            "mitral stenosis"
+          ],
+          "Treatment-Medication": [
+            "diuretics"
+          ]
+        }
+      },
+      {
+        "id": "34-B8",
+        "source": "B",
+        "tuple": {
+          "Diagnosis": [
+            "mitral stenosis complicated by atrial fibrillation"
+          ],
+          "Treatment-Other": [
+            "stabilizing the patient"
+          ]
+        }
+      }
+    ]
+  },
+  "36": {
+    "agreed": [
+      {
+        "id": "36-AG0",
+        "tuple": {
+          "Symptom": [
+            "progressive fatigue",
+            "diffuse muscle aches",
+            "generalized pain",
+            "osteoporosis",
+            "normal laboratory findings"
+          ],
+          "Diagnosis": [
+            "vitamin D deficiency"
+          ],
+          "Treatment-Examination": [
+            "serum 25-hydroxyvitamin D assay"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "progressive fatigue",
+            "diffuse muscle aches",
+            "generalized pain",
+            "osteoporosis",
+            "calcium supplementation",
+            "normal laboratory findings"
+          ],
+          "Diagnosis": [
+            "vitamin D deficiency"
+          ],
+          "Treatment-Examination": [
+            "serum 25-hydroxyvitamin D levels"
+          ]
+        },
+        "spot_check": false
+      },
+      {
+        "id": "36-AG1",
+        "tuple": {
+          "Symptom": [
+            "progressive fatigue",
+            "diffuse muscle aches",
+            "generalized pain",
+            "osteoporosis"
+          ],
+          "Diagnosis": [
+            "vitamin D deficiency"
+          ],
+          "Treatment-Medication": [
+            "vitamin D supplementation"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "progressive fatigue",
+            "diffuse muscle aches",
+            "generalized pain",
+            "low vitamin D levels"
+          ],
+          "Diagnosis": [
+            "vitamin D deficiency"
+          ],
+          "Treatment-Medication": [
+            "vitamin D supplementation"
+          ]
+        },
+        "spot_check": false
+      }
+    ],
+    "disputed": [
+      {
+        "id": "36-A2",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "vitamin D deficiency"
+          ],
+          "Complication": [
+            "muscle weakness"
+          ]
+        }
+      }
+    ]
+  },
+  "39": {
+    "agreed": [],
+    "disputed": [
+      {
+        "id": "39-A0",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "progressive left groin pain",
+            "pain worse with activity and relieved with rest",
+            "pain affecting daily activities",
+            "joint stiffness for 3 years",
+            "no trauma"
+          ],
+          "Diagnosis": [
+            "hip osteoarthritis"
+          ],
+          "Treatment-Examination": [
+            "plain x-ray of the left hip"
+          ]
+        }
+      },
+      {
+        "id": "39-A1",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "progressive left groin pain",
+            "pain worse with activity and relieved with rest"
+          ],
+          "Diagnosis": [
+            "avascular necrosis"
+          ],
+          "Treatment-Examination": [
+            "plain x-ray of the left hip"
+          ]
+        }
+      },
+      {
+        "id": "39-A2",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "progressive left groin pain",
+            "pain worse with activity and relieved with rest"
+          ],
+          "Diagnosis": [
+            "avascular necrosis"
+          ],
+          "Treatment-Examination": [
+            "MRI of the hip"
+          ]
+        }
+      },
+      {
+        "id": "39-B0",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "progressive left groin pain",
+            "pain worsens with activity",
+            "pain improves with rest",
+            "pain affecting daily activities",
+            "joint stiffness",
+            "absence of trauma",
+            "specific location of pain",
+            "age 60"
+          ],
+          "Diagnosis": [
+            "hip osteoarthritis"
+          ],
+          "Treatment-Examination": [
+            "plain X-ray of the left hip"
+          ]
+        }
+      },
+      {
+        "id": "39-B1",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "progressive left groin pain",
+            "pain worsens with activity",
+            "pain improves with rest"
+          ],
+          "Diagnosis": [
+            "early stage avascular necrosis"
+          ],
+          "Treatment-Examination": [
+            "MRI"
+          ]
+        }
+      },
+      {
+        "id": "39-B2",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "pain affecting daily activities",
+            "joint stiffness over the past three years"
+          ],
+          "Diagnosis": [
+            "degenerative joint condition"
+          ]
+        }
+      }
+    ]
+  },
+  "48": {
+    "agreed": [
+      {
+        "id": "48-AG0",
+        "tuple": {
+          "Symptom": [
+            "fever",
+            "chills",
+            "sweating",
+            "mild shortness of breath",
+            "nonproductive cough",
+            "AIDS",
+            "previous pneumonia",
+            "non-adherence to antiretroviral therapy"
+          ],
+          "Diagnosis": [
+            "Pneumocystis jirovecii pneumonia"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "fever",
+            "chills",
+            "sweating",
+            "mild shortness of breath",
+            "nonproductive cough",
+            "history of AIDS",
+            "non-adherence to antiretroviral therapy"
+          ],
+          "Diagnosis": [
+            "Pneumocystis jirovecii pneumonia"
+          ]
+        },
+        "spot_check": false
+      },
+      {
+        "id": "48-AG1",
+        "tuple": {
+          "Symptom": [
+            "fever",
+            "chills",
+            "sweating",
+            "mild shortness of breath",
+            "nonproductive cough",
+            "previous pneumonia"
+          ],
+          "Diagnosis": [
+            "bacterial pneumonia"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "fever",
+            "chills",
+            "sweating",
+            "mild shortness of breath",
+            "nonproductive cough",
+            "history of AIDS",
+            "non-adherence to antiretroviral therapy"
+          ],
+          "Diagnosis": [
+            "bacterial pneumonia"
+          ]
+        },
+        "spot_check": false
+      }
+    ],
+    "disputed": [
+      {
+        "id": "48-A0",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "fever",
+            "chills",
+            "sweating",
+            "mild shortness of breath",
+            "nonproductive cough",
+            "AIDS",
+            "previous pneumonia",
+            "non-adherence to antiretroviral therapy"
+          ],
+          "Diagnosis": [
+            "opportunistic pulmonary infection"
+          ],
+          "Treatment-Other": [
+            "place masks on patient and provider"
+          ]
+        }
+      },
+      {
+        "id": "48-A1",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "fever",
+            "chills",
+            "sweating",
+            "mild shortness of breath",
+            "nonproductive cough",
+            "AIDS",
+            "previous pneumonia",
+            "non-adherence to antiretroviral therapy"
+          ],
+          "Diagnosis": [
+            "opportunistic pulmonary infection"
+          ],
+          "Treatment-Other": [
+            "continue evaluation"
+          ]
+        }
+      },
+      {
+        "id": "48-A4",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "opportunistic pulmonary infection"
+          ],
+          "Complication": [
+            "respiratory failure"
+          ]
+        }
+      },
+      {
+        "id": "48-A5",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "opportunistic pulmonary infection"
+          ],
+          "Complication": [
+            "sepsis"
+          ]
+        }
+      },
+      {
+        "id": "48-A6",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "opportunistic pulmonary infection"
+          ],
+          "Complication": [
+            "worsening of AIDS"
+          ]
+        }
+      },
+      {
+        "id": "48-B0",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "fever",
+            "chills",
+            "sweating",
+            "mild shortness of breath",
+            "nonproductive cough",
+            "history of AIDS",
+            "previous pneumonia",
+            "non-adherence to antiretroviral therapy"
+          ],
+          "Diagnosis": [
+            "recurrent or new pulmonary infection"
+          ]
+        }
+      },
+      {
+        "id": "48-B3",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "fever",
+            "chills",
+            "sweating",
+            "mild shortness of breath",
+            "nonproductive cough",
+            "history of AIDS",
+            "non-adherence to antiretroviral therapy"
+          ],
+          "Diagnosis": [
+            "opportunistic infection"
+          ],
+          "Complication": [
+            "respiratory failure"
+          ]
+        }
+      },
+      {
+        "id": "48-B4",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "fever",
+            "chills",
+            "sweating",
+            "mild shortness of breath",
+            "nonproductive cough",
+            "history of AIDS",
+            "non-adherence to antiretroviral therapy"
+          ],
+          "Diagnosis": [
+            "opportunistic infection"
+          ],
+          "Complication": [
+            "sepsis"
+          ]
+        }
+      },
+      {
+        "id": "48-B5",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "fever",
+            "chills",
+            "sweating",
+            "mild shortness of breath",
+            "nonproductive cough",
+            "history of AIDS",
+            "non-adherence to antiretroviral therapy"
+          ],
+          "Diagnosis": [
+            "opportunistic infection"
+          ],
+          "Complication": [
+            "worsening of AIDS-related condition"
+          ]
+        }
+      },
+      {
+        "id": "48-B6",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "fever",
+            "chills",
+            "sweating",
+            "mild shortness of breath",
+            "nonproductive cough",
+            "history of AIDS"
+          ],
+          "Diagnosis": [
+            "respiratory infection"
+          ],
+          "Treatment-Other": [
+            "place masks on patient and healthcare provider"
+          ]
+        }
+      },
+      {
+        "id": "48-B7",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "fever",
+            "chills",
+            "sweating",
+            "mild shortness of breath",
+            "nonproductive cough",
+            "history of AIDS"
+          ],
+          "Diagnosis": [
+            "respiratory infection"
+          ],
+          "Treatment-Other": [
+            "continue evaluation"
+          ]
+        }
+      }
+    ]
+  },
+  "54": {
+    "agreed": [
+      {
+        "id": "54-AG0",
+        "tuple": {
+          "Symptom": [
+            "memory loss",
+            "disorganization in living environment",
+            "cognitive impairment",
+            "hypertension",
+            "two small strokes",
+            "left-sided weakness",
+            "elevated blood pressure 196/112 mm Hg",
+            "neurological deficits"
+          ],
+          "Diagnosis": [
+            "vascular dementia"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "hypertension",
+            "history of two small strokes",
+            "left-sided weakness",
+            "elevated blood pressure",
+            "acute nature of symptoms",
+            "neurological deficits",
+            "current cognitive impairment"
+          ],
+          "Diagnosis": [
+            "vascular dementia"
+          ]
+        },
+        "spot_check": true
+      },
+      {
+        "id": "54-AG1",
+        "tuple": {
+          "Symptom": [
+            "memory loss",
+            "disorganization in living environment",
+            "cognitive impairment"
+          ],
+          "Diagnosis": [
+            "dementia"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "memory loss",
+            "disorganization in living environment",
+            "cognitive impairment"
+          ],
+          "Diagnosis": [
+            "dementia"
+          ]
+        },
+        "spot_check": false
+      }
+    ],
+    "disputed": [
+      {
+        "id": "54-A1",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "left hand strength 1/5"
+          ],
+          "Diagnosis": [
+            "cerebrovascular accident of right hemisphere"
+          ]
+        }
+      },
+      {
+        "id": "54-A2",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "elevated blood pressure 196/112 mm Hg",
+            "empty medicine bottles"
+          ],
+          "Diagnosis": [
+            "poorly controlled hypertension"
+          ]
+        }
+      },
+      {
+        "id": "54-A3",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "poorly controlled hypertension"
+          ],
+          "Complication": [
+            "vascular dementia"
+          ]
+        }
+      },
+      {
+        "id": "54-A4",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "cerebrovascular accident of right hemisphere"
+          ],
+          "Complication": [
+            "cognitive decline"
+          ]
+        }
+      },
+      {
+        "id": "54-B2",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "left-sided weakness"
+          ],
+          "Diagnosis": [
+            "cerebrovascular accident affecting the right hemisphere"
+          ],
+          "Complication": [
+            "cognitive decline"
+          ]
+        }
+      }
+    ]
+  },
+  "70": {
+    "agreed": [
+      {
+        "id": "70-AG0",
+        "tuple": {
+          "Symptom": [
+            "systolic murmur",
+            "weak femoral pulses",
+            "strong brachial pulses",
+            "radiofemoral delay",
+            "mild cardiomegaly with left ventricular prominence",
+            "left ventricular hypertrophy on ECG"
+          ],
+          "Diagnosis": [
+            "coarctation of the aorta"
+          ],
+          "Complication": [
+            "systemic hypertension"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "systolic murmur",
+            "weak femoral pulses compared to strong brachial pulses",
+            "radiofemoral delay",
+            "mild cardiomegaly with left ventricular prominence",
+            "left ventricular hypertrophy"
+          ],
+          "Diagnosis": [
+            "coarctation of the aorta"
+          ],
+          "Complication": [
+            "systemic hypertension"
+          ]
+        },
+        "spot_check": false
+      },
+      {
+        "id": "70-AG1",
+        "tuple": {
+          "Diagnosis": [
+            "coarctation of the aorta"
+          ],
+          "Complication": [
+            "left ventricular hypertrophy"
+          ]
+        },
+        "alt_B": {
+          "Diagnosis": [
+            "coarctation of the aorta"
+          ],
+          "Complication": [
+            "left ventricular hypertrophy"
+          ]
+        },
+        "spot_check": false
+      }
+    ],
+    "disputed": []
+  },
+  "73": {
+    "agreed": [
+      {
+        "id": "73-AG0",
+        "tuple": {
+          "Symptom": [
+            "total cholesterol 264 mg/dL",
+            "LDL 170 mg/dL",
+            "BMI 32 kg/m²",
+            "family history of myocardial infarction at young age"
+          ],
+          "Diagnosis": [
+            "elevated LDL cholesterol"
+          ],
+          "Treatment-Other": [
+            "dietary changes"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "total cholesterol 264 mg/dL",
+            "LDL 170 mg/dL",
+            "BMI 32 kg/m²",
+            "family history of myocardial infarction",
+            "absence of acute cardiovascular symptoms"
+          ],
+          "Diagnosis": [
+            "elevated LDL cholesterol levels"
+          ],
+          "Treatment-Other": [
+            "dietary changes and low-impact exercise"
+          ]
+        },
+        "spot_check": false
+      }
+    ],
+    "disputed": [
+      {
+        "id": "73-A1",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "total cholesterol 264 mg/dL",
+            "LDL 170 mg/dL",
+            "BMI 32 kg/m²",
+            "family history of myocardial infarction at young age"
+          ],
+          "Diagnosis": [
+            "elevated LDL cholesterol"
+          ],
+          "Treatment-Other": [
+            "low-impact exercise"
+          ]
+        }
+      },
+      {
+        "id": "73-A2",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "elevated LDL cholesterol"
+          ],
+          "Treatment-Medication": [
+            "statins"
+          ]
+        }
+      },
+      {
+        "id": "73-A3",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "BMI 32 kg/m²"
+          ],
+          "Diagnosis": [
+            "obesity"
+          ]
+        }
+      },
+      {
+        "id": "73-A4",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "obesity"
+          ],
+          "Complication": [
+            "cardiovascular disease"
+          ]
+        }
+      },
+      {
+        "id": "73-B1",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "BMI 32 kg/m²"
+          ],
+          "Diagnosis": [
+            "obesity"
+          ],
+          "Complication": [
+            "cardiovascular disease"
+          ]
+        }
+      },
+      {
+        "id": "73-B2",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "elevated total cholesterol",
+            "LDL 170 mg/dL",
+            "obesity",
+            "family history of myocardial infarction at a relatively young age"
+          ],
+          "Diagnosis": [
+            "increased cardiovascular risk"
+          ]
+        }
+      }
+    ]
+  },
+  "76": {
+    "agreed": [
+      {
+        "id": "76-AG0",
+        "tuple": {
+          "Diagnosis": [
+            "pericardial effusion"
+          ],
+          "Treatment-Examination": [
+            "echocardiography"
+          ]
+        },
+        "alt_B": {
+          "Diagnosis": [
+            "pericardial effusion"
+          ],
+          "Treatment-Examination": [
+            "echocardiography"
+          ]
+        },
+        "spot_check": false
+      }
+    ],
+    "disputed": [
+      {
+        "id": "76-A0",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "shortness of breath",
+            "cough",
+            "right upper quadrant pain",
+            "lower extremity swelling",
+            "jugular venous distention",
+            "tender hepatomegaly",
+            "pitting edema"
+          ],
+          "Diagnosis": [
+            "constrictive pericarditis"
+          ],
+          "Treatment-Examination": [
+            "echocardiography"
+          ]
+        }
+      },
+      {
+        "id": "76-A1",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "shortness of breath",
+            "cough",
+            "right upper quadrant pain",
+            "lower extremity swelling",
+            "jugular venous distention",
+            "tender hepatomegaly",
+            "pitting edema"
+          ],
+          "Diagnosis": [
+            "right heart failure"
+          ],
+          "Treatment-Examination": [
+            "echocardiography"
+          ]
+        }
+      },
+      {
+        "id": "76-A2",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "tuberculous pericarditis"
+          ],
+          "Complication": [
+            "constrictive pericarditis"
+          ]
+        }
+      },
+      {
+        "id": "76-A3",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "tuberculous pericarditis"
+          ],
+          "Complication": [
+            "pericardial effusion"
+          ]
+        }
+      },
+      {
+        "id": "76-B0",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "shortness of breath",
+            "cough",
+            "right upper quadrant pain",
+            "lower extremity swelling",
+            "jugular venous distention",
+            "tender hepatomegaly",
+            "pitting edema"
+          ],
+          "Diagnosis": [
+            "tuberculous pericarditis"
+          ],
+          "Complication": [
+            "right heart failure"
+          ]
+        }
+      },
+      {
+        "id": "76-B1",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "shortness of breath",
+            "cough",
+            "right upper quadrant pain",
+            "lower extremity swelling",
+            "jugular venous distention",
+            "tender hepatomegaly",
+            "pitting edema"
+          ],
+          "Diagnosis": [
+            "tuberculous pericarditis"
+          ],
+          "Complication": [
+            "constrictive pericarditis"
+          ]
+        }
+      },
+      {
+        "id": "76-B2",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "history of tuberculous pericarditis",
+            "signs of fluid overload",
+            "potential cardiac compromise"
+          ],
+          "Diagnosis": [
+            "tuberculous pericarditis"
+          ],
+          "Treatment-Examination": [
+            "echocardiography"
+          ]
+        }
+      },
+      {
+        "id": "76-B4",
+        "source": "B",
+        "tuple": {
+          "Diagnosis": [
+            "pericardial constriction"
+          ],
+          "Treatment-Examination": [
+            "echocardiography"
+          ]
+        }
+      }
+    ]
+  },
+  "77": {
+    "agreed": [
+      {
+        "id": "77-AG0",
+        "tuple": {
+          "Symptom": [
+            "bulging veins in legs",
+            "worsen with prolonged standing",
+            "no associated pain",
+            "two pregnancies",
+            "compressible veins below the knees"
+          ],
+          "Diagnosis": [
+            "varicose veins"
+          ],
+          "Treatment-Examination": [
+            "venous duplex ultrasonography"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "bulging veins in legs",
+            "worsen with prolonged standing",
+            "no associated pain",
+            "two uncomplicated pregnancies",
+            "compressible veins below the knees"
+          ],
+          "Diagnosis": [
+            "varicose veins"
+          ],
+          "Treatment-Examination": [
+            "venous duplex ultrasonography"
+          ]
+        },
+        "spot_check": true
+      },
+      {
+        "id": "77-AG1",
+        "tuple": {
+          "Symptom": [
+            "bulging veins in legs",
+            "worsen with prolonged standing",
+            "no associated pain"
+          ],
+          "Diagnosis": [
+            "chronic venous insufficiency"
+          ],
+          "Treatment-Examination": [
+            "venous duplex ultrasonography"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "bulging veins in legs",
+            "worsen with prolonged standing",
+            "no associated pain"
+          ],
+          "Diagnosis": [
+            "chronic venous insufficiency"
+          ],
+          "Treatment-Examination": [
+            "venous duplex ultrasonography"
+          ]
+        },
+        "spot_check": false
+      }
+    ],
+    "disputed": []
+  },
+  "83": {
+    "agreed": [
+      {
+        "id": "83-AG0",
+        "tuple": {
+          "Symptom": [
+            "sore throat",
+            "fever",
+            "change in voice",
+            "increased pain with swallowing",
+            "erythema and edema of the soft palate",
+            "uvula deviated to the left",
+            "trismus",
+            "tender anterior cervical lymphadenopathy",
+            "white exudate on the right tonsil"
+          ],
+          "Diagnosis": [
+            "peritonsillar abscess"
+          ],
+          "Treatment-Other": [
+            "incision and drainage"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "sore throat",
+            "fever",
+            "change in voice",
+            "increased pain with swallowing",
+            "erythema and edema of the soft palate",
+            "uvula deviated to the left",
+            "trismus",
+            "tender anterior cervical lymphadenopathy",
+            "white exudate on the right tonsil"
+          ],
+          "Diagnosis": [
+            "peritonsillar abscess"
+          ],
+          "Treatment-Other": [
+            "incision and drainage"
+          ]
+        },
+        "spot_check": false
+      },
+      {
+        "id": "83-AG1",
+        "tuple": {
+          "Symptom": [
+            "sore throat",
+            "fever",
+            "change in voice",
+            "increased pain with swallowing",
+            "erythema and edema of the soft palate",
+            "uvula deviated to the left",
+            "trismus",
+            "tender anterior cervical lymphadenopathy",
+            "white exudate on the right tonsil"
+          ],
+          "Diagnosis": [
+            "peritonsillar abscess"
+          ],
+          "Treatment-Medication": [
+            "antibiotic therapy"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "sore throat",
+            "fever",
+            "change in voice",
+            "increased pain with swallowing",
+            "erythema and edema of the soft palate",
+            "uvula deviated to the left",
+            "trismus",
+            "tender anterior cervical lymphadenopathy",
+            "white exudate on the right tonsil"
+          ],
+          "Diagnosis": [
+            "peritonsillar abscess"
+          ],
+          "Treatment-Medication": [
+            "antibiotic therapy"
+          ]
+        },
+        "spot_check": false
+      }
+    ],
+    "disputed": [
+      {
+        "id": "83-A2",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "peritonsillar abscess"
+          ],
+          "Complication": [
+            "airway obstruction"
+          ]
+        }
+      },
+      {
+        "id": "83-B2",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "sore throat",
+            "fever",
+            "change in voice",
+            "increased pain with swallowing",
+            "erythema and edema of the soft palate",
+            "uvula deviated to the left",
+            "trismus",
+            "tender anterior cervical lymphadenopathy",
+            "white exudate on the right tonsil"
+          ],
+          "Diagnosis": [
+            "peritonsillar abscess"
+          ],
+          "Complication": [
+            "airway obstruction"
+          ]
+        }
+      }
+    ]
+  },
+  "85": {
+    "agreed": [
+      {
+        "id": "85-AG0",
+        "tuple": {
+          "Symptom": [
+            "recurrent low back pain",
+            "pain resolves with rest and analgesics",
+            "no abnormalities on physical examination",
+            "normal vital signs",
+            "BMI 37 kg/m²"
+          ],
+          "Diagnosis": [
+            "mechanical low back pain"
+          ],
+          "Treatment-Other": [
+            "weight loss program"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "recurrent low back pain",
+            "pain resolves with rest and analgesics",
+            "no abnormalities on physical examination",
+            "normal vital signs",
+            "BMI 37 kg/m²/obesity"
+          ],
+          "Diagnosis": [
+            "mechanical low back pain"
+          ],
+          "Treatment-Other": [
+            "weight loss program"
+          ]
+        },
+        "spot_check": false
+      },
+      {
+        "id": "85-AG1",
+        "tuple": {
+          "Diagnosis": [
+            "obesity"
+          ],
+          "Complication": [
+            "chronic pain"
+          ]
+        },
+        "alt_B": {
+          "Diagnosis": [
+            "obesity"
+          ],
+          "Complication": [
+            "chronic pain"
+          ]
+        },
+        "spot_check": false
+      },
+      {
+        "id": "85-AG2",
+        "tuple": {
+          "Diagnosis": [
+            "obesity"
+          ],
+          "Complication": [
+            "decreased mobility"
+          ]
+        },
+        "alt_B": {
+          "Diagnosis": [
+            "obesity"
+          ],
+          "Complication": [
+            "decreased mobility"
+          ]
+        },
+        "spot_check": true
+      },
+      {
+        "id": "85-AG3",
+        "tuple": {
+          "Diagnosis": [
+            "obesity"
+          ],
+          "Complication": [
+            "osteoarthritis"
+          ]
+        },
+        "alt_B": {
+          "Diagnosis": [
+            "obesity"
+          ],
+          "Complication": [
+            "osteoarthritis"
+          ]
+        },
+        "spot_check": false
+      }
+    ],
+    "disputed": [
+      {
+        "id": "85-A1",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "BMI 37 kg/m²"
+          ],
+          "Diagnosis": [
+            "obesity"
+          ]
+        }
+      },
+      {
+        "id": "85-A5",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "obesity"
+          ],
+          "Complication": [
+            "low back pain"
+          ]
+        }
+      },
+      {
+        "id": "85-A6",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "obesity"
+          ],
+          "Treatment-Other": [
+            "weight loss program"
+          ]
+        }
+      },
+      {
+        "id": "85-B4",
+        "source": "B",
+        "tuple": {
+          "Diagnosis": [
+            "obesity"
+          ],
+          "Complication": [
+            "other musculoskeletal disorders"
+          ]
+        }
+      }
+    ]
+  },
+  "86": {
+    "agreed": [
+      {
+        "id": "86-AG0",
+        "tuple": {
+          "Symptom": [
+            "irregular vaginal bleeding every 2 weeks",
+            "irregular uterine shape",
+            "blood in cervical os",
+            "age 46",
+            "anemia"
+          ],
+          "Diagnosis": [
+            "endometrial hyperplasia"
+          ],
+          "Treatment-Examination": [
+            "endometrial biopsy"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "irregular vaginal bleeding",
+            "bleeding every two weeks",
+            "irregular uterine shape",
+            "blood in the cervical os",
+            "low hemoglobin concentration",
+            "age 46"
+          ],
+          "Diagnosis": [
+            "endometrial pathology such as hyperplasia or malignancy"
+          ],
+          "Treatment-Examination": [
+            "endometrial biopsy"
+          ]
+        },
+        "spot_check": false
+      }
+    ],
+    "disputed": [
+      {
+        "id": "86-A1",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "irregular vaginal bleeding every 2 weeks",
+            "irregular uterine shape",
+            "blood in cervical os",
+            "age 46",
+            "anemia"
+          ],
+          "Diagnosis": [
+            "endometrial malignancy"
+          ],
+          "Treatment-Examination": [
+            "endometrial biopsy"
+          ]
+        }
+      },
+      {
+        "id": "86-A2",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "hemoglobin 10.2 g/dL",
+            "irregular vaginal bleeding"
+          ],
+          "Diagnosis": [
+            "anemia due to chronic blood loss"
+          ]
+        }
+      },
+      {
+        "id": "86-B0",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "low hemoglobin concentration"
+          ],
+          "Diagnosis": [
+            "possible anemia"
+          ]
+        }
+      }
+    ]
+  },
+  "91": {
+    "agreed": [
+      {
+        "id": "91-AG0",
+        "tuple": {
+          "Symptom": [
+            "WBC 3000/mm³"
+          ],
+          "Diagnosis": [
+            "leukopenia"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "WBC 3000/mm³"
+          ],
+          "Diagnosis": [
+            "leukopenia"
+          ]
+        },
+        "spot_check": true
+      },
+      {
+        "id": "91-AG1",
+        "tuple": {
+          "Symptom": [
+            "reticulocyte count <0.4%",
+            "severe anemia"
+          ],
+          "Diagnosis": [
+            "inadequate bone marrow response"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "very low reticulocyte count <0.4%",
+            "severe anemia"
+          ],
+          "Diagnosis": [
+            "inadequate bone marrow response to anemia"
+          ]
+        },
+        "spot_check": true
+      },
+      {
+        "id": "91-AG2",
+        "tuple": {
+          "Symptom": [
+            "severe sternal pain",
+            "shortness of breath",
+            "coarse breath sounds in lung bases",
+            "sickle cell anemia"
+          ],
+          "Diagnosis": [
+            "acute chest syndrome"
+          ],
+          "Treatment-Other": [
+            "transfusion of packed red blood cells"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "severe sternal pain",
+            "shortness of breath",
+            "coarse breath sounds in both lung bases",
+            "severe anemia"
+          ],
+          "Diagnosis": [
+            "potential acute chest syndrome"
+          ],
+          "Treatment-Other": [
+            "transfusion of packed red blood cells"
+          ]
+        },
+        "spot_check": false
+      },
+      {
+        "id": "91-AG3",
+        "tuple": {
+          "Symptom": [
+            "hematocrit 18.0%",
+            "hemoglobin 5.7 g/dL",
+            "severe sternal pain"
+          ],
+          "Diagnosis": [
+            "severe anemia"
+          ],
+          "Treatment-Other": [
+            "transfusion of packed red blood cells"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "hematocrit 18.0%",
+            "hemoglobin 5.7 g/dL",
+            "shortness of breath",
+            "severe sternal pain"
+          ],
+          "Diagnosis": [
+            "severe anemia"
+          ],
+          "Treatment-Other": [
+            "transfusion of packed red blood cells"
+          ]
+        },
+        "spot_check": true
+      }
+    ],
+    "disputed": [
+      {
+        "id": "91-A0",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "hematocrit 18.0%",
+            "hemoglobin 5.7 g/dL"
+          ],
+          "Diagnosis": [
+            "severe anemia"
+          ]
+        }
+      },
+      {
+        "id": "91-A3",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "sickle cell anemia"
+          ],
+          "Complication": [
+            "vaso-occlusive crisis"
+          ]
+        }
+      },
+      {
+        "id": "91-A4",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "sickle cell anemia"
+          ],
+          "Complication": [
+            "acute chest syndrome"
+          ]
+        }
+      },
+      {
+        "id": "91-A5",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "severe sternal pain",
+            "sickle cell anemia"
+          ],
+          "Diagnosis": [
+            "vaso-occlusive crisis"
+          ]
+        }
+      },
+      {
+        "id": "91-B3",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "severe sternal pain"
+          ],
+          "Diagnosis": [
+            "sickle cell disease"
+          ],
+          "Complication": [
+            "vaso-occlusive crisis"
+          ]
+        }
+      },
+      {
+        "id": "91-B4",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "severe sternal pain",
+            "shortness of breath",
+            "coarse breath sounds in both lung bases"
+          ],
+          "Diagnosis": [
+            "sickle cell disease"
+          ],
+          "Complication": [
+            "acute chest syndrome"
+          ]
+        }
+      }
+    ]
+  },
+  "92": {
+    "agreed": [
+      {
+        "id": "92-AG0",
+        "tuple": {
+          "Symptom": [
+            "fever",
+            "rhonchi",
+            "right lower lobe infiltrate"
+          ],
+          "Diagnosis": [
+            "bacterial pneumonia"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "fever",
+            "hypotension",
+            "rhonchi",
+            "right lower lobe infiltrate"
+          ],
+          "Diagnosis": [
+            "likely bacterial pneumonia"
+          ]
+        },
+        "spot_check": true
+      }
+    ],
+    "disputed": [
+      {
+        "id": "92-A1",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "Parkinson disease"
+          ],
+          "Complication": [
+            "dysphagia"
+          ]
+        }
+      },
+      {
+        "id": "92-A2",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "Parkinson disease",
+            "pneumonia"
+          ],
+          "Diagnosis": [
+            "aspiration risk"
+          ],
+          "Treatment-Examination": [
+            "swallowing evaluation"
+          ]
+        }
+      },
+      {
+        "id": "92-A3",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "dysphagia"
+          ],
+          "Complication": [
+            "aspiration pneumonia"
+          ]
+        }
+      },
+      {
+        "id": "92-A4",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "dysphagia"
+          ],
+          "Treatment-Other": [
+            "dietary modifications"
+          ]
+        }
+      },
+      {
+        "id": "92-A5",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "lethargy",
+            "decreased ambulation"
+          ],
+          "Diagnosis": [
+            "decline in functional status"
+          ]
+        }
+      },
+      {
+        "id": "92-B1",
+        "source": "B",
+        "tuple": {
+          "Diagnosis": [
+            "Parkinson's disease"
+          ],
+          "Complication": [
+            "swallowing difficulties (dysphagia)"
+          ]
+        }
+      },
+      {
+        "id": "92-B2",
+        "source": "B",
+        "tuple": {
+          "Diagnosis": [
+            "Parkinson's disease"
+          ],
+          "Complication": [
+            "aspiration pneumonia"
+          ]
+        }
+      },
+      {
+        "id": "92-B3",
+        "source": "B",
+        "tuple": {
+          "Diagnosis": [
+            "Parkinson's disease"
+          ],
+          "Treatment-Examination": [
+            "swallowing evaluation"
+          ]
+        }
+      },
+      {
+        "id": "92-B4",
+        "source": "B",
+        "tuple": {
+          "Diagnosis": [
+            "risk of aspiration"
+          ],
+          "Treatment-Other": [
+            "dietary modifications"
+          ]
+        }
+      }
+    ]
+  },
+  "94": {
+    "agreed": [
+      {
+        "id": "94-AG0",
+        "tuple": {
+          "Diagnosis": [
+            "Hodgkin lymphoma"
+          ],
+          "Complication": [
+            "cardiovascular disease"
+          ]
+        },
+        "alt_B": {
+          "Diagnosis": [
+            "Hodgkin lymphoma treatment history"
+          ],
+          "Complication": [
+            "cardiovascular disease"
+          ]
+        },
+        "spot_check": false
+      },
+      {
+        "id": "94-AG1",
+        "tuple": {
+          "Diagnosis": [
+            "Hodgkin lymphoma"
+          ],
+          "Complication": [
+            "pulmonary complications"
+          ]
+        },
+        "alt_B": {
+          "Diagnosis": [
+            "Hodgkin lymphoma treatment history"
+          ],
+          "Complication": [
+            "pulmonary complications"
+          ]
+        },
+        "spot_check": true
+      }
+    ],
+    "disputed": [
+      {
+        "id": "94-A0",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "Hodgkin lymphoma"
+          ],
+          "Complication": [
+            "secondary breast cancer"
+          ]
+        }
+      },
+      {
+        "id": "94-A1",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "Hodgkin lymphoma"
+          ],
+          "Complication": [
+            "secondary lung cancer"
+          ]
+        }
+      },
+      {
+        "id": "94-A2",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "Hodgkin lymphoma"
+          ],
+          "Complication": [
+            "secondary thyroid cancer"
+          ]
+        }
+      },
+      {
+        "id": "94-A5",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "history of radiation to the neck area"
+          ],
+          "Diagnosis": [
+            "thyroid cancer"
+          ],
+          "Treatment-Examination": [
+            "regular thyroid screening"
+          ]
+        }
+      },
+      {
+        "id": "94-A6",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "history of chemotherapy",
+            "history of radiation therapy"
+          ],
+          "Diagnosis": [
+            "cardiac complications of chemotherapy and radiation"
+          ],
+          "Treatment-Examination": [
+            "echocardiography"
+          ]
+        }
+      },
+      {
+        "id": "94-B0",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "history of Hodgkin lymphoma treated with radiation and chemotherapy"
+          ],
+          "Diagnosis": [
+            "Hodgkin lymphoma treatment history"
+          ],
+          "Complication": [
+            "secondary cancers"
+          ]
+        }
+      },
+      {
+        "id": "94-B1",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "radiation exposure"
+          ],
+          "Diagnosis": [
+            "Hodgkin lymphoma treatment history"
+          ],
+          "Complication": [
+            "breast cancer"
+          ]
+        }
+      },
+      {
+        "id": "94-B2",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "radiation exposure"
+          ],
+          "Diagnosis": [
+            "Hodgkin lymphoma treatment history"
+          ],
+          "Complication": [
+            "lung cancer"
+          ]
+        }
+      },
+      {
+        "id": "94-B3",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "radiation exposure"
+          ],
+          "Diagnosis": [
+            "Hodgkin lymphoma treatment history"
+          ],
+          "Complication": [
+            "thyroid cancer"
+          ]
+        }
+      },
+      {
+        "id": "94-B6",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "received radiation to the neck area"
+          ],
+          "Diagnosis": [
+            "risk for thyroid malignancies"
+          ],
+          "Treatment-Examination": [
+            "regular thyroid screening"
+          ]
+        }
+      },
+      {
+        "id": "94-B7",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "history of Hodgkin lymphoma treated with chemotherapy and radiation therapy"
+          ],
+          "Diagnosis": [
+            "potential cardiac complications"
+          ],
+          "Treatment-Examination": [
+            "echocardiogram"
+          ]
+        }
+      }
+    ]
+  },
+  "96": {
+    "agreed": [
+      {
+        "id": "96-AG0",
+        "tuple": {
+          "Symptom": [
+            "history of breast cancer",
+            "severe mid-back pain",
+            "pain worse with walking",
+            "weakness 3/5 right lower extremity",
+            "hyperactive reflexes on the right",
+            "decreased sensation in both lower extremities",
+            "favoring right leg"
+          ],
+          "Diagnosis": [
+            "metastatic disease to the spine"
+          ],
+          "Treatment-Examination": [
+            "MRI of the thoracic spine"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "history of breast cancer",
+            "severe mid-back pain",
+            "pain worse with walking",
+            "right leg favoring",
+            "right lower extremity weakness",
+            "hyperactive right reflexes",
+            "decreased lower extremity sensation"
+          ],
+          "Diagnosis": [
+            "metastatic disease to the spine"
+          ],
+          "Treatment-Examination": [
+            "MRI of the thoracic spine"
+          ]
+        },
+        "spot_check": false
+      }
+    ],
+    "disputed": [
+      {
+        "id": "96-A1",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "history of breast cancer",
+            "severe mid-back pain",
+            "weakness 3/5 right lower extremity",
+            "hyperactive reflexes on the right",
+            "decreased sensation in both lower extremities"
+          ],
+          "Diagnosis": [
+            "spinal cord compression"
+          ],
+          "Treatment-Examination": [
+            "MRI of the thoracic spine"
+          ]
+        }
+      },
+      {
+        "id": "96-A2",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "spinal cord compression"
+          ],
+          "Complication": [
+            "permanent neurological deficits"
+          ]
+        }
+      },
+      {
+        "id": "96-A3",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "fever 38.0°C"
+          ],
+          "Diagnosis": [
+            "infectious or inflammatory process"
+          ]
+        }
+      },
+      {
+        "id": "96-B1",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "history of breast cancer",
+            "acute onset back pain",
+            "neurological deficits",
+            "right lower extremity weakness",
+            "altered reflexes",
+            "decreased lower extremity sensation"
+          ],
+          "Diagnosis": [
+            "spinal cord compression"
+          ],
+          "Treatment-Examination": [
+            "MRI of the thoracic spine"
+          ]
+        }
+      },
+      {
+        "id": "96-B2",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "history of breast cancer",
+            "acute onset back pain",
+            "neurological deficits"
+          ],
+          "Diagnosis": [
+            "spinal cord compression due to metastatic disease"
+          ],
+          "Complication": [
+            "permanent neurological deficits"
+          ]
+        }
+      },
+      {
+        "id": "96-B3",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "fever"
+          ],
+          "Diagnosis": [
+            "underlying infectious or inflammatory process"
+          ]
+        }
+      }
+    ]
+  },
+  "97": {
+    "agreed": [
+      {
+        "id": "97-AG0",
+        "tuple": {
+          "Symptom": [
+            "sickle cell disease",
+            "fever",
+            "severe back pain",
+            "recent hospitalization for similar symptoms",
+            "recurrence with increased severity",
+            "tenderness over lumbar spine without fluctuation",
+            "non-palpable spleen"
+          ],
+          "Diagnosis": [
+            "osteomyelitis"
+          ],
+          "Treatment-Examination": [
+            "MRI of the lumbar spine"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "sickle cell disease",
+            "fever",
+            "severe bone pain",
+            "back pain",
+            "thigh pain",
+            "recent hospitalization for similar symptoms",
+            "recurrent symptoms with increased severity",
+            "lumbar spine tenderness without fluctuation"
+          ],
+          "Diagnosis": [
+            "osteomyelitis"
+          ],
+          "Treatment-Examination": [
+            "MRI of the lumbar spine"
+          ]
+        },
+        "spot_check": false
+      },
+      {
+        "id": "97-AG1",
+        "tuple": {
+          "Symptom": [
+            "sickle cell disease",
+            "fever",
+            "severe back pain",
+            "recent vaso-occlusive crisis",
+            "tenderness over lumbar spine without fluctuation"
+          ],
+          "Diagnosis": [
+            "spinal infarct"
+          ],
+          "Treatment-Examination": [
+            "MRI of the lumbar spine"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "sickle cell disease",
+            "fever",
+            "severe bone pain",
+            "back pain",
+            "thigh pain",
+            "recent hospitalization for similar symptoms",
+            "recurrent symptoms with increased severity",
+            "lumbar spine tenderness without fluctuation"
+          ],
+          "Diagnosis": [
+            "spinal infarct"
+          ],
+          "Treatment-Examination": [
+            "MRI of the lumbar spine"
+          ]
+        },
+        "spot_check": false
+      }
+    ],
+    "disputed": [
+      {
+        "id": "97-A2",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "sickle cell disease"
+          ],
+          "Complication": [
+            "osteomyelitis"
+          ]
+        }
+      },
+      {
+        "id": "97-A3",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "sickle cell disease"
+          ],
+          "Complication": [
+            "spinal infarct"
+          ]
+        }
+      },
+      {
+        "id": "97-A4",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "spleen not palpated",
+            "repeated vaso-occlusive events"
+          ],
+          "Diagnosis": [
+            "functional asplenia"
+          ],
+          "Complication": [
+            "increased risk of infection"
+          ]
+        }
+      },
+      {
+        "id": "97-B2",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "absence of splenomegaly"
+          ],
+          "Diagnosis": [
+            "non-functional spleen"
+          ],
+          "Complication": [
+            "infections"
+          ]
+        }
+      }
+    ]
+  },
+  "99": {
+    "agreed": [
+      {
+        "id": "99-AG0",
+        "tuple": {
+          "Symptom": [
+            "right lower quadrant abdominal pain",
+            "nausea",
+            "fever",
+            "tachycardia",
+            "sudden onset of pain",
+            "right lower quadrant tenderness",
+            "pain rating 6 out of 10"
+          ],
+          "Diagnosis": [
+            "acute appendicitis"
+          ],
+          "Treatment-Medication": [
+            "morphine"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "right lower quadrant abdominal pain",
+            "nausea",
+            "fever",
+            "tachycardia",
+            "sudden onset of pain",
+            "right lower quadrant tenderness",
+            "pain rating of 6 out of 10"
+          ],
+          "Diagnosis": [
+            "acute appendicitis"
+          ],
+          "Treatment-Medication": [
+            "morphine"
+          ]
+        },
+        "spot_check": false
+      }
+    ],
+    "disputed": [
+      {
+        "id": "99-A1",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "right lower quadrant abdominal pain",
+            "right lower quadrant tenderness",
+            "fever",
+            "tachycardia"
+          ],
+          "Diagnosis": [
+            "acute appendicitis"
+          ],
+          "Treatment-Other": [
+            "surgical evaluation"
+          ]
+        }
+      },
+      {
+        "id": "99-B1",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "elevated temperature",
+            "tachycardia"
+          ],
+          "Diagnosis": [
+            "acute appendicitis"
+          ],
+          "Complication": [
+            "systemic response"
+          ]
+        }
+      }
+    ]
+  },
+  "100": {
+    "agreed": [
+      {
+        "id": "100-AG0",
+        "tuple": {
+          "Symptom": [
+            "bladder distention",
+            "bilateral hydronephrosis",
+            "reduced urinary output",
+            "abdominal pain",
+            "history of catheterization",
+            "neurological deficits"
+          ],
+          "Diagnosis": [
+            "urinary obstruction"
+          ],
+          "Treatment-Other": [
+            "suprapubic catheter placement"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "reduced urinary output",
+            "abdominal pain",
+            "nausea",
+            "lethargy",
+            "bladder distention",
+            "bilateral hydronephrosis",
+            "history of catheterization",
+            "neurological deficits"
+          ],
+          "Diagnosis": [
+            "urinary obstruction"
+          ],
+          "Treatment-Other": [
+            "suprapubic catheter placement"
+          ]
+        },
+        "spot_check": false
+      },
+      {
+        "id": "100-AG1",
+        "tuple": {
+          "Symptom": [
+            "elevated serum urea nitrogen",
+            "elevated creatinine",
+            "hydronephrosis"
+          ],
+          "Diagnosis": [
+            "acute kidney injury"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "elevated serum urea nitrogen",
+            "elevated creatinine"
+          ],
+          "Diagnosis": [
+            "acute kidney injury"
+          ]
+        },
+        "spot_check": false
+      },
+      {
+        "id": "100-AG2",
+        "tuple": {
+          "Symptom": [
+            "elevated potassium level"
+          ],
+          "Diagnosis": [
+            "hyperkalemia"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "elevated potassium level"
+          ],
+          "Diagnosis": [
+            "hyperkalemia"
+          ]
+        },
+        "spot_check": false
+      },
+      {
+        "id": "100-AG3",
+        "tuple": {
+          "Symptom": [
+            "jugular venous distention",
+            "pedal edema"
+          ],
+          "Diagnosis": [
+            "fluid overload"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "jugular venous distention",
+            "pedal edema"
+          ],
+          "Diagnosis": [
+            "fluid overload"
+          ]
+        },
+        "spot_check": false
+      },
+      {
+        "id": "100-AG4",
+        "tuple": {
+          "Diagnosis": [
+            "urinary obstruction"
+          ],
+          "Complication": [
+            "acute kidney injury"
+          ]
+        },
+        "alt_B": {
+          "Diagnosis": [
+            "urinary obstruction"
+          ],
+          "Complication": [
+            "acute kidney injury"
+          ]
+        },
+        "spot_check": false
+      }
+    ],
+    "disputed": [
+      {
+        "id": "100-B5",
+        "source": "B",
+        "tuple": {
+          "Diagnosis": [
+            "urinary obstruction"
+          ],
+          "Complication": [
+            "further renal damage"
+          ]
+        }
+      }
+    ]
+  },
+  "103": {
+    "agreed": [
+      {
+        "id": "103-AG0",
+        "tuple": {
+          "Symptom": [
+            "PPD skin test 15 mm induration"
+          ],
+          "Diagnosis": [
+            "latent tuberculosis"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "PPD skin test showing 15 mm of induration"
+          ],
+          "Diagnosis": [
+            "possible latent tuberculosis"
+          ]
+        },
+        "spot_check": false
+      }
+    ],
+    "disputed": [
+      {
+        "id": "103-A0",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "hot flushes awakening her from sleep",
+            "increased irritability",
+            "age 54",
+            "history of hysterectomy"
+          ],
+          "Diagnosis": [
+            "menopause"
+          ],
+          "Treatment-Medication": [
+            "conjugated estrogen"
+          ]
+        }
+      },
+      {
+        "id": "103-A1",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "hot flushes awakening her from sleep",
+            "increased irritability",
+            "age 54",
+            "history of hysterectomy"
+          ],
+          "Diagnosis": [
+            "menopause"
+          ],
+          "Treatment-Medication": [
+            "hormone replacement therapy"
+          ]
+        }
+      },
+      {
+        "id": "103-B0",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "hot flushes",
+            "increased irritability",
+            "age 54",
+            "history of hysterectomy"
+          ],
+          "Diagnosis": [
+            "menopausal symptoms"
+          ],
+          "Treatment-Medication": [
+            "hormone replacement therapy"
+          ]
+        }
+      },
+      {
+        "id": "103-B1",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "hot flushes",
+            "increased irritability",
+            "age 54",
+            "history of hysterectomy"
+          ],
+          "Diagnosis": [
+            "menopausal symptoms"
+          ],
+          "Treatment-Medication": [
+            "conjugated estrogen"
+          ]
+        }
+      }
+    ]
+  },
+  "107": {
+    "agreed": [
+      {
+        "id": "107-AG0",
+        "tuple": {
+          "Symptom": [
+            "white patches on tongue and buccal mucosa",
+            "lesions do not scrape off",
+            "3-week-old infant"
+          ],
+          "Diagnosis": [
+            "oral thrush (candidiasis)"
+          ],
+          "Treatment-Medication": [
+            "nystatin"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "3-week-old infant",
+            "white lesions in the mouth that do not scrape off"
+          ],
+          "Diagnosis": [
+            "oral thrush (candidiasis)"
+          ],
+          "Treatment-Medication": [
+            "Nystatin"
+          ]
+        },
+        "spot_check": false
+      },
+      {
+        "id": "107-AG1",
+        "tuple": {
+          "Diagnosis": [
+            "oral thrush (candidiasis)"
+          ],
+          "Complication": [
+            "feeding difficulties"
+          ]
+        },
+        "alt_B": {
+          "Diagnosis": [
+            "oral thrush"
+          ],
+          "Complication": [
+            "feeding difficulties"
+          ]
+        },
+        "spot_check": false
+      },
+      {
+        "id": "107-AG2",
+        "tuple": {
+          "Diagnosis": [
+            "oral thrush (candidiasis)"
+          ],
+          "Complication": [
+            "discomfort"
+          ]
+        },
+        "alt_B": {
+          "Diagnosis": [
+            "oral thrush"
+          ],
+          "Complication": [
+            "discomfort"
+          ]
+        },
+        "spot_check": false
+      }
+    ],
+    "disputed": [
+      {
+        "id": "107-B1",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "white patches in the mouth that do not scrape off"
+          ],
+          "Diagnosis": [
+            "fungal infection"
+          ]
+        }
+      }
+    ]
+  },
+  "119": {
+    "agreed": [
+      {
+        "id": "119-AG0",
+        "tuple": {
+          "Symptom": [
+            "barking cough",
+            "stridor",
+            "labored breathing",
+            "runny nose",
+            "fever",
+            "tachypnea"
+          ],
+          "Diagnosis": [
+            "viral croup"
+          ],
+          "Treatment-Medication": [
+            "nebulized racemic epinephrine"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "barking cough",
+            "stridor",
+            "labored breathing",
+            "runny nose",
+            "acute respiratory symptoms",
+            "fever",
+            "tachypnea",
+            "preceding upper respiratory infection",
+            "age of the child"
+          ],
+          "Diagnosis": [
+            "viral croup"
+          ],
+          "Treatment-Medication": [
+            "nebulized racemic epinephrine"
+          ]
+        },
+        "spot_check": true
+      },
+      {
+        "id": "119-AG1",
+        "tuple": {
+          "Symptom": [
+            "barking cough",
+            "stridor",
+            "labored breathing",
+            "runny nose",
+            "fever",
+            "tachypnea"
+          ],
+          "Diagnosis": [
+            "viral croup"
+          ],
+          "Treatment-Medication": [
+            "oral dexamethasone"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "barking cough",
+            "stridor",
+            "labored breathing",
+            "runny nose",
+            "acute respiratory symptoms",
+            "fever",
+            "tachypnea",
+            "preceding upper respiratory infection",
+            "age of the child",
+            "persistent stridor",
+            "persistent tachypnea"
+          ],
+          "Diagnosis": [
+            "viral croup"
+          ],
+          "Treatment-Medication": [
+            "oral dexamethasone therapy"
+          ]
+        },
+        "spot_check": false
+      },
+      {
+        "id": "119-AG2",
+        "tuple": {
+          "Symptom": [
+            "oxygen saturation 89%"
+          ],
+          "Diagnosis": [
+            "viral croup"
+          ],
+          "Complication": [
+            "hypoxia"
+          ]
+        },
+        "alt_B": {
+          "Symptom": [
+            "barking cough",
+            "stridor",
+            "labored breathing",
+            "runny nose",
+            "acute respiratory symptoms",
+            "fever",
+            "tachypnea",
+            "preceding upper respiratory infection",
+            "age of the child",
+            "oxygen saturation of 89%"
+          ],
+          "Diagnosis": [
+            "viral croup"
+          ],
+          "Complication": [
+            "hypoxia"
+          ]
+        },
+        "spot_check": false
+      }
+    ],
+    "disputed": [
+      {
+        "id": "119-A2",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "viral croup"
+          ],
+          "Complication": [
+            "airway obstruction"
+          ]
+        }
+      },
+      {
+        "id": "119-A3",
+        "source": "A",
+        "tuple": {
+          "Diagnosis": [
+            "viral croup"
+          ],
+          "Complication": [
+            "respiratory failure"
+          ]
+        }
+      },
+      {
+        "id": "119-A5",
+        "source": "A",
+        "tuple": {
+          "Symptom": [
+            "fever",
+            "tachypnea",
+            "labored breathing",
+            "stridor"
+          ],
+          "Diagnosis": [
+            "upper airway obstruction"
+          ]
+        }
+      },
+      {
+        "id": "119-B0",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "barking cough",
+            "stridor",
+            "labored breathing",
+            "runny nose",
+            "acute respiratory symptoms",
+            "fever",
+            "tachypnea",
+            "preceding upper respiratory infection",
+            "age of the child"
+          ],
+          "Diagnosis": [
+            "viral croup"
+          ],
+          "Complication": [
+            "airway inflammation and narrowing"
+          ]
+        }
+      },
+      {
+        "id": "119-B1",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "barking cough",
+            "stridor",
+            "labored breathing",
+            "runny nose",
+            "acute respiratory symptoms",
+            "fever",
+            "tachypnea",
+            "preceding upper respiratory infection",
+            "age of the child"
+          ],
+          "Diagnosis": [
+            "viral croup"
+          ],
+          "Complication": [
+            "significant airway obstruction"
+          ]
+        }
+      },
+      {
+        "id": "119-B2",
+        "source": "B",
+        "tuple": {
+          "Symptom": [
+            "barking cough",
+            "stridor",
+            "labored breathing",
+            "runny nose",
+            "acute respiratory symptoms",
+            "fever",
+            "tachypnea",
+            "preceding upper respiratory infection",
+            "age of the child"
+          ],
+          "Diagnosis": [
+            "viral croup"
+          ],
+          "Complication": [
+            "respiratory failure"
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -7,10 +7,11 @@ import requests
 from fuzzywuzzy import process  
 from flask import Flask, jsonify, request, Blueprint, render_template, abort, send_from_directory
 from dotenv import load_dotenv
-load_dotenv()
+load_dotenv()  # backend/.env if present
+load_dotenv(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '.env'))  # repository-level .env
 
 openai.api_key = os.getenv('OPENAI_API_KEY')
-openai.api_base = os.getenv('OPENAI_API_BASE')
+openai.api_base = os.getenv('OPENAI_API_BASE') or os.getenv('OPENAI_BASE_URL', 'https://api.zjuqx.cn/v1')
 umls_api_key = os.getenv('UMLS_API_KEY')
 
 
@@ -63,13 +64,16 @@ def process_text(user_arr):
     msg = msg + prompt_arr
 
     openai_response = openai.ChatCompletion.create(
-        model='gpt-3.5-turbo',
+        model=os.getenv('MEDCHECK_MODEL', 'openai/gpt-4o-mini'),  # GPT-3.5 Turbo is no longer served
         max_tokens=2048,
         temperature=0,
         messages=msg,
         # stream=True
     )
+
     generated_text = openai_response['choices'][0]['message']['content']
+
+    print(generated_text)
 
     matches = re.findall(r'\{.*?\}', generated_text)
       

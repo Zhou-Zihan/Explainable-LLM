@@ -1,0 +1,11 @@
+{
+  "entity_category_kappa": 0.9830827067669176,
+  "entities_matched_by_text": 297,
+  "entity_type_conflicts": 3,
+  "entity_f1_type_sensitive": 0.7798408488063661,
+  "tuple_f1": 0.49572649572649574,
+  "tuples_A": 125,
+  "tuples_B": 109,
+  "tuples_agreed": 58,
+  "tuples_to_review": 118
+}
