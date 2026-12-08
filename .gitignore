@@ -2,3 +2,6 @@
 .env
 __pycache__/
 *.pyc
+backend/database/full_database.db
+backend/cache/
+evaluation/user_study/study_data/

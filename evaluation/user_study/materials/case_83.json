@@ -1,0 +1,1996 @@
+{
+ "turns": [
+  {
+   "user": "I am a 22-year-old woman. I came to the emergency department because of a 5-day history of sore throat and fever. During the past 3 days, I have also noticed a change in my voice and have had increased pain with swallowing. I have been taking acetaminophen since my symptoms began.",
+   "assistant": "Thank you for providing your symptoms. Based on your description, you have been experiencing a sore throat and fever for five days, along with a change in your voice and increased pain while swallowing over the past three days. \n\nThese symptoms suggest a possible case of acute pharyngitis or tonsillitis, which can be caused by viral or bacterial infections. The presence of fever and severe throat pain, especially with difficulty swallowing, raises the suspicion for a bacterial infection, such as streptococcal pharyngitis (strep throat). The change in voice could indicate swelling of the throat or larynx, which can occur with significant inflammation.\n\nGiven that you have been taking acetaminophen for symptom relief, it is important to consider further evaluation. A throat examination is warranted to check for signs of bacterial infection, such as exudates on the tonsils or swollen lymph nodes. A rapid strep test or throat culture may be necessary to confirm the diagnosis. \n\nIf a bacterial infection is confirmed, antibiotics would be the appropriate treatment. Complications of untreated strep throat can include rheumatic fever or peritonsillar abscess, which can lead to more severe throat pain and difficulty breathing.\n\nIn summary, your symptoms suggest a likely diagnosis of acute pharyngitis or tonsillitis, potentially of bacterial origin. I recommend a throat examination and possibly a rapid strep test to guide treatment.",
+   "tuples": [
+    {
+     "Symptom": [
+      "sore throat",
+      "fever",
+      "change in voice",
+      "increased pain with swallowing"
+     ],
+     "Diagnosis": [
+      "acute pharyngitis or tonsillitis"
+     ],
+     "Treatment-Examination": [
+      "throat examination",
+      "rapid strep test"
+     ]
+    }
+   ]
+  },
+  {
+   "user": "My medical history is unremarkable and I take no routine medications.",
+   "assistant": "Thank you for providing additional information about your medical history. Since you have an unremarkable medical history and are not taking any routine medications, this suggests that your current symptoms are likely acute and not related to any chronic conditions or medication interactions.\n\nGiven your age and the acute onset of symptoms, the likelihood of a viral infection remains high, but bacterial infections, particularly streptococcal pharyngitis, should still be considered. The absence of any chronic illnesses or medications reduces the complexity of your case, making it more straightforward to focus on the acute symptoms you are experiencing.\n\nAs previously mentioned, a thorough throat examination and possibly a rapid strep test are essential to determine the exact cause of your symptoms. If the test confirms a bacterial infection, appropriate antibiotic treatment can be initiated. \n\nIt's also important to monitor for any complications, such as the development of a peritonsillar abscess, which can occur if the infection is severe and untreated.\n\nIn summary, your unremarkable medical history supports the likelihood of an acute infection, and I recommend proceeding with the throat examination and testing.",
+   "tuples": [
+    {
+     "Symptom": [
+      "sore throat",
+      "fever",
+      "change in voice",
+      "increased pain with swallowing"
+     ],
+     "Diagnosis": [
+      "acute pharyngitis or tonsillitis"
+     ],
+     "Treatment-Examination": [
+      "throat examination",
+      "rapid strep test"
+     ]
+    }
+   ]
+  },
+  {
+   "user": "My vital signs are temperature 40.0°C (104.0°F), pulse 130/min, respirations 18/min, and blood pressure 102/66 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 97%. Examination of the oropharynx shows erythema, edema, and anterior displacement of the right side of the soft palate. The uvula is deviated to the left. There is a white exudate on the right tonsil. Trismus is noted. Palpation of the neck discloses enlarged, tender, mobile anterior cervical lymph nodes.",
+   "assistant": "Thank you for providing your vital signs and examination findings. Your elevated temperature of 40.0°C (104.0°F) and tachycardia with a pulse of 130/min indicate a significant systemic response, likely due to infection. The examination findings of erythema, edema, and anterior displacement of the right side of the soft palate, along with the deviation of the uvula to the left, are particularly concerning for a peritonsillar abscess. The presence of white exudate on the right tonsil further supports the likelihood of a bacterial infection, possibly streptococcal in nature.\n\nTrismus, or difficulty opening the mouth, along with the tender, enlarged anterior cervical lymph nodes, suggests significant inflammation and possible involvement of surrounding structures. These findings raise the concern for complications such as a peritonsillar abscess, which can lead to airway obstruction if not addressed promptly.\n\nGiven these findings, immediate management is crucial. A throat examination should be followed by imaging, such as a CT scan of the neck, to assess for the presence of an abscess. If an abscess is confirmed, drainage may be necessary, along with the initiation of intravenous antibiotics to manage the infection effectively.\n\nIn summary, your clinical presentation is highly suggestive of a peritonsillar abscess secondary to acute bacterial tonsillitis. Prompt evaluation and management are essential to prevent complications.",
+   "tuples": [
+    {
+     "Symptom": [
+      "sore throat",
+      "fever",
+      "change in voice",
+      "increased pain with swallowing",
+      "trismus"
+     ],
+     "Diagnosis": [
+      "peritonsillar abscess"
+     ],
+     "Complication": [
+      "airway obstruction"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "peritonsillar abscess"
+     ],
+     "Treatment-Examination": [
+      "CT scan of the neck"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "peritonsillar abscess"
+     ],
+     "Treatment-Other": [
+      "drainage of abscess",
+      "intravenous antibiotics"
+     ]
+    }
+   ]
+  },
+  {
+   "user": "My question is: In addition to antibiotic therapy, which of the following is the most appropriate management? (A) Incision and drainage (B) Intravenous methylprednisolone therapy (C) Oral nystatin therapy (D) Salt water gargle (E) Tonsillectomy",
+   "assistant": "Given your clinical presentation of a peritonsillar abscess, the most appropriate management in addition to antibiotic therapy is (A) Incision and drainage. \n\nIncision and drainage are critical for managing a peritonsillar abscess, as it helps to relieve the pressure, reduce pain, and prevent complications such as airway obstruction. While antibiotics are essential for treating the underlying infection, they may not be sufficient alone to resolve the abscess. \n\nThe other options are less appropriate in this context:\n- (B) Intravenous methylprednisolone therapy is not indicated for treating an abscess and could potentially worsen the infection by suppressing the immune response.\n- (C) Oral nystatin therapy is used for fungal infections, which is not relevant here.\n- (D) Salt water gargle may provide some symptomatic relief but will not address the abscess itself.\n- (E) Tonsillectomy is a surgical procedure that is typically reserved for recurrent tonsillitis or other chronic conditions, not for acute management of an abscess.\n\nIn summary, the best course of action for your condition, alongside antibiotic therapy, is to proceed with incision and drainage of the abscess.",
+   "tuples": [
+    {
+     "Diagnosis": [
+      "peritonsillar abscess"
+     ],
+     "Treatment-Other": [
+      "incision and drainage"
+     ]
+    }
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "id": "n0",
+   "type": "Symptom",
+   "label": "sore throat",
+   "aliases": [
+    "sore throat"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n1",
+   "type": "Symptom",
+   "label": "fever",
+   "aliases": [
+    "fever"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n2",
+   "type": "Symptom",
+   "label": "change in voice",
+   "aliases": [
+    "change in voice"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n3",
+   "type": "Symptom",
+   "label": "increased pain with swallowing",
+   "aliases": [
+    "increased pain with swallowing"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n4",
+   "type": "Diagnosis",
+   "label": "acute pharyngitis or tonsillitis",
+   "aliases": [
+    "acute pharyngitis or tonsillitis"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n5",
+   "type": "Treatment-Examination",
+   "label": "throat examination",
+   "aliases": [
+    "throat examination"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n6",
+   "type": "Treatment-Examination",
+   "label": "rapid strep test",
+   "aliases": [
+    "rapid strep test"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n7",
+   "type": "Symptom",
+   "label": "trismus",
+   "aliases": [
+    "trismus"
+   ],
+   "first_turn": 2
+  },
+  {
+   "id": "n8",
+   "type": "Diagnosis",
+   "label": "peritonsillar abscess",
+   "aliases": [
+    "peritonsillar abscess"
+   ],
+   "first_turn": 2
+  },
+  {
+   "id": "n9",
+   "type": "Complication",
+   "label": "airway obstruction",
+   "aliases": [
+    "airway obstruction"
+   ],
+   "first_turn": 2
+  },
+  {
+   "id": "n10",
+   "type": "Treatment-Examination",
+   "label": "CT scan of the neck",
+   "aliases": [
+    "CT scan of the neck"
+   ],
+   "first_turn": 2
+  },
+  {
+   "id": "n11",
+   "type": "Treatment-Other",
+   "label": "drainage of abscess",
+   "aliases": [
+    "drainage of abscess"
+   ],
+   "first_turn": 2
+  },
+  {
+   "id": "n12",
+   "type": "Treatment-Other",
+   "label": "intravenous antibiotics",
+   "aliases": [
+    "intravenous antibiotics"
+   ],
+   "first_turn": 2
+  },
+  {
+   "id": "n13",
+   "type": "Treatment-Other",
+   "label": "incision and drainage",
+   "aliases": [
+    "incision and drainage"
+   ],
+   "first_turn": 3
+  }
+ ],
+ "views": [
+  {
+   "turn": 0,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Symptom",
+     "label": "sore throat",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n4",
+     "type": "Diagnosis",
+     "label": "acute pharyngitis or tonsillitis",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n1",
+     "type": "Symptom",
+     "label": "fever",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n2",
+     "type": "Symptom",
+     "label": "change in voice",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n3",
+     "type": "Symptom",
+     "label": "increased pain with swallowing",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n5",
+     "type": "Treatment-Examination",
+     "label": "throat examination",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n6",
+     "type": "Treatment-Examination",
+     "label": "rapid strep test",
+     "current": true,
+     "new": true
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n4",
+     "current": true,
+     "status": "confirmed",
+     "evidence_source": "UMLS",
+     "relation": "associated_with",
+     "matched": "Sore Throat associated_with pharyngitis"
+    },
+    {
+     "source": "n1",
+     "target": "n4",
+     "current": true,
+     "status": "confirmed",
+     "evidence_source": "UMLS",
+     "relation": "clinically_associated_with",
+     "matched": "Fever clinically_associated_with PHARYNGITIS"
+    },
+    {
+     "source": "n2",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n6",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "turn": 1,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Symptom",
+     "label": "sore throat",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n4",
+     "type": "Diagnosis",
+     "label": "acute pharyngitis or tonsillitis",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n1",
+     "type": "Symptom",
+     "label": "fever",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n2",
+     "type": "Symptom",
+     "label": "change in voice",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n3",
+     "type": "Symptom",
+     "label": "increased pain with swallowing",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n5",
+     "type": "Treatment-Examination",
+     "label": "throat examination",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n6",
+     "type": "Treatment-Examination",
+     "label": "rapid strep test",
+     "current": true,
+     "new": false
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n4",
+     "current": true,
+     "status": "confirmed",
+     "evidence_source": "UMLS",
+     "relation": "associated_with",
+     "matched": "Sore Throat associated_with pharyngitis"
+    },
+    {
+     "source": "n1",
+     "target": "n4",
+     "current": true,
+     "status": "confirmed",
+     "evidence_source": "UMLS",
+     "relation": "clinically_associated_with",
+     "matched": "Fever clinically_associated_with PHARYNGITIS"
+    },
+    {
+     "source": "n2",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n6",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "turn": 2,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Symptom",
+     "label": "sore throat",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n4",
+     "type": "Diagnosis",
+     "label": "acute pharyngitis or tonsillitis",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n1",
+     "type": "Symptom",
+     "label": "fever",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n2",
+     "type": "Symptom",
+     "label": "change in voice",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n3",
+     "type": "Symptom",
+     "label": "increased pain with swallowing",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n5",
+     "type": "Treatment-Examination",
+     "label": "throat examination",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n6",
+     "type": "Treatment-Examination",
+     "label": "rapid strep test",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n8",
+     "type": "Diagnosis",
+     "label": "peritonsillar abscess",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n7",
+     "type": "Symptom",
+     "label": "trismus",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n9",
+     "type": "Complication",
+     "label": "airway obstruction",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n10",
+     "type": "Treatment-Examination",
+     "label": "CT scan of the neck",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n11",
+     "type": "Treatment-Other",
+     "label": "drainage of abscess",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n12",
+     "type": "Treatment-Other",
+     "label": "intravenous antibiotics",
+     "current": true,
+     "new": true
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n4",
+     "current": false,
+     "status": "confirmed",
+     "evidence_source": "UMLS",
+     "relation": "associated_with",
+     "matched": "Sore Throat associated_with pharyngitis"
+    },
+    {
+     "source": "n1",
+     "target": "n4",
+     "current": false,
+     "status": "confirmed",
+     "evidence_source": "UMLS",
+     "relation": "clinically_associated_with",
+     "matched": "Fever clinically_associated_with PHARYNGITIS"
+    },
+    {
+     "source": "n2",
+     "target": "n4",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n4",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n5",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n6",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n0",
+     "target": "n8",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n8",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n8",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n8",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n7",
+     "target": "n8",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n8",
+     "target": "n9",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n8",
+     "target": "n10",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n8",
+     "target": "n11",
+     "current": true,
+     "status": "confirmed",
+     "evidence_source": "UMLS",
+     "relation": "associated_with",
+     "matched": "Peritonsillar Abscess associated_with Abscess"
+    },
+    {
+     "source": "n8",
+     "target": "n12",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "turn": 3,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Symptom",
+     "label": "sore throat",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n4",
+     "type": "Diagnosis",
+     "label": "acute pharyngitis or tonsillitis",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n1",
+     "type": "Symptom",
+     "label": "fever",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n2",
+     "type": "Symptom",
+     "label": "change in voice",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n3",
+     "type": "Symptom",
+     "label": "increased pain with swallowing",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n5",
+     "type": "Treatment-Examination",
+     "label": "throat examination",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n6",
+     "type": "Treatment-Examination",
+     "label": "rapid strep test",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n8",
+     "type": "Diagnosis",
+     "label": "peritonsillar abscess",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n7",
+     "type": "Symptom",
+     "label": "trismus",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n9",
+     "type": "Complication",
+     "label": "airway obstruction",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n10",
+     "type": "Treatment-Examination",
+     "label": "CT scan of the neck",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n11",
+     "type": "Treatment-Other",
+     "label": "drainage of abscess",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n12",
+     "type": "Treatment-Other",
+     "label": "intravenous antibiotics",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n13",
+     "type": "Treatment-Other",
+     "label": "incision and drainage",
+     "current": true,
+     "new": true
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n4",
+     "current": false,
+     "status": "confirmed",
+     "evidence_source": "UMLS",
+     "relation": "associated_with",
+     "matched": "Sore Throat associated_with pharyngitis"
+    },
+    {
+     "source": "n1",
+     "target": "n4",
+     "current": false,
+     "status": "confirmed",
+     "evidence_source": "UMLS",
+     "relation": "clinically_associated_with",
+     "matched": "Fever clinically_associated_with PHARYNGITIS"
+    },
+    {
+     "source": "n2",
+     "target": "n4",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n4",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n5",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n6",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n0",
+     "target": "n8",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n8",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n8",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n8",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n7",
+     "target": "n8",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n8",
+     "target": "n9",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n8",
+     "target": "n10",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n8",
+     "target": "n11",
+     "current": false,
+     "status": "confirmed",
+     "evidence_source": "UMLS",
+     "relation": "associated_with",
+     "matched": "Peritonsillar Abscess associated_with Abscess"
+    },
+    {
+     "source": "n8",
+     "target": "n12",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n8",
+     "target": "n13",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": []
+  }
+ ],
+ "evidence": {
+  "n0": {
+   "element": "sore throat",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C0242429",
+    "name": "Sore Throat",
+    "definition": "Any kind of inflammatory process of the tonsils, pharynx, or/and larynx characterized by pain in swallowing.",
+    "definition_source": "NCI",
+    "related": {
+     "clinically_associated_with": [
+      "HIV",
+      "SIGN SYMPTOM COMPLEX",
+      "CHEST X RAY ABNORMAL"
+     ],
+     "associated_with": [
+      "pharyngitis",
+      "Inflammation, NOS"
+     ],
+     "manifestation_of": [
+      "IMMUNODEFICIENCY 134 (EPSTEIN-BARR VIRUS-SPECIFIC)"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "sore throat causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Sore Throat Basics",
+      "snippet": "Sore throat can be a symptom of strep throat, the common cold, allergies or other upper respiratory tract illness. Most sore throats will get better on their ...",
+      "link": "https://www.cdc.gov/sore-throat/about/index.html",
+      "domain": "cdc.gov"
+     },
+     {
+      "title": "Sore Throat (Pharyngitis)",
+      "snippet": "What causes a sore throat? Most sore throats happen because you have a viral infection, like the common cold or flu. Less often, a sore ...",
+      "link": "https://my.clevelandclinic.org/health/diseases/8274-sore-throat-pharyngitis",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Sore throat - Symptoms and causes",
+      "snippet": "The most common cause of a sore throat, also called pharyngitis, is a viral infection, such as a cold or the flu. A sore throat from a virus ...",
+      "link": "https://www.mayoclinic.org/diseases-conditions/sore-throat/symptoms-causes/syc-20351635",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Sore Throat or Strep Throat? How to Tell the Difference.",
+      "snippet": "Most sore throats are the result of viruses, such as the common cold, the flu or SARS-CoV-2 (the virus that causes COVID-19).",
+      "link": "https://www.cedars-sinai.org/stories-and-insights/expert-advice/sore-throat-or-strep-throat",
+      "domain": "cedars-sinai.org"
+     },
+     {
+      "title": "Sore Throat: When to See a Doctor",
+      "snippet": "“A sore throat can be caused by any number of factors, including a common cold, low humidity, smoking, air pollution, yelling or nasal drainage,” says Brett M.",
+      "link": "https://osteopathic.org/what-is-osteopathic-medicine/sore-throat/",
+      "domain": "osteopathic.org"
+     }
+    ]
+   }
+  },
+  "n1": {
+   "element": "fever",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C0015967",
+    "name": "Fever",
+    "definition": "An abnormal elevation of body temperature, usually as a result of a pathologic process.",
+    "definition_source": "MSH",
+    "related": {
+     "associated_with": [
+      "temperature reported over 100 degrees Fahrenheit",
+      "skin lesion comes and goes with fever",
+      "Sweet's disease caused by drug",
+      "enfermedad de Sweet medicamentosa",
+      "fever of unknown origin",
+      "fuo",
+      "Herztod",
+      "Pale soft exudative pork"
+     ],
+     "clinically_associated_with": [
+      "HEPATOCELLULAR CARCINOMA",
+      "HEADACHE",
+      "CONGESTIVE HEART FAILURE",
+      "MURMUR",
+      "HEAT STROKE",
+      "HEMATURIA",
+      "PCP",
+      "HIV"
+     ],
+     "manifestation_of": [
+      "MIGRAINE, FAMILIAL HEMIPLEGIC, 1",
+      "IMMUNODEFICIENCY 108 WITH AUTOINFLAMMATION",
+      "NEUTROPHIL ACTIN DYSFUNCTION",
+      "BARTTER SYNDROME, TYPE 2, ANTENATAL",
+      "MHC CLASS II DEFICIENCY 4",
+      "ARTERITIS, FAMILIAL GRANULOMATOUS, WITH JUVENILE POLYARTHRITIS",
+      "HEMOPHAGOCYTIC LYMPHOHISTIOCYTOSIS, FAMILIAL, 4",
+      "HISTIOCYTOSIS-LYMPHADENOPATHY PLUS SYNDROME"
+     ],
+     "is_finding_of_disease": [
+      "Multicentric Castleman Disease",
+      "Recurrent Multicentric Castleman Disease",
+      "Head and Neck Rosai-Dorfman-Destombes Disease",
+      "Rosai-Dorfman-Destombes Disease",
+      "Refractory Rosai-Dorfman-Destombes Disease",
+      "Recurrent Rosai-Dorfman-Destombes Disease",
+      "Central Nervous System Rosai-Dorfman-Destombes Disease",
+      "Bone Rosai-Dorfman-Destombes Disease"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "fever causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Pediatric Fever of Unknown Origin - Conditions and Treatments",
+      "snippet": "What conditions can cause a fever in children? · Infectious diseases · Certain medicines or vaccines · Heat stroke · Blood transfusion · Disorders in the brain · Some ...",
+      "link": "https://www.childrensnational.org/get-care/health-library/fever-of-unknown-origin",
+      "domain": "childrensnational.org"
+     },
+     {
+      "title": "Fever Symptoms: Causes, Diagnosis & Treatment in NYC",
+      "snippet": "Common causes include viral infections, bacterial infections, autoimmune disorders, and metabolic imbalances. Symptoms may include chills, sweating, fatigue, ...",
+      "link": "https://www.patientsmedical.com/symptoms/fever-symptoms",
+      "domain": "patientsmedical.com"
+     },
+     {
+      "title": "Fever: Types, Causes, Symptoms And Treatment | Dr Arun Lakhanpal, Pulmonologist | Expert Advise",
+      "snippet": "A fever is a temporary increase in your body temperature, often due to an illness. Having a fever is a sign that something out of the ...",
+      "link": "https://www.youtube.com/watch?v=3t9ETPhco5w",
+      "domain": "youtube.com"
+     },
+     {
+      "title": "What Usually Causes a Fever? - Rapid City Healthcare",
+      "snippet": "What Usually Causes a Fever? - Covid-19, colds, and allergies share many of the same symptoms. Here are some of the important differences ...",
+      "link": "https://rapidcitycare.com/what-usually-causes-a-fever/",
+      "domain": "rapidcitycare.com"
+     },
+     {
+      "title": "What Causes a Fever? | Immune System",
+      "snippet": "Fever occurs typically when a virus or bacteria invades the body. The immune system produces chemicals called pyrogens, which trick the ...",
+      "link": "https://www.livescience.com/32134-what-causes-a-fever.html",
+      "domain": "livescience.com"
+     }
+    ]
+   }
+  },
+  "n2": {
+   "element": "change in voice",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C0518179",
+    "name": "Change in voice (finding)",
+    "definition": "Change in the sound and/or speed of the voice. Causes include laryngeal polyp, laryngitis, laryngeal carcinoma, throat carcinoma, Parkinson's disease, multiple sclerosis, stroke, hypothyroidism, oral surgery, tracheostomy, tracheal injury, and laryngeal injury.",
+    "definition_source": "NCI",
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "change in voice causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Voice disorders - Symptoms and causes",
+      "snippet": "Aging. · Alcohol use. · Allergies. · Gastroesophageal reflux disease, also called GERD · Illnesses, such as colds or upper respiratory infections.",
+      "link": "https://www.mayoclinic.org/diseases-conditions/voice-disorders/symptoms-causes/syc-20353022",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Hoarseness (Dysphonia): Causes & Treatment",
+      "snippet": "Laryngitis. This is the most common hoarseness cause. · Using your voice more than usual or in different ways. · Age. · GERD (chronic acid reflux).",
+      "link": "https://my.clevelandclinic.org/health/diseases/17105-hoarseness",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Why Has My Voice Changed? | Otolaryngology & Facial Plastic Surgery located in Baxter and Mendota Heights, MN",
+      "snippet": "Common reasons your voice can change · Vocal cord nodules and polyps · Laryngitis · Tonsillitis.",
+      "link": "https://www.advancedspecialtyassociates.com/why-has-my-voice-changed/",
+      "domain": "advancedspecialtyassociates.com"
+     },
+     {
+      "title": "Voice Disorders | Conditions & Treatments | URochester Medicine",
+      "snippet": "The most common cause of voice disorders is overuse, such as yelling, singing, or even talking too much. They can also be caused by an issue with the structure ...",
+      "link": "https://www.urmc.rochester.edu/conditions-and-treatments/voice-disorders",
+      "domain": "urmc.rochester.edu"
+     },
+     {
+      "title": "Types of Voice Disorders & Treatments",
+      "snippet": "Causes of Voice Disorders ... Presbyphonia—As you age, your vocal fold tissues and function can change, resulting in changes in pitch, loudness, and voice quality ...",
+      "link": "https://healthcare.utah.edu/ent/specialties/voice-disorders-center/types",
+      "domain": "healthcare.utah.edu"
+     }
+    ]
+   }
+  },
+  "n3": {
+   "element": "increased pain with swallowing",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C2219656",
+    "name": "neck pain increased by swallowing",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "increased pain with swallowing causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Difficulty Swallowing (Dysphagia) | The Hospital of Central Connecticut | CT",
+      "snippet": "What causes it? · Have gastroesophageal reflux disease (GERD). · Have esophagitis. · Have diverticula. · Have esophageal tumors. · Have masses outside the esophagus, ...",
+      "link": "https://thocc.org/health-community/health-resources/health-library/detail?id=tp23477spec",
+      "domain": "thocc.org"
+     },
+     {
+      "title": "7 Reasons You May Have Trouble Swallowing",
+      "snippet": "“While GERD and hiatal hernia are common causes of swallowing difficulties, dysphagia can also signal serious issues,” says Dr. Masoud. “Rarely, ...",
+      "link": "https://hartfordhospital.org/about-hh/news-center/news-detail?articleId=57902",
+      "domain": "hartfordhospital.org"
+     },
+     {
+      "title": "Esophagitis | Health Library",
+      "snippet": "Esophagitis often causes painful, difficult swallowing and chest pain with eating. Emergency symptoms include food stuck in the esophagus ...",
+      "link": "https://www.mhsystem.org/health-library/abt-20328674/",
+      "domain": "mhsystem.org"
+     },
+     {
+      "title": "Hurts to Swallow? Free 3-Min Quiz Identifies Causes - Ubie Symptom Checker",
+      "snippet": "A sore throat that feels like swallowing glass is usually caused by viral infections, strep throat, postnasal drip, acid reflux, or irritants, ...",
+      "link": "https://ubiehealth.com/symptoms/pain-when-swallowing",
+      "domain": "ubiehealth.com"
+     },
+     {
+      "title": "Expert Answers on Throat Pain and Discomfort When Swallowing Saliva",
+      "snippet": null,
+      "link": "https://www.justanswer.com/medical/elhfp-cause-pain-troa-cause-pain-throat.html",
+      "domain": "justanswer.com"
+     }
+    ]
+   }
+  },
+  "n4": {
+   "element": "acute pharyngitis or tonsillitis",
+   "type": "Diagnosis",
+   "umls": {
+    "cui": "C0856272",
+    "name": "Pharyngitis (excl tonsillitis)",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "acute pharyngitis or tonsillitis diagnosis and treatment",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Pharyngitis and Tonsillitis",
+      "snippet": "Pharyngitis and tonsillitis can be treated with pain relievers, drinking more fluids, throat lozenges, and gargling with warm saltwater.",
+      "link": "https://www.hopkinsmedicine.org/health/conditions-and-diseases/pharyngitis-and-tonsillitis",
+      "domain": "hopkinsmedicine.org"
+     },
+     {
+      "title": "Diagnosis and treatment of acute pharyngitis/tonsillitis: a preliminary ...",
+      "snippet": "by F Di Muzio · 2016 · Cited by 38 — the use of a dedicated, easy to use diagnostic test would be one more weapon for the correct diagnosis and treatment of acute pharyngo-tonsillitis.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/27981538/",
+      "domain": "pubmed.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Tonsillitis and Tonsilloliths: Diagnosis and Management | AFP",
+      "snippet": "by KL Smith · 2023 · Cited by 72 — Acute tonsillitis is an inflammatory process of the tonsillar tissues. It may occur in isolation or as part of a generalized pharyngitis.4",
+      "link": "https://www.aafp.org/afp/2023/0100/tonsillitis-tonsilloliths",
+      "domain": "aafp.org"
+     },
+     {
+      "title": "Tonsillitis - Symptoms, diagnosis and treatment",
+      "snippet": "Most cases resolve spontaneously within a few days and do not require antibiotics, although analgesia is recommended for symptom relief.",
+      "link": "https://bestpractice.bmj.com/topics/en-us/598",
+      "domain": "bestpractice.bmj.com"
+     },
+     {
+      "title": "Acute Pharyngitis: Diagnosis and Management | Pediatrics In Review",
+      "snippet": "For GAS pharyngitis, first-line treatment includes penicillin V, amoxicillin, or penicillin G benzathine because S. pyogenes remains universally ...",
+      "link": "https://publications.aap.org/pediatricsinreview/article/47/5/294/207422/Acute-Pharyngitis-Diagnosis-and-Management",
+      "domain": "publications.aap.org"
+     }
+    ]
+   }
+  },
+  "n5": {
+   "element": "throat examination",
+   "type": "Treatment-Examination",
+   "umls": {
+    "cui": "C0426483",
+    "name": "Throat examination normal",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "throat examination indications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Laryngoscopy - Meriden",
+      "snippet": "Check injuries to the throat, narrowing of the throat (strictures), or blockages in the airway.",
+      "link": "https://midstatemedical.org/health-wellness/health-resources/health-library/detail?id=hw232056&lang=en-us",
+      "domain": "midstatemedical.org"
+     },
+     {
+      "title": "Laryngoscopy – Ear, Nose & Throat ...",
+      "snippet": "A laryngoscopy can help identify the cause of: voice problems such as breathy, hoarse, weak or no voice throat or ear pain problems such as difficulty ...",
+      "link": "https://entpracticewm.com/diag-treat/laryngoscopy/",
+      "domain": "entpracticewm.com"
+     },
+     {
+      "title": "Sequence and head-to-neck assessment | CCMA Assisting with the general physical exam",
+      "snippet": "The patient may be asked to swallow several times to allow observation of movement of the tympanic membrane, which occurs because of pressure changes in the ...",
+      "link": "https://app.achievable.me/study/ccma/learn/sequence-and-head-to-neck-assessment",
+      "domain": "app.achievable.me"
+     },
+     {
+      "title": "Vocal Cord & Voice Examination in Louisiana",
+      "snippet": "A vocal cord or voice examination is a comprehensive evaluation used to assess the health and function of the voice box (larynx) and vocal cords. This exam can ...",
+      "link": "https://www.lents.com/voice-and-swallowing/vocal-cord-and-voice-examination/",
+      "domain": "lents.com"
+     },
+     {
+      "title": "The Easiest Way to Perform a Throat Examination - With Dr. Tirmizey's Guidance",
+      "snippet": "In This Video: The Easiest Way to Perform a Throat Examination - With Dr. Tirmizey's Guidance #ent #DrTirmizey's #ThroatExamination #throat ...",
+      "link": "https://www.youtube.com/watch?v=w820Muerh1E",
+      "domain": "youtube.com"
+     }
+    ]
+   }
+  },
+  "n6": {
+   "element": "rapid strep test",
+   "type": "Treatment-Examination",
+   "umls": {
+    "cui": "C1951420",
+    "name": "Strep-A Test",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "rapid strep test indications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Testing for Strep Throat or Scarlet Fever | Group A Strep",
+      "snippet": "The test quickly shows if group A strep bacteria are likely causing the illness. prescribe antibiotics. For children and teens Culture is ...",
+      "link": "https://www.cdc.gov/group-a-strep/testing/index.html",
+      "domain": "cdc.gov"
+     },
+     {
+      "title": "Strep A Test",
+      "snippet": "If the rapid test is positive, it means you or your child has strep throat or another strep A infection. No further testing will be needed. If ...",
+      "link": "https://medlineplus.gov/lab-tests/strep-a-test/",
+      "domain": "medlineplus.gov"
+     },
+     {
+      "title": "Strep Screen (Rapid)",
+      "snippet": "You may need this test to confirm you have a bacterial infection instead of a viral infection before a doctor will prescribe antibiotics. You may also need this ...",
+      "link": "https://www.cedars-sinai.org/health-topics/strep-screen-rapid",
+      "domain": "cedars-sinai.org"
+     },
+     {
+      "title": "Rapid Strep Test",
+      "snippet": "A test is commonly used to find out whether Streptococcus bacteria are present on your throat surface. A rapid strep test can only detect the ...",
+      "link": "https://www.harvardhealth.org/diseases-and-conditions/rapid-strep-test-a-to-z",
+      "domain": "harvardhealth.org"
+     },
+     {
+      "title": "Strep Throat Rapid Tests, Symptoms & Treatment",
+      "snippet": "A rapid molecular strep throat test will help your clinician determine whether you need antibiotics. Learn more about the symptoms, testing and treatment.",
+      "link": "https://www.globalpointofcare.abbott/us/en/knowledge-insights/consumer-education/strep-throat.html",
+      "domain": "globalpointofcare.abbott"
+     }
+    ]
+   }
+  },
+  "n7": {
+   "element": "trismus",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C0041105",
+    "name": "Trismus",
+    "definition": "Spasmodic contraction of the masseter muscle resulting in forceful jaw closure. This may be seen with a variety of diseases, including TETANUS, as a complication of radiation therapy, trauma, or in association with neoplastic conditions.",
+    "definition_source": "MSH",
+    "related": {
+     "manifestation_of": [
+      "BRANCHIOGENIC-DEAFNESS SYNDROME",
+      "FACIODIGITOGENITAL SYNDROME, AUTOSOMAL RECESSIVE",
+      "ACROFACIAL DYSOSTOSIS 1, NAGER TYPE",
+      "GAUCHER DISEASE, TYPE II"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "trismus causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Trismus: Symptoms, Causes & Treatment",
+      "snippet": "Head and neck cancer treatment is the most common reason why people develop trismus. It may happen after dental surgery or because of an infection or jaw injury ...",
+      "link": "https://my.clevelandclinic.org/health/diseases/24086-trismus",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Trismus - StatPearls - NCBI Bookshelf - NIH",
+      "snippet": "by LM Santiago-Rosado · 2022 · Cited by 31 — Acute trismus may be caused by facial, mandibular, or iatrogenic trauma. Examples of iatrogenic trauma include third molar extraction and ...",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK493203/",
+      "domain": "ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Trismus",
+      "snippet": "Trismus can be caused by damage to the muscles and/or nerve responsible for opening and closing the mouth and for chewing.",
+      "link": "https://www.facialpalsy.org.uk/support/patient-guides/trismus/",
+      "domain": "facialpalsy.org.uk"
+     },
+     {
+      "title": "An update on trismus: etiology, diagnosis and treatment - PMC - NIH",
+      "snippet": "by M Falletti · 2026 · Cited by 4 — The condition is caused by Clostridium tetani, a spore-forming bacterium that produces tetanospasmin, a potent neurotoxin. Tetanospasmin binds to presynaptic ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13053315/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Causes of Limited Jaw Opening (Trismus) - Donald R. Tanenbaum ...",
+      "snippet": "The end result is a delayed onset of limited jaw opening due to muscle trauma, inflammation and sometimes infection. These problems can linger ...",
+      "link": "https://www.nytmj.com/professional-newsletter/causes-of-limited-jaw-opening-trismus/",
+      "domain": "nytmj.com"
+     }
+    ]
+   }
+  },
+  "n8": {
+   "element": "peritonsillar abscess",
+   "type": "Diagnosis",
+   "umls": {
+    "cui": "C0031157",
+    "name": "Peritonsillar Abscess",
+    "definition": "An accumulation of purulent material in the area between the PALATINE TONSIL and its capsule.",
+    "definition_source": "MSH",
+    "related": {
+     "clinically_associated_with": [
+      "DENTURE UPPER"
+     ],
+     "associated_with": [
+      "Cellulitis, NOS",
+      "Abscess"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "peritonsillar abscess diagnosis and treatment",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Peritonsillar Abscess (for Teens) - Inova Children's",
+      "snippet": "How Is a Peritonsillar Abscess Diagnosed? Call your doctor ... The usual treatment for a peritonsillar abscess involves having a doctor drain the abscess.",
+      "link": "https://kidshealth.org/Inova/en/teens/peritonsillar-abscess.html",
+      "domain": "kidshealth.org"
+     },
+     {
+      "title": "Peritonsillar Abscess - Klug - 2016 - Otolaryngology–Head and Neck Surgery",
+      "snippet": "Antibiotic treatment is generally recommended for patients with GAS-positive acute tonsillitis. The benefits of treatment are reduced duration ...",
+      "link": "https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/10.1177/0194599816639551",
+      "domain": "aao-hnsfjournals.onlinelibrary.wiley.com"
+     },
+     {
+      "title": "clinical aspects of microbiology, risk factors, and the association with parapharyngeal abscess - HERO",
+      "snippet": "by TE Klug · 2017 · Cited by 172 — The treatment consists of abscess drainage and antimicrobial therapy. There are three accepted methods of surgical intervension: needle aspiration, incision and ...",
+      "link": "https://hero.epa.gov/reference/7192820/",
+      "domain": "hero.epa.gov"
+     },
+     {
+      "title": "Peritonsillar Abscess | OU Health",
+      "snippet": "A peritonsillar abscess is a collection of pus that forms near the tonsils. Read on to learn about symptoms, diagnosis, and treatment.",
+      "link": "https://library.oumedicine.com/Library/News/Headlines/3,40476",
+      "domain": "library.oumedicine.com"
+     },
+     {
+      "title": "Peritonsillar Abscess",
+      "snippet": "Antibiotics are the mainstay oftherapy, although incision anddrainage may be necessary if the patientappears toxic or has significantswelling ...",
+      "link": "https://www.patientcareonline.com/view/peritonsillar-abscess",
+      "domain": "patientcareonline.com"
+     }
+    ]
+   }
+  },
+  "n9": {
+   "element": "airway obstruction",
+   "type": "Complication",
+   "umls": {
+    "cui": "C0001883",
+    "name": "Airway Obstruction",
+    "definition": "Any hindrance to the passage of air into and out of the lungs.",
+    "definition_source": "MSH",
+    "related": {
+     "associated_with": [
+      "severity of obstruction due to enlargement of anterior tonsillar pillar"
+     ],
+     "may_be_treated_by": [
+      "racepinephrine hydrochloride",
+      "epinephrine",
+      "epinephrine bitartrate",
+      "epinephrine sulfate",
+      "epinephryl borate",
+      "epinephrine hydrochloride"
+     ],
+     "cause_of": [
+      "Postobstructive pneumonia",
+      "neumonía posobstructiva"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "airway obstruction",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Airway Obstruction: Identifying High-Risk Situations",
+      "snippet": "Choking hazards in the home: round, firm foods, such as grapes and popcorn, and small nonfood items, such as coins, balloons, and marbles.",
+      "link": "https://www.ummhealth.org/health-library/airway-obstruction-identifying-high-risk-situations",
+      "domain": "ummhealth.org"
+     },
+     {
+      "title": "Airway Obstruction: Identifying High-Risk Situations | HealthHub",
+      "snippet": "Choking hazards in the home: round, firm foods, such as grapes and popcorn, and small nonfood items, such as coins, balloons, and marbles.",
+      "link": "https://livinghealthy.hawaiipacifichealth.org/lung-health/causes/airway-obstruction-identifying-high-risk-situations",
+      "domain": "livinghealthy.hawaiipacifichealth.org"
+     },
+     {
+      "title": "Airway Obstruction",
+      "snippet": "\"Airway Obstruction\" is a descriptor. Any hindrance to the passage of air into and out of the lungs.",
+      "link": "https://connects.catalyst.harvard.edu/profiles/display/Concept/Airway%20Obstruction",
+      "domain": "connects.catalyst.harvard.edu"
+     },
+     {
+      "title": "Airway Obstruction: The Problem and Its Causes",
+      "snippet": "by MS Courey · 1995 · Cited by 50 — Chronic airway obstruction usually has an insidious onset. Potential causes can be divided into infectious, inflammatory, traumatic, and neoplastic. is ...",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0030666520304874",
+      "domain": "sciencedirect.com"
+     },
+     {
+      "title": "Types of Airway Obstruction",
+      "snippet": "Airway obstruction in the recovery room is an acute emergency and requires immediate intervention. may be caused by laryngospasm or tracheal obstruction.",
+      "link": "https://www.e-safe-anaesthesia.org/sessions/03_12/d/ELFH_Session/541/tab_658.html",
+      "domain": "e-safe-anaesthesia.org"
+     }
+    ]
+   }
+  },
+  "n10": {
+   "element": "CT scan of the neck",
+   "type": "Treatment-Examination",
+   "umls": {
+    "cui": "C4067694",
+    "name": "CT scan of head and neck",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "CT scan of the neck indications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "CT: Neck Scan: How to prepare and what to expect - 04/2021 | Health Online",
+      "snippet": "This handout explains a CT scan of the neck, used to get detailed information about neck injuries, tumors, and other neck diseases.",
+      "link": "https://healthonline.washington.edu/record/ct-neck-scan-how-prepare-and-what-expect",
+      "domain": "healthonline.washington.edu"
+     },
+     {
+      "title": "CT Cervical Spine",
+      "snippet": "Primary indications for CT include conditions, e.g., traumatic, neoplastic, and infectious. CT is often used to study the cervical spine for ...",
+      "link": "https://employer.myhealthtoolkitri.com/web/public/brands/medicalpolicy/external-policies/ct-cervical-spine/",
+      "domain": "employer.myhealthtoolkitri.com"
+     },
+     {
+      "title": "CT (CAT) Scan: Neck (for Parents) - NAPNAP",
+      "snippet": "Doctors may order a neck CAT scan to look for signs of an infection (such as an abscess), an injury, a birth defect, cysts, or tumors.",
+      "link": "https://kidshealth.org/NAPNAP/en/parents/scan-neck.html?WT.ac=p-ra",
+      "domain": "kidshealth.org"
+     },
+     {
+      "title": "https://www.southcarolinablues.com/web/public/bran...",
+      "snippet": "No information is available for this page.",
+      "link": "https://www.southcarolinablues.com/web/public/brands/medicalpolicyhb/external-policies/ct-soft-tissue-neck",
+      "domain": "southcarolinablues.com"
+     },
+     {
+      "title": "CT Angiography, Head/Brain",
+      "snippet": "If there is concern for vascular etiology, CTA or MRA brain/neck is indicated. If there is associated hearing loss and neurological signs/symptoms, MRI brain ...",
+      "link": "https://member.myhealthtoolkitex.com/web/public/brands/medicalpolicy/external-policies/ct-angiography-headbrain/",
+      "domain": "member.myhealthtoolkitex.com"
+     }
+    ]
+   }
+  },
+  "n11": {
+   "element": "drainage of abscess",
+   "type": "Treatment-Other",
+   "umls": {
+    "cui": "C0344096",
+    "name": "Drainage of abscess",
+    "definition": "",
+    "definition_source": null,
+    "related": {
+     "has_method": [
+      "Drainage - action",
+      "drenaje (acción)"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "drainage of abscess indications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Incision and Drainage - StatPearls - NCBI Bookshelf - NIH",
+      "snippet": "by A Pastorino · 2023 · Cited by 38 — Indications Most patients with an abscess should have incision and drainage performed, as antibiotic therapy alone is not sufficient for ...",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK556072/",
+      "domain": "ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Abscess incision and drainage - SAEM",
+      "snippet": "The indication for abscess incision and drainage is a fluctuant abscess with a large enough pocket of purulence to drain. There are few ...",
+      "link": "https://www.saem.org/about-saem/academies-interest-groups-affiliates2/cdem/for-students/online-education/m3-curriculum/group-emergency-department-procedures/abscess-incision-and-drainage",
+      "domain": "saem.org"
+     },
+     {
+      "title": "How To Incise and Drain an Abscess - Injuries; Poisoning",
+      "snippet": "Most abscesses should be drained (1). oral antibiotics can be attempted; reevaluate need for drainage after 24 to 48 hours. relieves most of the pain of an ...",
+      "link": "https://www.merckmanuals.com/professional/injuries-poisoning/how-to-do-skin-soft-tissue-and-minor-surgical-procedures/how-to-incise-and-drain-an-abscess",
+      "domain": "merckmanuals.com"
+     },
+     {
+      "title": "Incision and Drainage of an Abscess",
+      "snippet": "The most common reason for incision (cut) and drainage is to treat an abscess. This will help to treat the abscess and relieve pain",
+      "link": "https://www.nth.nhs.uk/resources/incision-and-drainage-of-an-abscess/",
+      "domain": "nth.nhs.uk"
+     },
+     {
+      "title": "Internal Medicine Meeting 2025 New Orleans, LA Incision and Drainage of Abscesses",
+      "snippet": "Indications for Abscess Drainage: • Anatomy – Progression of abscess or to a cellulitis -Consider additional drainage -Consider antibiotics, or ...",
+      "link": "https://annualmeeting.acponline.org/sites/default/files/documents/educational-program/handouts2025/2025_handout_incision_drainage.pdf",
+      "domain": "annualmeeting.acponline.org"
+     }
+    ]
+   }
+  },
+  "n12": {
+   "element": "intravenous antibiotics",
+   "type": "Treatment-Other",
+   "umls": {
+    "cui": "C0003232",
+    "name": "Antibiotics",
+    "definition": "Substances produced by microorganisms that can inhibit or suppress the growth of other microorganisms.",
+    "definition_source": "MSH",
+    "related": {
+     "associated_with": [
+      "Poisoning by other antibiotic, NEC",
+      "Poisoning by antibiotic, NOS"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "intravenous antibiotics indications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Discharge Instructions: Administering IV Antibiotics - Health Library",
+      "snippet": "These are medicines that help your body fight infection. They work best when given by IV. Before starting your IV care, always gather and inspect your supplies.",
+      "link": "https://healthlibrary.ecuhealth.org/heart-health/recovery/discharge-instructions-administering-iv-antibiotics",
+      "domain": "healthlibrary.ecuhealth.org"
+     },
+     {
+      "title": "Oral Antibiotics Noninferior to IV Antibiotics for Bone and Joint Infection",
+      "snippet": "an appropriately selected oral antibiotic is noninferior to IV therapy during the first 6 weeks of treatment for bone and joint infections.",
+      "link": "https://www.infectiousdiseaseadvisor.com/news/oral-antibiotics-noninferior-to-iv-antibiotics-for-bone-and-joint-infection/",
+      "domain": "infectiousdiseaseadvisor.com"
+     },
+     {
+      "title": "Learning About Questions to Ask When Getting Intravenous (I.V. ...",
+      "snippet": "Antibiotics treat bacterial infections and may be given as pills or through an IV. Ask your doctor questions about dosage, side effects, and how long you'll ...",
+      "link": "https://healthlibrary.metroplus.org/Library/HealthSheets/3,S,adp5742",
+      "domain": "healthlibrary.metroplus.org"
+     },
+     {
+      "title": "Intramuscular or Intravenous Antibiotics?",
+      "snippet": "Intramuscular or Intravenous Antibiotics? lateral sclerosis and Parkinsonism-dementia. Antimicrobial therapy for newborns: the treatment of meningococcal ...",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0140673684921755",
+      "domain": "sciencedirect.com"
+     },
+     {
+      "title": "Easy-to-Use IV Antibiotics Could Help Treat Serious Skin Infections",
+      "snippet": "Severe skin infections are often treated with IV antibiotics for days. patients with serious skin infections. for MRSA infections.",
+      "link": "https://www.healthday.com/health-news/infectious-disease/easy-to-use-iv-antibiotics-could-help-treat-serious-skin-infections-688484.html",
+      "domain": "healthday.com"
+     }
+    ]
+   }
+  },
+  "n13": {
+   "element": "incision and drainage",
+   "type": "Treatment-Other",
+   "umls": {
+    "cui": "C0152277",
+    "name": "Incision and drainage",
+    "definition": "A surgical procedure where a cut is made in a tissue or structure to allow the drainage of fluid.",
+    "definition_source": "NCI",
+    "related": {
+     "has_method": [
+      "Incision - action",
+      "incisión (acción)",
+      "Drainage - action",
+      "drenaje (acción)"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "incision and drainage indications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Incision and Drainage - StatPearls - NCBI Bookshelf - NIH",
+      "snippet": "by A Pastorino · 2023 · Cited by 38 — It is the primary treatment for skin and soft tissue abscesses, with or without adjunctive antibiotic therapy. Most patients with an abscess ...",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK556072/",
+      "domain": "ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "How To Incise and Drain an Abscess - Injuries; Poisoning",
+      "snippet": "Indications for Incising and Draining an Abscess Soft tissue abscess Most abscesses should be drained (1). For small and/or superficial abscesses, a trial of ...",
+      "link": "https://www.merckmanuals.com/professional/injuries-poisoning/how-to-do-skin-soft-tissue-and-minor-surgical-procedures/how-to-incise-and-drain-an-abscess",
+      "domain": "merckmanuals.com"
+     },
+     {
+      "title": "Abscess incision and drainage - SAEM",
+      "snippet": "The indication for abscess incision and drainage is a fluctuant abscess with a large enough pocket of purulence to drain.",
+      "link": "https://www.saem.org/about-saem/academies-interest-groups-affiliates2/cdem/for-students/online-education/m3-curriculum/group-emergency-department-procedures/abscess-incision-and-drainage",
+      "domain": "saem.org"
+     },
+     {
+      "title": "Internal Medicine Meeting 2025 New Orleans, LA Incision and Drainage of Abscesses",
+      "snippet": "Abscess formation on cosmetic areas such as the face and breasts may be considered for incision and drainage by a proceduralist experienced in ...",
+      "link": "https://annualmeeting.acponline.org/sites/default/files/documents/educational-program/handouts2025/2025_handout_incision_drainage.pdf",
+      "domain": "annualmeeting.acponline.org"
+     },
+     {
+      "title": "Abscess Incision and Drainage : New England Journal of Medicine",
+      "snippet": "by MT Fitch · 2007 · Cited by 107 — Incision and drainage is the primary therapy for cutaneous abscess management, as antibiotic treatment alone is inadequate for treating many of these loculated ...",
+      "link": "https://www.ovid.com/journals/nejm/fulltext/10.1056/nejmvcm071319~abscess-incision-and-drainage",
+      "domain": "ovid.com"
+     }
+    ]
+   }
+  }
+ },
+ "highlights": {
+  "n0": [
+   {
+    "turn": 0,
+    "role": "user",
+    "start": 91,
+    "end": 102
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 95,
+    "end": 106
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 528,
+    "end": 540
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 926,
+    "end": 935
+   }
+  ],
+  "n1": [
+   {
+    "turn": 0,
+    "role": "user",
+    "start": 107,
+    "end": 112
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 111,
+    "end": 116
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 376,
+    "end": 381
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 1138,
+    "end": 1143
+   }
+  ],
+  "n2": [
+   {
+    "turn": 0,
+    "role": "user",
+    "start": 160,
+    "end": 178
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 145,
+    "end": 165
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 547,
+    "end": 562
+   }
+  ],
+  "n3": [
+   {
+    "turn": 0,
+    "role": "user",
+    "start": 192,
+    "end": 222
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 170,
+    "end": 201
+   }
+  ],
+  "n4": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 278,
+    "end": 304
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 1301,
+    "end": 1327
+   }
+  ],
+  "n5": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 776,
+    "end": 794
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 1376,
+    "end": 1394
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 697,
+    "end": 715
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 1200,
+    "end": 1218
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 977,
+    "end": 995
+   }
+  ],
+  "n6": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 909,
+    "end": 925
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 1410,
+    "end": 1426
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 731,
+    "end": 747
+   }
+  ],
+  "n7": [
+   {
+    "turn": 2,
+    "role": "user",
+    "start": 378,
+    "end": 385
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 580,
+    "end": 587
+   }
+  ],
+  "n8": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 1147,
+    "end": 1168
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 989,
+    "end": 1010
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 414,
+    "end": 435
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 832,
+    "end": 853
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 1311,
+    "end": 1332
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 38,
+    "end": 59
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 209,
+    "end": 230
+   }
+  ],
+  "n9": [
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 873,
+    "end": 891
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 316,
+    "end": 334
+   }
+  ],
+  "n10": [
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 1040,
+    "end": 1056
+   }
+  ],
+  "n11": [
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 1162,
+    "end": 1185
+   }
+  ],
+  "n12": [
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 1184,
+    "end": 1207
+   }
+  ],
+  "n13": [
+   {
+    "turn": 3,
+    "role": "user",
+    "start": 114,
+    "end": 135
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 134,
+    "end": 155
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 159,
+    "end": 180
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 1149,
+    "end": 1170
+   }
+  ]
+ },
+ "key": 83,
+ "role": "set2",
+ "question": "In addition to antibiotic therapy, which of the following is the most appropriate management?",
+ "options": [
+  "Incision and drainage",
+  "Intravenous methylprednisolone therapy",
+  "Oral nystatin therapy",
+  "Salt water gargle",
+  "Tonsillectomy"
+ ],
+ "selected_option": "A",
+ "correct_option": "A",
+ "answer_correct": true,
+ "model": "openai/gpt-4o-mini",
+ "temperature": 0.0
+}

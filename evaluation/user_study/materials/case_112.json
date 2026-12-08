@@ -1,0 +1,2771 @@
+{
+ "turns": [
+  {
+   "user": "I am a 20-year-old woman. I am here because of a 2-day history of nasal congestion, runny nose, and nonproductive cough that has made it difficult for me to sleep. I have not had fever. My brother with whom I reside also has similar symptoms.",
+   "assistant": "Thank you for sharing your symptoms. Based on your description, it appears that you are experiencing nasal congestion, a runny nose, and a nonproductive cough for the past two days. The absence of fever and the fact that your brother has similar symptoms suggest that this could be a case of viral upper respiratory infection, commonly known as the common cold.\n\n### Clinical Reasoning:\n1. **Findings**: Your symptoms of nasal congestion and runny nose are typical of upper respiratory infections. The nonproductive cough can also occur due to post-nasal drip, which is common in such infections.\n2. **Likely Diagnosis**: Given the duration of symptoms (2 days), the lack of fever, and the presence of similar symptoms in your brother, the most likely diagnosis is viral rhinitis or a common cold.\n3. **Possible Complications**: While most cases resolve without complications, there is a risk of secondary bacterial infections, such as sinusitis or bronchitis, especially if symptoms persist or worsen.\n4. **Recommended Management**: Treatment is generally supportive, focusing on symptom relief. Over-the-counter medications such as antihistamines or decongestants may help alleviate your symptoms. Staying hydrated and using saline nasal sprays can also be beneficial.",
+   "tuples": [
+    {
+     "Symptom": [
+      "nasal congestion",
+      "runny nose",
+      "nonproductive cough"
+     ],
+     "Diagnosis": [
+      "viral rhinitis"
+     ],
+     "Treatment-Medication": [
+      "antihistamines",
+      "decongestants"
+     ]
+    }
+   ]
+  },
+  {
+   "user": "I have mild persistent asthma for which I take inhaled fluticasone-salmeterol twice daily and albuterol as needed. I have been using my albuterol more frequently during the past 2 days without much effect. My peak expiratory flow rates have been 70% to 80% of my baseline.",
+   "assistant": "Thank you for providing additional information about your asthma condition. The fact that you have mild persistent asthma and have been using your albuterol inhaler more frequently without significant relief is concerning. Additionally, your peak expiratory flow rates (PEFR) being at 70% to 80% of your baseline indicates that your asthma control is currently suboptimal.\n\n### Clinical Reasoning:\n1. **Findings**: Your increased use of albuterol suggests that your asthma symptoms are worsening. The PEFR readings indicate that your lung function is compromised, as they are below your normal baseline.\n2. **Likely Diagnosis**: Given your history of asthma and the recent exacerbation of symptoms, it appears you are experiencing an asthma exacerbation, likely triggered by the upper respiratory infection you described earlier.\n3. **Possible Complications**: If your asthma exacerbation is not managed effectively, it could lead to more severe respiratory distress or an asthma attack, which may require emergency intervention.\n4. **Recommended Management**: It is important to reassess your asthma management plan. You may need to increase the dose of your inhaled corticosteroid (fluticasone-salmeterol) temporarily and continue using albuterol as needed. Additionally, monitoring your symptoms closely and considering a follow-up with your healthcare provider would be prudent.",
+   "tuples": [
+    {
+     "Symptom": [
+      "increased use of albuterol",
+      "decreased peak expiratory flow rates"
+     ],
+     "Diagnosis": [
+      "asthma exacerbation"
+     ],
+     "Treatment-Medication": [
+      "increase inhaled corticosteroid dose",
+      "continue albuterol as needed"
+     ]
+    }
+   ]
+  },
+  {
+   "user": "My vital signs today are temperature 37.2°C (99.0°F), pulse 70/min, respirations 20/min, and blood pressure 110/70 mm Hg. Physical examination discloses inflamed nasal mucosa with clear discharge. The posterior oral pharynx is erythematous. Auscultation of the lungs discloses rare expiratory wheezes.",
+   "assistant": "Thank you for providing your vital signs and the results of your physical examination. The findings you describe, including inflamed nasal mucosa with clear discharge, erythematous posterior pharynx, and rare expiratory wheezes, provide further insight into your condition.\n\n### Clinical Reasoning:\n1. **Findings**: Your vital signs are relatively stable, with a slight elevation in temperature, which may indicate a mild inflammatory response. The physical examination shows signs of upper respiratory inflammation (nasal mucosa and pharynx), consistent with viral rhinitis. The presence of expiratory wheezes suggests bronchial hyperreactivity, which is common in individuals with asthma, especially during respiratory infections.\n2. **Likely Diagnosis**: The combination of your symptoms and examination findings supports the diagnosis of a viral upper respiratory infection (common cold) exacerbating your asthma. The wheezing indicates that your asthma is not well-controlled at this time.\n3. **Possible Complications**: If the asthma exacerbation worsens, there is a risk of significant respiratory distress or an asthma attack. Additionally, if the viral infection leads to secondary bacterial infection, it could result in sinusitis or bronchitis.\n4. **Recommended Management**: Continue with your asthma management plan, including the use of inhaled corticosteroids and albuterol. It may also be beneficial to consider a short course of oral corticosteroids if your symptoms do not improve. Monitoring your symptoms closely and ensuring you have an action plan in place for worsening asthma is crucial.",
+   "tuples": [
+    {
+     "Symptom": [
+      "inflamed nasal mucosa",
+      "clear discharge",
+      "erythematous posterior pharynx",
+      "expiratory wheezes"
+     ],
+     "Diagnosis": [
+      "viral upper respiratory infection exacerbating asthma"
+     ],
+     "Treatment-Medication": [
+      "continue inhaled corticosteroids",
+      "consider short course of oral corticosteroids"
+     ]
+    }
+   ]
+  },
+  {
+   "user": "My question is: Which of the following is the most appropriate pharmacotherapy for this patient's cough? (A) Codeine (B) Diphenhydramine (C) Guaifenesin (D) Ipratropium bromide (E) Prednisone",
+   "assistant": "In this case, the most appropriate pharmacotherapy for your cough, considering your symptoms and asthma history, would be **Diphenhydramine (B)**. \n\n### Clinical Reasoning:\n1. **Cough Type**: Your cough is nonproductive and likely related to post-nasal drip due to the upper respiratory infection. Antihistamines like diphenhydramine can help reduce nasal secretions and alleviate cough caused by post-nasal drip.\n2. **Other Options**:\n   - **Codeine (A)**: This is an opioid cough suppressant, but it is generally not recommended for nonproductive coughs, especially in patients with asthma due to potential respiratory depression.\n   - **Guaifenesin (C)**: This is an expectorant that helps loosen mucus but is more appropriate for productive coughs.\n   - **Ipratropium bromide (D)**: This is an anticholinergic used primarily for asthma and COPD but is not indicated for cough relief.\n   - **Prednisone (E)**: This is a corticosteroid used for severe asthma exacerbations but is not indicated for a mild cough associated with a viral infection.\n\nGiven your symptoms and the context of your asthma, diphenhydramine would be the most suitable choice to help manage your cough.",
+   "tuples": [
+    {
+     "Symptom": [
+      "nonproductive cough"
+     ],
+     "Diagnosis": [
+      "viral upper respiratory infection exacerbating asthma"
+     ],
+     "Treatment-Medication": [
+      "Diphenhydramine"
+     ]
+    }
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "id": "n0",
+   "type": "Symptom",
+   "label": "nasal congestion",
+   "aliases": [
+    "nasal congestion"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n1",
+   "type": "Symptom",
+   "label": "runny nose",
+   "aliases": [
+    "runny nose"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n2",
+   "type": "Symptom",
+   "label": "nonproductive cough",
+   "aliases": [
+    "nonproductive cough"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n3",
+   "type": "Diagnosis",
+   "label": "viral rhinitis",
+   "aliases": [
+    "viral rhinitis"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n4",
+   "type": "Treatment-Medication",
+   "label": "antihistamines",
+   "aliases": [
+    "antihistamines"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n5",
+   "type": "Treatment-Medication",
+   "label": "decongestants",
+   "aliases": [
+    "decongestants"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n6",
+   "type": "Symptom",
+   "label": "increased use of albuterol",
+   "aliases": [
+    "increased use of albuterol"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n7",
+   "type": "Symptom",
+   "label": "decreased peak expiratory flow rates",
+   "aliases": [
+    "decreased peak expiratory flow rates"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n8",
+   "type": "Diagnosis",
+   "label": "asthma exacerbation",
+   "aliases": [
+    "asthma exacerbation"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n9",
+   "type": "Treatment-Medication",
+   "label": "increase inhaled corticosteroid dose",
+   "aliases": [
+    "increase inhaled corticosteroid dose"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n10",
+   "type": "Treatment-Medication",
+   "label": "continue albuterol as needed",
+   "aliases": [
+    "continue albuterol as needed"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n11",
+   "type": "Symptom",
+   "label": "inflamed nasal mucosa",
+   "aliases": [
+    "inflamed nasal mucosa"
+   ],
+   "first_turn": 2
+  },
+  {
+   "id": "n12",
+   "type": "Symptom",
+   "label": "clear discharge",
+   "aliases": [
+    "clear discharge"
+   ],
+   "first_turn": 2
+  },
+  {
+   "id": "n13",
+   "type": "Symptom",
+   "label": "erythematous posterior pharynx",
+   "aliases": [
+    "erythematous posterior pharynx"
+   ],
+   "first_turn": 2
+  },
+  {
+   "id": "n14",
+   "type": "Symptom",
+   "label": "expiratory wheezes",
+   "aliases": [
+    "expiratory wheezes"
+   ],
+   "first_turn": 2
+  },
+  {
+   "id": "n15",
+   "type": "Diagnosis",
+   "label": "viral upper respiratory infection exacerbating asthma",
+   "aliases": [
+    "viral upper respiratory infection exacerbating asthma"
+   ],
+   "first_turn": 2
+  },
+  {
+   "id": "n16",
+   "type": "Treatment-Medication",
+   "label": "continue inhaled corticosteroids",
+   "aliases": [
+    "continue inhaled corticosteroids"
+   ],
+   "first_turn": 2
+  },
+  {
+   "id": "n17",
+   "type": "Treatment-Medication",
+   "label": "consider short course of oral corticosteroids",
+   "aliases": [
+    "consider short course of oral corticosteroids"
+   ],
+   "first_turn": 2
+  },
+  {
+   "id": "n18",
+   "type": "Treatment-Medication",
+   "label": "Diphenhydramine",
+   "aliases": [
+    "Diphenhydramine"
+   ],
+   "first_turn": 3
+  }
+ ],
+ "views": [
+  {
+   "turn": 0,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Symptom",
+     "label": "nasal congestion",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n3",
+     "type": "Diagnosis",
+     "label": "viral rhinitis",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n1",
+     "type": "Symptom",
+     "label": "runny nose",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n2",
+     "type": "Symptom",
+     "label": "nonproductive cough",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n4",
+     "type": "Treatment-Medication",
+     "label": "antihistamines",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n5",
+     "type": "Treatment-Medication",
+     "label": "decongestants",
+     "current": true,
+     "new": true
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n3",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n3",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n3",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "turn": 1,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Symptom",
+     "label": "nasal congestion",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n3",
+     "type": "Diagnosis",
+     "label": "viral rhinitis",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n1",
+     "type": "Symptom",
+     "label": "runny nose",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n2",
+     "type": "Symptom",
+     "label": "nonproductive cough",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n4",
+     "type": "Treatment-Medication",
+     "label": "antihistamines",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n5",
+     "type": "Treatment-Medication",
+     "label": "decongestants",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n6",
+     "type": "Symptom",
+     "label": "increased use of albuterol",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n8",
+     "type": "Diagnosis",
+     "label": "asthma exacerbation",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n7",
+     "type": "Symptom",
+     "label": "decreased peak expiratory flow rates",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n9",
+     "type": "Treatment-Medication",
+     "label": "increase inhaled corticosteroid dose",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n10",
+     "type": "Treatment-Medication",
+     "label": "continue albuterol as needed",
+     "current": true,
+     "new": true
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n3",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n3",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n3",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n4",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n5",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n6",
+     "target": "n8",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n7",
+     "target": "n8",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n8",
+     "target": "n9",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n8",
+     "target": "n10",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": [
+    {
+     "kind": "drug-condition",
+     "source": "Web (dailymed.nlm.nih.gov)",
+     "level": "caution",
+     "nodes": [
+      "n10",
+      "n6"
+     ],
+     "description": "Web sources list \"needs more doses than usual, may indicate destabilization of asthma\" as a caution for continue albuterol as needed."
+    }
+   ]
+  },
+  {
+   "turn": 2,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Symptom",
+     "label": "nasal congestion",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n3",
+     "type": "Diagnosis",
+     "label": "viral rhinitis",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n1",
+     "type": "Symptom",
+     "label": "runny nose",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n2",
+     "type": "Symptom",
+     "label": "nonproductive cough",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n4",
+     "type": "Treatment-Medication",
+     "label": "antihistamines",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n5",
+     "type": "Treatment-Medication",
+     "label": "decongestants",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n6",
+     "type": "Symptom",
+     "label": "increased use of albuterol",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n8",
+     "type": "Diagnosis",
+     "label": "asthma exacerbation",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n7",
+     "type": "Symptom",
+     "label": "decreased peak expiratory flow rates",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n9",
+     "type": "Treatment-Medication",
+     "label": "increase inhaled corticosteroid dose",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n10",
+     "type": "Treatment-Medication",
+     "label": "continue albuterol as needed",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n11",
+     "type": "Symptom",
+     "label": "inflamed nasal mucosa",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n15",
+     "type": "Diagnosis",
+     "label": "viral upper respiratory infection exacerbating asthma",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n12",
+     "type": "Symptom",
+     "label": "clear discharge",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n13",
+     "type": "Symptom",
+     "label": "erythematous posterior pharynx",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n14",
+     "type": "Symptom",
+     "label": "expiratory wheezes",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n16",
+     "type": "Treatment-Medication",
+     "label": "continue inhaled corticosteroids",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n17",
+     "type": "Treatment-Medication",
+     "label": "consider short course of oral corticosteroids",
+     "current": true,
+     "new": true
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n3",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n3",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n3",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n4",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n5",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n6",
+     "target": "n8",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n7",
+     "target": "n8",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n8",
+     "target": "n9",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n8",
+     "target": "n10",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n11",
+     "target": "n15",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n12",
+     "target": "n15",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n13",
+     "target": "n15",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n14",
+     "target": "n15",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n15",
+     "target": "n16",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n15",
+     "target": "n17",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": [
+    {
+     "kind": "drug-condition",
+     "source": "Web (ncbi.nlm.nih.gov)",
+     "level": "contraindicated",
+     "nodes": [
+      "n17",
+      "n15"
+     ],
+     "description": "Web sources list \"viral or bacterial infections not controlled\" as a contraindicated for consider short course of oral corticosteroids."
+    }
+   ]
+  },
+  {
+   "turn": 3,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Symptom",
+     "label": "nasal congestion",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n3",
+     "type": "Diagnosis",
+     "label": "viral rhinitis",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n1",
+     "type": "Symptom",
+     "label": "runny nose",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n2",
+     "type": "Symptom",
+     "label": "nonproductive cough",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n4",
+     "type": "Treatment-Medication",
+     "label": "antihistamines",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n5",
+     "type": "Treatment-Medication",
+     "label": "decongestants",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n6",
+     "type": "Symptom",
+     "label": "increased use of albuterol",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n8",
+     "type": "Diagnosis",
+     "label": "asthma exacerbation",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n7",
+     "type": "Symptom",
+     "label": "decreased peak expiratory flow rates",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n9",
+     "type": "Treatment-Medication",
+     "label": "increase inhaled corticosteroid dose",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n10",
+     "type": "Treatment-Medication",
+     "label": "continue albuterol as needed",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n11",
+     "type": "Symptom",
+     "label": "inflamed nasal mucosa",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n15",
+     "type": "Diagnosis",
+     "label": "viral upper respiratory infection exacerbating asthma",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n12",
+     "type": "Symptom",
+     "label": "clear discharge",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n13",
+     "type": "Symptom",
+     "label": "erythematous posterior pharynx",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n14",
+     "type": "Symptom",
+     "label": "expiratory wheezes",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n16",
+     "type": "Treatment-Medication",
+     "label": "continue inhaled corticosteroids",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n17",
+     "type": "Treatment-Medication",
+     "label": "consider short course of oral corticosteroids",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n18",
+     "type": "Treatment-Medication",
+     "label": "Diphenhydramine",
+     "current": true,
+     "new": true
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n3",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n3",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n3",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n4",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n5",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n6",
+     "target": "n8",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n7",
+     "target": "n8",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n8",
+     "target": "n9",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n8",
+     "target": "n10",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n11",
+     "target": "n15",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n12",
+     "target": "n15",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n13",
+     "target": "n15",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n14",
+     "target": "n15",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n15",
+     "target": "n16",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n15",
+     "target": "n17",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n15",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n15",
+     "target": "n18",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": [
+    {
+     "kind": "drug-condition",
+     "source": "Web (hcghospitals.com)",
+     "level": "caution",
+     "nodes": [
+      "n18",
+      "n15"
+     ],
+     "description": "Web sources list \"asthma\" as a caution for Diphenhydramine."
+    }
+   ]
+  }
+ ],
+ "evidence": {
+  "n0": {
+   "element": "nasal congestion",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C0027424",
+    "name": "Nasal congestion (finding)",
+    "definition": "The blockage of the nasal passage due to mucosal edema. It is usually the result of a viral infection or an allergic reaction.",
+    "definition_source": "NCI",
+    "related": {
+     "manifestation_of": [
+      "AROMATIC L-AMINO ACID DECARBOXYLASE DEFICIENCY",
+      "ORTHOSTATIC HYPOTENSION 1"
+     ],
+     "associated_with": [
+      "rhinorrhea",
+      "ear, nose & throat",
+      "ent",
+      "post-nasal drip"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "nasal congestion causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Why Am I Still So Stuffed Up? When Sinus Pressure Hangs On",
+      "snippet": "Even after a cold virus is gone, your sinuses may stay swollen. This swelling can block normal drainage and make you feel stuffed up for weeks.",
+      "link": "https://www.bannerhealth.com/healthcareblog/better-me/why-am-i-still-so-stuffed-up-when-sinus-pressure-hangs-on",
+      "domain": "bannerhealth.com"
+     },
+     {
+      "title": "Nasal Congestion",
+      "snippet": "The most common causes include colds, flu, allergies, sinusitis and nonallergic rhinitis. Nasal obstructions such as polyps, tumors and other ...",
+      "link": "https://drlindachiu.com/nose-sinus/nose/nasal-congestion/",
+      "domain": "drlindachiu.com"
+     },
+     {
+      "title": "Effective Treatment for Congestion Starts Here",
+      "snippet": "What Causes Congestion? · Infections, such as colds, flu or sinusitis · Allergens, including dust, pollen, mold or pet dander · Structural abnormalities, such as a ...",
+      "link": "https://sandiegoent.com/ent/congestion-stuffy-nose/",
+      "domain": "sandiegoent.com"
+     },
+     {
+      "title": "8 Tips to Relieve Nasal Congestion from Allergies",
+      "snippet": "Allergies are a common cause of nasal congestion, but it can also be caused by:1 Nasal and sinus infections Dry air Spicy foods Certain medications,",
+      "link": "https://www.benadryl.com/allergies/nasal-congestion-tips",
+      "domain": "benadryl.com"
+     },
+     {
+      "title": "Chronic Sinusitis",
+      "snippet": "other causes of chronic sinusitis include nasal obstructions, allergies, bacterial biofilms, fungi, and immunologic abnormalities. Read more on the following ...",
+      "link": "https://richmondent.com/sinus-allergy/sinus-infections/chronic-sinusitis/",
+      "domain": "richmondent.com"
+     }
+    ]
+   }
+  },
+  "n1": {
+   "element": "runny nose",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C1815096",
+    "name": "Cough and Runny Nose",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "runny nose causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Runny nose - Causes and definition",
+      "snippet": "Anything that irritates the inside of the nose can cause a runny nose. Infections — such as colds, flu or sinusitis — and allergies often cause ...",
+      "link": "https://www.mayoclinic.org/symptoms/runny-nose/basics/causes/sym-20050640",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Rhinorrhea (Runny Nose) Causes, Treatment & Prevention",
+      "snippet": "Rhinorrhea (runny nose) is a very common symptom. It most often happens due to allergies and viral infections (like a cold or the flu). But ...",
+      "link": "https://my.clevelandclinic.org/health/symptoms/17660-runny-nose",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "When Is a Runny Nose Serious?",
+      "snippet": "A runny nose can come from allergies, colds, or, rarely, a cerebrospinal fluid (CSF) leak. Here's how you can tell the difference.",
+      "link": "https://www.uvahealth.com/healthy-balance/when-is-a-runny-nose-serious",
+      "domain": "uvahealth.com"
+     },
+     {
+      "title": "What Causes a Runny Nose?",
+      "snippet": "A runny nose, or rhinorrhea, can be triggered by various factors such as colds, allergies, sinus infections, or irritants like smoke and pollution. It occurs ...",
+      "link": "https://novamedicalgroup.net/causes-runny-nose",
+      "domain": "novamedicalgroup.net"
+     },
+     {
+      "title": "Three Common Causes of a Runny Nose",
+      "snippet": "Three Common Causes of a Runny Nose · Common Cold · Seasonal Allergies · Sinusitis · Categories · Connect With Us Today! If you are experiencing ...",
+      "link": "https://entandallergyspecialists.org/three-common-causes-of-a-runny-nose/",
+      "domain": "entandallergyspecialists.org"
+     }
+    ]
+   }
+  },
+  "n2": {
+   "element": "nonproductive cough",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C0742858",
+    "name": "COUGH CHRONIC NONPRODUCTIVE",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "nonproductive cough causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Acute vs. Chronic Cough: What Is It Really Trying To Tell You?",
+      "snippet": "There are a number of possibilities: Exposure to smoke, dust, or chemical fumes Upper respiratory infections of the lungs, including flu and pneumonia Asthma ...",
+      "link": "https://www.pfizer.com/news/articles/acute_vs_chronic_cough_what_is_it_really_trying_to_tell_you",
+      "domain": "pfizer.com"
+     },
+     {
+      "title": "Cough: Causes, Symptoms, Diagnosis, and Treatment",
+      "snippet": "Dry (Non‑productive) Cough Description: Does not produce mucus; often irritating. Possible Causes: Viral infections, allergies, asthma, ACE inhibitor ...",
+      "link": "https://www.o2pulmonary.com/pulmonary-conditions/cough",
+      "domain": "o2pulmonary.com"
+     },
+     {
+      "title": "4 Potential Causes of Your Chronic Cough - Family Practice Center",
+      "snippet": "Sometimes after a cold when your airways are raw and irritated, you can be more vulnerable to infections like sinus infections, bronchitis, and ...",
+      "link": "https://familypracticecenterpc.com/blog/4-potential-causes-of-your-chronic-cough/",
+      "domain": "familypracticecenterpc.com"
+     },
+     {
+      "title": "Cough diagnosis and treatment options | Norton Healthcare Louisville, Ky.",
+      "snippet": "This type of cough can be caused by a sore throat, asthma, sinus infection and COVID-19, making your airways, throat and chest feel sore. Cough is referred to ...",
+      "link": "https://nortonhealthcare.com/patient-resources/norton-now/cough/",
+      "domain": "nortonhealthcare.com"
+     },
+     {
+      "title": "Uncommon Causes of Cough - CHEST Journal",
+      "snippet": "by UBS Prakash · 2006 · Cited by 52 — Chronic cough is the most frequent respiratory symptom of giant cell arteritis, is typically harsh and nonproductive, and may be associated with sore throat, ...",
+      "link": "https://journal.chestnet.org/article/S0012-3692(15)52852-3/fulltext",
+      "domain": "journal.chestnet.org"
+     }
+    ]
+   }
+  },
+  "n3": {
+   "element": "viral rhinitis",
+   "type": "Diagnosis",
+   "umls": {
+    "cui": "C0748412",
+    "name": "Viral rhinitis",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "viral rhinitis diagnosis and treatment",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "DIAGNOSIS AND MANAGEMENT OF RHINITIS - PMC - NIH",
+      "snippet": "by D Weldon · 2005 · Cited by 12 — For when viral-induced rhinitis is refractory to an antihistamine, intranasal ipratropium bromide 0.06% should be used.30 Nasal saline lavage may provide relief",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7173193/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Viral Rhinitis (Common Cold): Symptoms and Treatment",
+      "snippet": "Treating viral rhinitis at home · Rest and drink plenty of fluids. · Saline nose spray or rinse. · Honey can calm a cough in adults and children ...",
+      "link": "https://www.2minutemedicine.com/patient-basics-common-cold-viral-rhinitis/",
+      "domain": "2minutemedicine.com"
+     },
+     {
+      "title": "Rhinitis - Ear, Nose, and Throat Disorders - Merck Manual Consumer Version",
+      "snippet": "Acute viral rhinitis can be caused by a variety of viruses, usually the common cold. Symptoms consist of runny nose, sneezing, congestion, postnasal drip, cough ...",
+      "link": "https://www.merckmanuals.com/home/ear-nose-and-throat-disorders/nose-and-sinus-disorders/rhinitis",
+      "domain": "merckmanuals.com"
+     },
+     {
+      "title": "Acute Viral Rhinitis - PMC - NIH",
+      "snippet": "by T Çatlı · 2019 · Cited by 11 — chief symptoms to consider include “excessive mucus production and rhinorrhea, nasal blockage, sneezing, watery eyes self-limiting course. In an uncomplicated ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7123171/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Nonallergic rhinitis - Diagnosis and treatment",
+      "snippet": "Treatment · Saline nose sprays and nasal irrigation. Saline is a mixture of salt and water. · Antihistamine nasal sprays. Antihistamines treat ...",
+      "link": "https://www.mayoclinic.org/diseases-conditions/nonallergic-rhinitis/diagnosis-treatment/drc-20351235",
+      "domain": "mayoclinic.org"
+     }
+    ]
+   }
+  },
+  "n4": {
+   "element": "antihistamines",
+   "type": "Treatment-Medication",
+   "umls": {
+    "cui": "C1955826",
+    "name": "Antihistamines, Classical",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [
+    {
+     "condition": "Creatinine clearance of less than 10 mL/min",
+     "level": "contraindicated",
+     "source": "Web (ncbi.nlm.nih.gov)"
+    },
+    {
+     "condition": "Hypersensitivity to or anaphylactic reactions from specific antihistamines",
+     "level": "contraindicated",
+     "source": "Web (psychiatrist.com)"
+    },
+    {
+     "condition": "Diabetes",
+     "level": "caution",
+     "source": "Web (my.clevelandclinic.org)"
+    },
+    {
+     "condition": "Enlarged prostate or problems passing pee (urinary retention)",
+     "level": "caution",
+     "source": "Web (my.clevelandclinic.org)"
+    },
+    {
+     "condition": "Epilepsy",
+     "level": "caution",
+     "source": "Web (my.clevelandclinic.org)"
+    },
+    {
+     "condition": "Heart disease",
+     "level": "caution",
+     "source": "Web (my.clevelandclinic.org)"
+    },
+    {
+     "condition": "High blood pressure",
+     "level": "caution",
+     "source": "Web (my.clevelandclinic.org)"
+    },
+    {
+     "condition": "Pregnancy and childhood",
+     "level": "contraindicated",
+     "source": "Web (amboss.com)"
+    },
+    {
+     "condition": "Use with opioids, sleep aids, and alcohol",
+     "level": "caution",
+     "source": "Web (goodrx.com)"
+    }
+   ],
+   "web": {
+    "query": "antihistamines contraindications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Antihistamines - StatPearls - NCBI Bookshelf - NIH",
+      "snippet": "by K Farzam · 2025 · Cited by 59 — Levocetirizine is contraindicated in patients with a creatinine clearance of less than 10 mL/min.[25] Contraindications QT prolongation or ...",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK538188/",
+      "domain": "ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Antihistamines: Indications, Interactions, and Adverse Effects",
+      "snippet": "Absolute contraindications include hypersensitivity to or anaphylactic reactions from specific antihistamines. Relative contraindications are ...",
+      "link": "https://www.psychiatrist.com/pcc/antihistamines-indications-interactions-adverse-effects/",
+      "domain": "psychiatrist.com"
+     },
+     {
+      "title": "Antihistamine Types & Side Effects",
+      "snippet": "taking antihistamines: Diabetes Enlarged prostate or problems passing pee (urinary retention) Epilepsy Heart disease High blood pressure ...",
+      "link": "https://my.clevelandclinic.org/health/treatments/antihistamines",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "8 Antihistamine Interactions You Should Know About",
+      "snippet": "Antihistamines can interact with opioids, sleep aids, and alcohol. These medications and substances raise the risk of drowsiness and dizziness.",
+      "link": "https://www.goodrx.com/classes/antihistamines/interactions?srsltid=AY6E963PnvItkpUYYrIVYN2m7AupZ_ohukNUTCH4vj4U-ZD1kPvYx4v6",
+      "domain": "goodrx.com"
+     },
+     {
+      "title": "Antihistamines - Knowledge @ AMBOSS",
+      "snippet": "Most H1 and H2 antihistamines are contraindicated during pregnancy and childhood. First-generation H1 antihistamines are specifically ...",
+      "link": "https://www.amboss.com/us/knowledge/antihistamines",
+      "domain": "amboss.com"
+     }
+    ]
+   }
+  },
+  "n5": {
+   "element": "decongestants",
+   "type": "Treatment-Medication",
+   "umls": {
+    "cui": "C0282374",
+    "name": "Decongestants",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [
+    {
+     "condition": "high blood pressure",
+     "level": "contraindicated",
+     "source": "Web (nhsinform.scot)"
+    },
+    {
+     "condition": "heart disease",
+     "level": "contraindicated",
+     "source": "Web (nhs.uk)"
+    },
+    {
+     "condition": "diabetes",
+     "level": "caution",
+     "source": "Web (nhsinform.scot)"
+    },
+    {
+     "condition": "overactive thyroid gland (hyperthyroidism)",
+     "level": "caution",
+     "source": "Web (nhs.uk)"
+    },
+    {
+     "condition": "glaucoma",
+     "level": "caution",
+     "source": "Web (nhs.uk)"
+    },
+    {
+     "condition": "enlarged prostate",
+     "level": "caution",
+     "source": "Web (nhs.uk)"
+    }
+   ],
+   "web": {
+    "query": "decongestants contraindications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Decongestants",
+      "snippet": "Warnings and precautions · diabetes · high blood pressure · an overactive thyroid gland (hyperthyroidism) · an enlarged prostate · glaucoma ( ...",
+      "link": "https://www.nhsinform.scot/tests-and-treatments/medicines-and-medical-aids/types-of-medicine/decongestants/",
+      "domain": "nhsinform.scot"
+     },
+     {
+      "title": "Pseudoephedrine: medicine for a stuffy or blocked nose",
+      "snippet": "Important · high blood pressure (hypertension) · heart disease · diabetes · overactive thyroid gland (hyperthyroidism) · glaucoma · enlarged prostate ...",
+      "link": "https://www.nhs.uk/medicines/pseudoephedrine/",
+      "domain": "nhs.uk"
+     },
+     {
+      "title": "Mayo Clinic Q and A: Decongestants can sometimes cause more harm than good",
+      "snippet": "Decongestants can interfere with the effectiveness of certain blood pressure, epilepsy, heart, diabetes or thyroid medications, but also may ...",
+      "link": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-q-and-a-decongestants-can-sometimes-cause-more-harm-than-good/",
+      "domain": "newsnetwork.mayoclinic.org"
+     },
+     {
+      "title": "Nasal Decongestant for Stuffy Nose Remedy",
+      "snippet": "Don't take a combination decongestant if you're taking other medicines that contain the same active ingredients. It can be dangerous to take ...",
+      "link": "https://my.clevelandclinic.org/health/drugs/24923-nasal-decongestant",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Decongestants",
+      "snippet": "Decongestants can cause problems for people who have certain health problems, such as heart disease, high blood pressure, glaucoma, diabetes, or an overactive ...",
+      "link": "https://www.cigna.com/knowledge-center/hw/decongestants-sig48021",
+      "domain": "cigna.com"
+     }
+    ]
+   }
+  },
+  "n6": {
+   "element": "increased use of albuterol",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C0001927",
+    "name": "albuterol",
+    "definition": "A short-acting beta-2 adrenergic agonist that is primarily used as a bronchodilator agent to treat ASTHMA. Albuterol is prepared as a racemic mixture of R(-) and S(+) stereoisomers. The stereospecific preparation of R(-) isomer of albuterol is referred to as levalbuterol.",
+    "definition_source": "MSH",
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "increased use of albuterol causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Albuterol-budesonide reduces asthma exacerbations regardless of history",
+      "snippet": "Exacerbation rates fell for patients with mild asthma and uncontrolled symptoms who used albuterol-budesonide, Reductions included 61% with ...",
+      "link": "https://www.healio.com/news/allergy-asthma/20251212/albuterolbudesonide-reduces-asthma-exacerbations-regardless-of-history",
+      "domain": "healio.com"
+     },
+     {
+      "title": "Excessive use of inhaled salbutamol: the potential benefits of dose-reduction. A case report",
+      "snippet": "by SL Jones · 1999 · Cited by 4 — We report the case of a 43-year-old, steroid-dependent asthmatic, with unstable asthma, using salbutamol up to 30 times a day. Following reduction of her beta- ...",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/10678245/",
+      "domain": "pubmed.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Albuterol: Often Used and Heavily Abused - Tatiana Montemayor, Thomas Stokes, Savannah Martinez, Ashlyn Murphy, Tinka Nguyen, Kristina Ramirez, Ruben D Restrepo, 2021",
+      "snippet": "by T Montemayor · 2021 · Cited by 21 — Shortness of breath was the most common diagnosis for subjects receiving ALB (26%), followed by hypoxemia (14%), COVID-19 (12%), stroke (12%).",
+      "link": "https://journals.sagepub.com/doi/abs/10.4187/respcare.20213603775",
+      "domain": "journals.sagepub.com"
+     },
+     {
+      "title": "Albuterol Mechanism of Action: Airway Muscle, Heart Rate and Potassium",
+      "snippet": "If breathing worsens immediately after albuterol, consider paradoxical bronchospasm, hypersensitivity, progression of disease and other causes.",
+      "link": "https://thecrnaclub.com/blog/albuterol-mechanism-of-action",
+      "domain": "thecrnaclub.com"
+     },
+     {
+      "title": "Overuse of Asthma Inhalers Leads to More Severe Asthma and Hospitalization | Diagnostics And Laboratory Medicine",
+      "snippet": "Overuse of Asthma Inhalers Leads to More Severe Asthma and Hospitalization · Asthma is a chronic lung condition characterized by inflammation and ...",
+      "link": "https://www.labroots.com/trending/diagnostics-and-laboratory-medicine/22991/overuse-asthma-inhalers-leads-severe-asthma-hospitalization?srsltid=AY6E9614lBGiOLhwWZ0B4NRHyX2NbcqrWV8cFqbJOBLvv0HLpaYIuDGC",
+      "domain": "labroots.com"
+     }
+    ]
+   }
+  },
+  "n7": {
+   "element": "decreased peak expiratory flow rates",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C0520843",
+    "name": "Decreased peak expiratory flow rate",
+    "definition": "Decreased expiratory peak flow measurement achieved during forced expiration that primarily reflects changes in upper airway conductance and may be of limited use in evaluation of changes in peripheral airway conductance. Evaluation of peak flow performance is subjective, and, therefore, acceptability criteria are lacking. Because the maneuver is effort and volume dependent, the patient must be encouraged to perform as vigorously as clinically feasible. The results of subjective evaluation may be difficult to interpret consistently. A validated dyspnea rating scale may be useful.",
+    "definition_source": "NCI",
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "decreased peak expiratory flow rates causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Peak expiratory flow - Torrington",
+      "snippet": "When the airways become narrowed because of inflammation or disease, the peak expiratory flow drops. Even before symptoms of asthma occur, a decrease in the ...",
+      "link": "https://charlottehungerford.org/health-wellness/health-resources/health-library/detail?id=stp1339&lang=en-us",
+      "domain": "charlottehungerford.org"
+     },
+     {
+      "title": "Growth and other factors affecting peak expiratory flow rate - PMC",
+      "snippet": "by JW Carson · 1989 · Cited by 42 — Children with asthma or other respiratory diseases had lower peak expiratory flow rates, and younger children living in rural areas had higher rates.",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1791796/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Limited Lung Function: Impact of Reduced Peak Expiratory Flow on ...",
+      "snippet": "by MH Roberts · 2012 · Cited by 80 — Low PEF (<80% of predicted value) was prevalent among persons with chronic conditions, including frequent pain, obstructive lung disease, heart ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3493194/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Peak expiratory flow - MyHealth Alberta",
+      "snippet": "When the airways become narrowed because of inflammation or disease, the peak expiratory flow drops. Even before symptoms of asthma occur, a decrease in the ...",
+      "link": "https://myhealth.alberta.ca/Health/pages/conditions.aspx?hwid=stp1339&",
+      "domain": "myhealth.alberta.ca"
+     },
+     {
+      "title": "Measuring Your Peak Flow Rate",
+      "snippet": "Dirt collected in the meter may make your peak flow measurements inaccurate. If you have a cold or other respiratory infection, germs or mucus ...",
+      "link": "https://www.lung.org/lung-health-diseases/lung-disease-lookup/asthma/treatment/devices/peak-flow",
+      "domain": "lung.org"
+     }
+    ]
+   }
+  },
+  "n8": {
+   "element": "asthma exacerbation",
+   "type": "Diagnosis",
+   "umls": {
+    "cui": "C0349790",
+    "name": "Exacerbation of asthma",
+    "definition": "",
+    "definition_source": null,
+    "related": {
+     "associated_with": [
+      "exercise-induced asthma with acute exacerbation",
+      "at elevated risk for asthma exacerbation",
+      "mild intermittent asthma with exacerbation",
+      "late-onset asthma with acute exacerbation",
+      "mixed asthma with acute exacerbation"
+     ],
+     "clinically_associated_with": [
+      "CARDIAC ARREST",
+      "BRONCHITIS ASTHMATIC",
+      "CARDIOMYOPATHY HYPERTENSIVE",
+      "RESPIRATORY FAILURE",
+      "EOSINOPHILIA",
+      "CAESAREAN SECTION LOW TRANSVERSE",
+      "CAESAREAN SECTION SCAR TYPE UNKNOWN",
+      "COPD STEROID DEPENDENT"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "asthma exacerbation diagnosis and treatment",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Management of Acute Asthma Exacerbations | AFP",
+      "snippet": "by SM POLLART · 2011 · Cited by 89 — Inhaled short-acting beta2 agonists are the cornerstones of treatment for acute asthma. Early treatment is the most effective strategy for ...",
+      "link": "https://www.aafp.org/afp/2011/0701/p40",
+      "domain": "aafp.org"
+     },
+     {
+      "title": "Treatment of Acute Asthma Exacerbations - Pulmonology",
+      "snippet": "Treatment includes: Inhaled bronchodilators (beta-2 agonists and anticholinergics) Usually systemic glucocorticoids Sometimes magnesium",
+      "link": "https://www.merckmanuals.com/professional/pulmonary-disorders/asthma-and-related-disorders/treatment-of-acute-asthma-exacerbations",
+      "domain": "merckmanuals.com"
+     },
+     {
+      "title": "Asthma attack - Diagnosis and treatment",
+      "snippet": "Treatments may include: Oxygen. Quick-relief medicines. Inhaled quick-relief medicines, such as albuterol and levalbuterol, Ipratropium ( ...",
+      "link": "https://www.mayoclinic.org/diseases-conditions/asthma-attack/diagnosis-treatment/drc-20354274",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Emergency Department Management of Acute Asthma ...",
+      "snippet": "Diagnosis is based on history and examination. 2. Chest ... Inhaled SABAs (e.g., albuterol) are the first-line inhaled therapy for asthma exacerbation.",
+      "link": "https://www.abem.org/wp-content/uploads/2024/10/Key-Advance_-Acute-Asthma-in-Adults_Practice-Advance.pdf",
+      "domain": "abem.org"
+     },
+     {
+      "title": "Asthma Exacerbations: Pathogenesis, Prevention, and Treatment - PMC",
+      "snippet": "by JR Castillo · 2017 · Cited by 761 — Asthma exacerbations are most commonly triggered by viral respiratory infections, particularly with human rhinovirus. Given the importance of ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5950727/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     }
+    ]
+   }
+  },
+  "n9": {
+   "element": "increase inhaled corticosteroid dose",
+   "type": "Treatment-Medication",
+   "umls": {
+    "cui": "C3536709",
+    "name": "Corticosteroid [EPC]",
+    "definition": "",
+    "definition_source": null,
+    "related": {
+     "has_mechanism_of_action": [
+      "Corticosteroid Hormone Receptor Agonists"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [
+    {
+     "condition": "hypersensitivity to any component of the formulation",
+     "level": "contraindicated",
+     "source": "Web (ncbi.nlm.nih.gov)"
+    },
+    {
+     "condition": "effects on hypothalamo-pituitary-adrenal axis, bone density, growth, eyes, skin and immunity",
+     "level": "caution",
+     "source": "Web (openrespiratorymedicinejournal.com)"
+    },
+    {
+     "condition": "high doses associated with increased risk of corticosteroid-related adverse events",
+     "level": "caution",
+     "source": "Web (sciencedirect.com)"
+    },
+    {
+     "condition": "potential growth effects of prolonged treatment",
+     "level": "caution",
+     "source": "Web (accessdata.fda.gov)"
+    }
+   ],
+   "web": {
+    "query": "increase inhaled corticosteroid dose contraindications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Corticosteroids - StatPearls - NCBI Bookshelf - NIH",
+      "snippet": "by A Hodgens · 2023 · Cited by 220 — Contraindications to corticosteroids include hypersensitivity to any component of the formulation, concurrent administration of live or live- ...",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK554612/",
+      "domain": "ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Systemic Effects of Inhaled Corticosteroids: An Overview",
+      "snippet": "by D Pandya · 2014 · Cited by 157 — Inhaled corticosteroids can affect the hypothalamo-pituitary-adrenal axis, bone density and growth, eyes, skin and immunity including an increased risk of ...",
+      "link": "https://openrespiratorymedicinejournal.com/VOLUME/8/PAGE/59/",
+      "domain": "openrespiratorymedicinejournal.com"
+     },
+     {
+      "title": "Scenario: Corticosteroids - inhaled | Management - CKS - NICE",
+      "snippet": "What contraindications and cautions are associated with inhaled corticosteroids? · There are no contraindications to the use of inhaled corticosteroids (ICS).",
+      "link": "https://cks.nice.org.uk/topics/corticosteroids-inhaled/management/corticosteroids-inhaled/",
+      "domain": "cks.nice.org.uk"
+     },
+     {
+      "title": "Use of High-Dose Inhaled Corticosteroids and Risk of Corticosteroid-Related Adverse Events in Asthma Findings From the NORDSTAR Cohort",
+      "snippet": "Our results show that the use of high doses of ICS is significantly associated with an increased risk of several corticosteroid-related adverse events.",
+      "link": "https://www.sciencedirect.com/science/article/pii/S221321982500100X",
+      "domain": "sciencedirect.com"
+     },
+     {
+      "title": "asmanex twisthaler - This label may not be the latest approved by FDA. For current labeling information, please visit https://www.fda.gov/drugsatfda",
+      "snippet": "The potential growth effects of prolonged treatment with orally inhaled corticosteroids should be weighed against clinical benefits obtained and the ...",
+      "link": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/021067s032lbl.pdf",
+      "domain": "accessdata.fda.gov"
+     }
+    ]
+   }
+  },
+  "n10": {
+   "element": "continue albuterol as needed",
+   "type": "Treatment-Medication",
+   "umls": {
+    "cui": "C0001927",
+    "name": "albuterol",
+    "definition": "A short-acting beta-2 adrenergic agonist that is primarily used as a bronchodilator agent to treat ASTHMA. Albuterol is prepared as a racemic mixture of R(-) and S(+) stereoisomers. The stereospecific preparation of R(-) isomer of albuterol is referred to as levalbuterol.",
+    "definition_source": "MSH",
+    "related": {
+     "has_physiologic_effect": [
+      "Bronchodilation"
+     ],
+     "has_mechanism_of_action": [
+      "Adrenergic beta2-Agonists"
+     ],
+     "may_treat": [
+      "Bronchial Spasm",
+      "Asthma"
+     ],
+     "may_prevent": [
+      "Bronchial Spasm",
+      "Asthma, Exercise-Induced"
+     ],
+     "contraindicated_with_disease": [
+      "Hypersensitivity"
+     ]
+    }
+   },
+   "drugbank": {
+    "drugbank_id": "DB01001",
+    "name": "Salbutamol",
+    "description": "Salbutamol is a short-acting, selective beta2-adrenergic receptor agonist used in the treatment of asthma and COPD. It is 29 times more selective for beta2 receptors than beta1 receptors giving it higher specificity for pulmonary beta receptors versus beta1-adrenergic receptors located in the heart. Salbutamol is formulated as a racemic mixture of the R- and S-isomers. The R-isomer has 150 times greater affinity for the beta2-receptor than the S-isomer and the S-isomer has been associated with toxicity. This lead to the development of levalbuterol, the single R-isomer of salbutamol. However, the high cost of levalbuterol compared to salbutamol has deterred wide-spread use of this enantiomerically pure version of the drug. Salbutamol is generally used for acute episodes of bronchospasm caused by bronchial asthma, chronic bronchitis and other chronic bronchopulmonary disorders such as chronic obstructive pulmonary disorder (COPD). It is also used prophylactically for exercise-induced asthma.[Label,A174379,A174400]",
+    "indication": "Salbutamol is indicated for (i) the symptomatic relief and prevention of bronchospasm due to bronchial asthma, chronic bronchitis, reversible obstructive airway disease, and other chronic bronchopulmonary disorders in which bronchospasm is a complicating factor, and/or (ii) the acute prophylaxis against exercise-induced bronchospasm and other stimuli known to induce bronchospasm.[Label,F3265,F3268]",
+    "toxicity": "The expected signs and symptoms with overdosage of albuterol are those of excessive beta-adrenergic stimulation and/or occurrence or exaggeration of any of the signs and symptoms of beta-adrenergic stimulation (e.g., seizures, angina, hypertension or hypotension, tachycardia with rates up to 200 beats/min, arrhythmias, nervousness, headache, tremor, muscle cramps, dry mouth, palpitation, nausea, dizziness, fatigue, malaise, insomnia, hyperglycemia, hypokalemia, metabolic acidosis).[Label] In particular, the signs of salbutamol overdosage are significant tachycardia and/or significant muscle tremor.\r\n\r\nHypokalaemia may occur following overdosage with salbutamol. Serum potassium levels should be monitored.\r\n\r\nLactic acidosis has been reported in association with high therapeutic doses as well as overdoses of short-acting beta-agonist therapy, therefore monitoring for elevated serum lactate and consequent metabolic acidosis (particularly if there is persistence or worsening of tachypnea despite resolution of other signs of bronchospasm such as wheezing) may be indicated in the setting of overdose.\r\n\r\nSalbutamol is categorized as Pregnancy Category C.[Label] There are no adequate and well-controlled trials with salbutamolc or albuterol sulfate in pregnant women.[Label] During worldwide marketing experience, various congenital anomalies, including cleft palate and limb defects, have been reported in the offspring of patients being treated with salbutamol.[Label] Some of the mothers were taking multiple medications during their pregnancies.[Label] No consistent pattern of defects can be discerned, and a relationship between salbutamol use and congenital anomalies has not been established.[Label] Animal reproduction studies in mice and rabbits revealed evidence of teratogenicity.[Label] Salbutamol should be used during pregnancy only if the potential benefit justifies the potential risk to the fetusLabel]. Women should be advised to contact their physicians if they become pregnant while taking salbutamol.[Label]\r\n\r\nSince there exists a potential for beta-agonist interference with uterine contractility, the use of salbutamol during labour should be restricted to those patients in whom the benefits clearly outweigh the risk.[Label]\r\n\r\nPlasma levels of albuterol sulfate and HFA-134a after inhaled therapeutic doses are very low in humans, but it is not known whether the components of salbutamol are excreted in human milk.[Label] Because of the potential for tumorigenicity shown for albuterol in animal studies and lack of experience with the use of salbutamol by nursing mothers, a decision should be made whether to discontinue nursing or to discontinue the drug, taking into account the importance of the drug to the mother.[Label] Caution should be exercised when salbutamol is administered to a nursing woman.[Label] \r\n\r\nThe safety and effectiveness of salbutamol in children younger than 4 years of age has not yet been established.[Label]\r\n\r\nClinical trials of VENTOLIN HFA did not include sufficient numbers of subjects aged 65 years and older to determine whether older subjects respond differently than younger subjects.[Label] Other reported clinical experience has not identified differences in responses between the elderly and younger patients.[Label] In general, dose selection for an elderly patient should be cautious, usually starting at the low end of the dosing range, reflecting the greater frequency of decreased hepatic, renal, or cardiac function, and of concomitant disease or other drug therapy.[Label] \r\n\r\nThe LD<sub>50</sub> value was determined to be 1100 mg/kg (orally in mice).",
+    "food_interactions": [],
+    "products": [
+     "AccuNeb",
+     "Airomir",
+     "Airsupra",
+     "Albuterol",
+     "Albuterol HFA",
+     "Albuterol Sulate HFA",
+     "Albuterol Sulfate",
+     "Albuterol sulfate"
+    ],
+    "n_drug_interactions": 1515,
+    "sample_interactions": [
+     {
+      "drug": "Loxapine",
+      "description": "The therapeutic efficacy of Salbutamol can be decreased when used in combination with Loxapine."
+     },
+     {
+      "drug": "Valsartan",
+      "description": "Salbutamol may decrease the antihypertensive activities of Valsartan."
+     },
+     {
+      "drug": "Ramipril",
+      "description": "Salbutamol may decrease the antihypertensive activities of Ramipril."
+     },
+     {
+      "drug": "Remikiren",
+      "description": "Salbutamol may decrease the antihypertensive activities of Remikiren."
+     },
+     {
+      "drug": "Olmesartan",
+      "description": "Salbutamol may decrease the antihypertensive activities of Olmesartan."
+     },
+     {
+      "drug": "Minoxidil",
+      "description": "Salbutamol may decrease the antihypertensive activities of Minoxidil."
+     }
+    ]
+   },
+   "contraindications": [
+    {
+     "condition": "Hypersensitivity",
+     "level": "contraindicated",
+     "source": "UMLS"
+    },
+    {
+     "condition": "history of hypersensitivity to any of its components",
+     "level": "contraindicated",
+     "source": "Web (prescriberpoint.com)"
+    },
+    {
+     "condition": "history of hypersensitivity to albuterol",
+     "level": "contraindicated",
+     "source": "Web (dailymed.nlm.nih.gov)"
+    },
+    {
+     "condition": "needs more doses than usual, may indicate destabilization of asthma",
+     "level": "caution",
+     "source": "Web (dailymed.nlm.nih.gov)"
+    }
+   ],
+   "web": {
+    "query": "continue albuterol as needed contraindications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Albuterol Sulfate (albuterol sulfate) - Dosing, Coverage & Info (2026)",
+      "snippet": "Albuterol inhalation solution is contraindicated in patients with a history of hypersensitivity to any of its components.",
+      "link": "https://prescriberpoint.com/therapies/albuterol-sulfate-bb538b7",
+      "domain": "prescriberpoint.com"
+     },
+     {
+      "title": "These highlights do not include all the information needed to use Albuterol Sulfate Inhalation Aerosol safely and effectively. S",
+      "snippet": "4 CONTRAINDICATIONS. Albuterol sulfate inhalation aerosol is contraindicated in patients with a history of hypersensitivity to albuterol and any other ...",
+      "link": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=c34bd0a4-3677-4604-be74-ba274982de03&type=pdf",
+      "domain": "dailymed.nlm.nih.gov"
+     },
+     {
+      "title": "Label: Albuterol sulfate HFA- albuterol sulfate aerosol, metered - DailyMed - NIH",
+      "snippet": "If the patient needs more doses of Albuterol Sulfate HFA Inhalation Aerosol than usual, this may be a marker of destabilization of asthma and requires re- ...",
+      "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7bb5b6dd-9105-4ee7-b205-ed79cf4b371b",
+      "domain": "dailymed.nlm.nih.gov"
+     },
+     {
+      "title": "Albuterol Sulfate Contraindications - Consensus Academic Search Engine",
+      "snippet": "These studies suggest that albuterol sulfate is generally effective in improving pulmonary function and preventing respiratory adverse events in various ...",
+      "link": "https://consensus.app/questions/albuterol-sulfate-contraindications/",
+      "domain": "consensus.app"
+     },
+     {
+      "title": "Albuterol Sulfate (albuterol sulfate) - Dosing, PA Forms & Info (2026)",
+      "snippet": "Albuterol inhalation solution is contraindicated in patients with a history of hypersensitivity to any of its components.",
+      "link": "https://prescriberpoint.com/therapies/albuterol-sulfate-4aec7f5",
+      "domain": "prescriberpoint.com"
+     }
+    ]
+   }
+  },
+  "n11": {
+   "element": "inflamed nasal mucosa",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C2239140",
+    "name": "examination of nasal mucosa",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "inflamed nasal mucosa causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Sinusitis",
+      "snippet": "The cold inflames the nasal passages. Allergies can also cause the nasal tissue to swell and make more mucus and cause sinusitis. exposure to secondhand smoke.",
+      "link": "https://www.ummhealth.org/health-library/sinusitis",
+      "domain": "ummhealth.org"
+     },
+     {
+      "title": "What's Up with Sinusitis?",
+      "snippet": "Sinusitis is swelling (inflammation) in these sinuses. It can be caused by allergies, certain medicines, infection, or changes in the air. Or it can be caused ...",
+      "link": "https://www.ummhealth.org/health-library/whats-up-with-sinusitis",
+      "domain": "ummhealth.org"
+     },
+     {
+      "title": "Viral & Bacterial Sinus Infection Treatment Solutions",
+      "snippet": "Exposure to substances like pollen, pet dander and mold leads to allergic reactions, and these reactions bring on sinus inflammation. Congestion … usually ...",
+      "link": "https://atlantaallergydoctor.com/sinuses/sinus-infections/",
+      "domain": "atlantaallergydoctor.com"
+     },
+     {
+      "title": "Nasal Congestion | Hampton Roads ENT",
+      "snippet": "The list of possible causes is lengthy and includes infections (colds, influenza and acute or chronic sinusitis), allergies, structural ...",
+      "link": "https://hamptonroadsent.com/nose/nasal-congestion/",
+      "domain": "hamptonroadsent.com"
+     },
+     {
+      "title": "Rhinitis - McGovern Medical School at UTHealth",
+      "snippet": "Numerous viruses (including rhinovirus, parainfluenza, influenza, adenovirus, and others) cause this condition.",
+      "link": "https://med.uth.edu/orl/2012/09/07/rhinitis/",
+      "domain": "med.uth.edu"
+     }
+    ]
+   }
+  },
+  "n12": {
+   "element": "clear discharge",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C2075668",
+    "name": "clear discharge from ears",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "clear discharge causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Vaginal Discharge: Causes, Colors & What's Normal",
+      "snippet": "Other things that can cause discharge include: Ovulation: Hormonal changes: Things like your menstrual cycle, hormonal birth control, ...",
+      "link": "https://my.clevelandclinic.org/health/symptoms/4719-vaginal-discharge",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Clear Discharge: Causes & Clear Jelly-like Discharge Explained",
+      "snippet": "Fluctuations of sex hormones like estrogen and progesterone can lead to changes in the quality and quantity of this discharge [3].",
+      "link": "https://www.naturalcycles.com/cyclematters/clear-discharge",
+      "domain": "naturalcycles.com"
+     },
+     {
+      "title": "Clear Vaginal Discharge: Causes, When It's Normal, and When to Worry",
+      "snippet": "This type of discharge is usually a sign that you're near ovulation. As estradiol levels rise mid-cycle, cervical mucus becomes clear, stretchy, ...",
+      "link": "https://shop.miracare.com/blogs/resources/clear-vaginal-discharge?srsltid=AY6E963pG7jaJhesEjJffurrRV_6T1jjJHKosm086Ks5sKGApGL9_Qlh",
+      "domain": "shop.miracare.com"
+     },
+     {
+      "title": "5 Types of Vaginal Discharge and What They Mean",
+      "snippet": "Before ovulation, the discharge becomes clear and sticky, The following can cause estrogen levels to drop, leading to little to no vaginal discharge: Medicines ...",
+      "link": "https://www.unitypoint.org/news-and-articles/5-types-of-vaginal-discharge-and-what-they-mean",
+      "domain": "unitypoint.org"
+     },
+     {
+      "title": "Cervical Mucus: Chart, Stages, Tracking & Fertility",
+      "snippet": "Just before ovulation, your cervical mucus will turn clear and slippery. This consistency makes it easy for sperm to swim up to meet an egg.",
+      "link": "https://my.clevelandclinic.org/health/body/21957-cervical-mucus",
+      "domain": "my.clevelandclinic.org"
+     }
+    ]
+   }
+  },
+  "n13": {
+   "element": "erythematous posterior pharynx",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C2367481",
+    "name": "posterior pharynx",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "erythematous posterior pharynx causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Pharyngitis - PMC - NIH",
+      "snippet": "by AR Flores · 2014 · Cited by 39 — Viruses are the single most common cause of pharyngitis and account for 25% to 45% of all cases, often occurring with other signs or symptoms of upper ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7152369/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Overview of Posterior Oropharyngeal Erythema",
+      "snippet": "The most common cause of posterior oropharyngeal erythema, viral infections include rhinoviruses, adenoviruses, influenza, and Epstein-Barr ...",
+      "link": "https://www.clinician.com/blogs/clinicians/overview-of-posterior-oropharyngeal-erythema",
+      "domain": "clinician.com"
+     },
+     {
+      "title": "Viral Pharyngitis Clinical Presentation: History, Physical, Causes",
+      "snippet": "Viral pharyngitis can be caused by numerous viruses. Physical Edema and erythema of the pharynx are typical in viral pharyngitis. Nasal mucosa ...",
+      "link": "https://emedicine.medscape.com/article/225362-clinical",
+      "domain": "emedicine.medscape.com"
+     },
+     {
+      "title": "Pharyngeal Erythema | Signs",
+      "snippet": "Causes of Pharyngeal Erythema ; Infection - common cold, influenza, bacterial pharyngitis, tonsillitis ; Irritation - postnasal drip, reflux, chemical ingestion ...",
+      "link": "https://medschool.co/signs/pharyngeal-erythema",
+      "domain": "medschool.co"
+     },
+     {
+      "title": "Say Ahh: Acute Pharyngitis Diagnosis and Management",
+      "snippet": "by DNP Jenna Herman · 2017 — A primary cause of this inflammation can be infection of the posterior oral pharynx lining. Cobblestoning in the posterior pharynx may signify ...",
+      "link": "https://www.contemporaryclinic.com/view/say-ahh-acute-pharyngitis-diagnosis-and-management",
+      "domain": "contemporaryclinic.com"
+     }
+    ]
+   }
+  },
+  "n14": {
+   "element": "expiratory wheezes",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C0231875",
+    "name": "Expiratory wheezing",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "expiratory wheezes causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Wheezing: Causes, Treatments & When To Worry",
+      "snippet": "Wheezing is a high-pitched whistle you may hear when your airway is blocked. Colds, allergies, asthma or pneumonia can cause it.",
+      "link": "https://my.clevelandclinic.org/health/symptoms/15203-wheezing",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Inspiratory vs. Expiratory Wheezing: Differences and Treatment",
+      "snippet": "Expiratory wheezing often indicates narrowing in the small airways or a mild blockage in all or part of your airway, known as an airway obstruction. It commonly ...",
+      "link": "https://www.healthline.com/health/expiratory-wheezing",
+      "domain": "healthline.com"
+     },
+     {
+      "title": "When Should I Worry About Wheezing?",
+      "snippet": "The most common causes of wheezing are: Asthma, either allergic or exercise-induced Chronic obstructive pulmonary disease (COPD) Bronchitis ...",
+      "link": "https://www.houstonmethodist.org/blog/articles/2022/mar/when-should-i-worry-about-wheezing/",
+      "domain": "houstonmethodist.org"
+     },
+     {
+      "title": "Wheezing and Asthma - Clinical Methods - NCBI Bookshelf",
+      "snippet": "by H Gong · 1990 · Cited by 55 — Wheezes are heard more commonly during expiration because the airways normally narrow during this phase of respiration. Wheezing",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK358/",
+      "domain": "ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Wheezing - Pulmonology - Merck Manual Professional Edition",
+      "snippet": "Asthma is the most common cause of wheezing, but not all wheezing is asthma. Acute onset of wheezing in a patient without a lung disorder may be due to ...",
+      "link": "https://www.merckmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/wheezing",
+      "domain": "merckmanuals.com"
+     }
+    ]
+   }
+  },
+  "n15": {
+   "element": "viral upper respiratory infection exacerbating asthma",
+   "type": "Diagnosis",
+   "umls": {
+    "cui": "C0004096",
+    "name": "Asthma",
+    "definition": "A form of bronchial disorder with three distinct components: airway hyper-responsiveness (RESPIRATORY HYPERSENSITIVITY), airway INFLAMMATION, and intermittent AIRWAY OBSTRUCTION. It is characterized by spasmodic contraction of airway smooth muscle, WHEEZING, and dyspnea (DYSPNEA, PAROXYSMAL).",
+    "definition_source": "MSH",
+    "related": {
+     "has_contraindicated_drug": [
+      "tapentadol",
+      "indacaterol",
+      "arformoterol tartrate",
+      "flunisolide hemihydrate",
+      "Aspergillus fumigatus allergenic extract",
+      "Botrytis cinerea allergenic extract",
+      "Chaetomium globosum allergenic extract",
+      "flunisolide anhydrous"
+     ],
+     "may_be_prevented_by": [
+      "dexamethasone acetate anhydrous",
+      "fluticasone furoate",
+      "flunisolide hemihydrate",
+      "flunisolide anhydrous",
+      "nedocromil sodium",
+      "fenoterol",
+      "dexamethasone phosphate",
+      "dexamethasone"
+     ],
+     "associated_with": [
+      "asthma susceptibility",
+      "cough variant asthma",
+      "Paroxysmal dyspnea",
+      "respiratory",
+      "childhood asthma",
+      "bronchospasm",
+      "chronic obstructive asthma",
+      "Wheezing, NOS"
+     ],
+     "may_be_treated_by": [
+      "reslizumab",
+      "flunisolide hemihydrate",
+      "flunisolide anhydrous",
+      "pseudoephedrine polistirex",
+      "formoterol fumarate dihydrate",
+      "aminophylline hydrate",
+      "ephedrine",
+      "ephedrine hydrate"
+     ],
+     "clinically_associated_with": [
+      "CONGESTIVE HEART FAILURE",
+      "HEMIPARESIS",
+      "DELIVERY VAGINAL SPONTANEOUS",
+      "BRONCHITIS ASTHMATIC",
+      "CERCLAGE",
+      "RESPIRATORY FAILURE",
+      "INTRAUTERINE FETAL DEMISE",
+      "FEVER"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "viral upper respiratory infection exacerbating asthma diagnosis and treatment",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Asthma exacerbation related to viral infections: An up to date summary - PMC",
+      "snippet": "by M Adeli · 2019 · Cited by 67 — Viral infections cause exacerbations via multiple mechanisms which include: The enhanced responsiveness of the respiratory tract, the increased ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6820381/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Respiratory Infections and Asthma",
+      "snippet": "Flu virus infection can cause you to have an asthma attack. An annual flu vaccine is the most important step you can take to protect yourself ...",
+      "link": "https://www.cdc.gov/asthma/respiratory-infections/index.html",
+      "domain": "cdc.gov"
+     },
+     {
+      "title": "Respiratory Infections and Asthma",
+      "snippet": "Respiratory infections (COVID-19, flu, RSV, and colds) can make asthma worse.",
+      "link": "https://aafa.org/asthma/asthma-triggers-causes/respiratory-infections-flu-cold-asthma/",
+      "domain": "aafa.org"
+     },
+     {
+      "title": "Treatment options for viral-induced asthma",
+      "snippet": "Treatments for managing viral-induced asthma include a combination of medications for quick relief and long-term control.",
+      "link": "https://www.medicalnewstoday.com/articles/viral-induced-asthma-treatment",
+      "domain": "medicalnewstoday.com"
+     },
+     {
+      "title": "Role of viral respiratory infections in asthma and asthma exacerbations - PMC - NIH",
+      "snippet": "by WW Busse · 2010 · Cited by 1065 — New evidence has shown that wheezing episodes early in life due to human rhinoviruses are a major risk factor for the later diagnosis of asthma at age 6 years.",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2972660/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     }
+    ]
+   }
+  },
+  "n16": {
+   "element": "continue inhaled corticosteroids",
+   "type": "Treatment-Medication",
+   "umls": {
+    "cui": "C3540725",
+    "name": "Corticosteroid otologicals",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [
+    {
+     "condition": "hypersensitivity to the medication",
+     "level": "contraindicated",
+     "source": "Web (ncbi.nlm.nih.gov)"
+    },
+    {
+     "condition": "severe hypersensitivity",
+     "level": "contraindicated",
+     "source": "Web (ncbi.nlm.nih.gov)"
+    },
+    {
+     "condition": "active or quiescent tuberculosis infection of the respiratory tract",
+     "level": "caution",
+     "source": "Web (accessdata.fda.gov)"
+    },
+    {
+     "condition": "osteoporosis",
+     "level": "caution",
+     "source": "Web (lung.org)"
+    },
+    {
+     "condition": "increased risk of infections",
+     "level": "caution",
+     "source": "Web (lung.org)"
+    },
+    {
+     "condition": "mood swings",
+     "level": "caution",
+     "source": "Web (lung.org)"
+    },
+    {
+     "condition": "eye problems like glaucoma or cataracts",
+     "level": "caution",
+     "source": "Web (lung.org)"
+    }
+   ],
+   "web": {
+    "query": "continue inhaled corticosteroids contraindications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Inhaled Corticosteroids - StatPearls - NCBI Bookshelf - NIH",
+      "snippet": "by TZ Liang · 2023 · Cited by 33 — There are few absolute contraindications to the various inhaled corticosteroids. These include hypersensitivity to the medication and severe hypersensitivity ...",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK470556/",
+      "domain": "ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Systemic Effects of Inhaled Corticosteroids: An Overview",
+      "snippet": "by D Pandya · 2014 · Cited by 157 — Inhaled corticosteroids can affect the hypothalamo-pituitary-adrenal axis, bone density and growth, eyes, skin and immunity including an increased risk of ...",
+      "link": "https://openrespiratorymedicinejournal.com/VOLUME/8/PAGE/59/",
+      "domain": "openrespiratorymedicinejournal.com"
+     },
+     {
+      "title": "CONTRAINDICATIONS - accessdata.fda.gov",
+      "snippet": "Inhaled corticosteroids should be used with caution, if at all, in patients with active or quiescent tuberculosis infection of the respiratory tract, untreated",
+      "link": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2010/020929s044lbl.pdf",
+      "domain": "accessdata.fda.gov"
+     },
+     {
+      "title": "The Potential Risks of Repeated Corticosteroid Use",
+      "snippet": "Bone thinning (osteoporosis) Increased risk of infections Mood swings Eye problems like glaucoma or cataracts ・ is a big concern with long- ...",
+      "link": "https://www.lung.org/blog/corticosteroid-use-risks",
+      "domain": "lung.org"
+     },
+     {
+      "title": "Adverse Effects of Inhaled Corticosteroid Therapy | AFP",
+      "snippet": "by B APGAR · 1999 · Cited by 2 — Long-term use of inhaled corticosteroids appears to affect the eyes and the skin. The risk of posterior subcapsular cataracts is increased, and ...",
+      "link": "https://www.aafp.org/afp/1999/1001/p1508",
+      "domain": "aafp.org"
+     }
+    ]
+   }
+  },
+  "n17": {
+   "element": "consider short course of oral corticosteroids",
+   "type": "Treatment-Medication",
+   "umls": {
+    "cui": "C3540725",
+    "name": "Corticosteroid otologicals",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [
+    {
+     "condition": "peptic ulcer disease",
+     "level": "contraindicated",
+     "source": "Web (ncbi.nlm.nih.gov)"
+    },
+    {
+     "condition": "congestive heart failure",
+     "level": "contraindicated",
+     "source": "Web (ncbi.nlm.nih.gov)"
+    },
+    {
+     "condition": "viral or bacterial infections not controlled",
+     "level": "contraindicated",
+     "source": "Web (ncbi.nlm.nih.gov)"
+    },
+    {
+     "condition": "immunocompromised patients",
+     "level": "caution",
+     "source": "Web (home.hippoed.com)"
+    }
+   ],
+   "web": {
+    "query": "consider short course of oral corticosteroids contraindications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Corticosteroids - StatPearls - NCBI Bookshelf - NIH",
+      "snippet": "by A Hodgens · 2023 · Cited by 220 — Additional relative contraindications include peptic ulcer disease, congestive heart failure, and viral or bacterial infections not controlled ...",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK554612/",
+      "domain": "ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Short Courses of Oral Corticosteroids: Lack of Benefit and Potential Harms for Common Acute Conditions | AFP",
+      "snippet": "by MH Ebell · 2018 · Cited by 10 — A short course of oral corticosteroids is appropriate for many patients with specific conditions ... However, adverse effects such as insomnia, ...",
+      "link": "https://www.aafp.org/afp/2018/0701/p12",
+      "domain": "aafp.org"
+     },
+     {
+      "title": "Short term use of oral corticosteroids and related harms among adults in the United States: population based cohort study - PMC - NIH",
+      "snippet": "by AK Waljee · 2017 · Cited by 1076 — We assessed three acute adverse events associated with short term corticosteroid use: sepsis, venous thromboembolism, and fractures.",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6284230/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Short-Term Oral Steroids: Side Effects Every Clinician Should Know",
+      "snippet": "Short courses of high-dose steroids can impair neutrophil and T-cell function. Be cautious in immunocompromised patients. Fractures and bone ...",
+      "link": "https://home.hippoed.com/blog/short-term-oral-steroids-side-effects-every-clinician-should-know-hippo-education",
+      "domain": "home.hippoed.com"
+     },
+     {
+      "title": "Short-Term Systemic Corticosteroids: Appropriate Use in Primary Care | AFP",
+      "snippet": "by EL Dvorin · 2020 · Cited by 54 — Current allergy society guidelines do not recommend systemic corticosteroids for the treatment of allergic rhinitis, especially because nasal ...",
+      "link": "https://www.aafp.org/afp/2020/0115/p89",
+      "domain": "aafp.org"
+     }
+    ]
+   }
+  },
+  "n18": {
+   "element": "Diphenhydramine",
+   "type": "Treatment-Medication",
+   "umls": {
+    "cui": "C0012522",
+    "name": "diphenhydramine",
+    "definition": "A histamine H1 antagonist used as an antiemetic, antitussive, for dermatoses and pruritus, for hypersensitivity reactions, as a hypnotic, an antiparkinson, and as an ingredient in common cold preparations. It has some undesired antimuscarinic and sedative effects.",
+    "definition_source": "MSH",
+    "related": {
+     "contraindicated_with_disease": [
+      "Drug Hypersensitivity",
+      "Status Asthmaticus",
+      "Infant, Premature",
+      "Lactation",
+      "Infant, Newborn"
+     ],
+     "may_treat": [
+      "Anxiety Disorders",
+      "Urticaria",
+      "Sneezing",
+      "Rhinitis, Allergic, Perennial",
+      "Motion Sickness",
+      "Nausea",
+      "Sleep Initiation and Maintenance Disorders"
+     ],
+     "has_mechanism_of_action": [
+      "Histamine H1 Receptor Antagonists"
+     ]
+    }
+   },
+   "drugbank": {
+    "drugbank_id": "DB01075",
+    "name": "Diphenhydramine",
+    "description": "Diphenhydramine - perhaps known most commonly as its brand name formulation Benadryl - is a first-generation H1 receptor antihistamine that is used extensively for the treatment of seasonal allergies, insect bites and stings, and rashes . However, it also has antiemetic, antitussive, hypnotic, and antiparkinson properties . As histamine receptors exist both peripherally and in the central nervous system, diphenhydramine has been shown to cause sedation due to its competitive antagonism of histamine H1 receptors within the central nervous system . While its use in allergy therapy can sometimes fall out of favor due to its sedative effect, diphenhydramine has been repurposed for use within many non-prescription over-the-counter sleep aids and cough-and-cold medications that have been marketed for \"night time\" use . \r\n\r\nDiphenhydramine is also used in combination with [DB14132] as the anti-nausea drug [DB00985] where it is utilized primarily for its antagonism of H1 histamine receptors within the vestibular system .\r\n\r\nDiphenhydramine has also been shown to be implicated in a number of neurotransmitter systems that affect behaviour including dopamine, norepinephrine, serotonin, acetylcholine, and opioid . As a result, diphenhydramine is being investigated for its anxiolytic and anti-depressant properties.",
+    "indication": "Diphenhydramine is a first-generation histamine H1 receptor antagonist (H1 antihistamine) that is widely available as a non-prescription, over-the-counter (OTC) medication. As an OTC medication, diphenhydramine is typically formulated as tablets and creams indicated for use in treating sneezing, runny nose, itchy/watery eyes, itching of nose or throat, insomnia, pruritis, urticaria, insect bites/stings, allergic rashes, and nausea .\r\n\r\nAdditionally, when the use of oral diphenhydramine is impractical, there are also prescription-only formulations such as diphenhydramine injection products that are effective in adults and pediatric patients (other than premature infants and neonates) for:\r\ni) the amelioration of allergic reactions to blood or plasma, in anaphylaxis as an adjunct to epinephrine and other standard measures after acute allergic reaction symptoms have been controlled, and for other uncomplicated allergic conditions of the immediate type when oral therapy is impossible or contraindicated ;\r\nii) the active treatment of motion sickness ; and\r\niii) use in parkinsonism when oral therapy is impossible or contraindicated, as follows: parkinsonism in the elderly who are unable to tolerate more potent agents; mild cases of parkinsonism in other age groups, and in other cases of parkinsonism in combination with centrally acting anticholinergic agents .",
+    "toxicity": "Overdose is expected to result in effects similar to the adverse effects that are ordinarily associated with the use of diphenhydramine, including drowsiness, hyperpyrexia, and anticholinergic effects, among others . Additional symptoms during overdose may include mydriasis, fever, flushing, agitation, tremor, dystonic reactions, hallucinations and ECG changes . Large overdose may cause rhabdomyolysis, convulsions, delirium, toxic psychosis, arrhythmias, coma and cardiovascular collapse . Moreover, with higher doses, and particularly in children, symptoms of CNS excitation including hallucinations and convulsions may appear; with massive doses, coma or cardiovascular collapse may follow .\r\n\r\nAlthough diphenhydramine has been in widespread use for many years without ill consequence, it is known to cross the placenta and has been detected in breast milk . This medication should therefore only be used when the potential benefit of treatment to the mother exceeds any possible hazards to the developing fetus or suckling infant .\r\n\r\nPharmacokinetic studies indicate no major differences in the distribution or elimination of diphenhydramine compared to younger adults . Nevertheless, diphenhydramine should be used with caution in the elderly, who are more likely to experience adverse effects . Avoid use in elderly patients with confusion .\r\n\r\nThe results of a review on the use of diphenhydramine in renal failure suggest that in moderate to severe renal failure, the dose interval should be extended by a period dependent on Glomerular filtration rate (GFR) .\r\n\r\nAfter intravenous administration of 0.8 mg/kg diphenhydramine, a prolonged half-life was noted in patients with chronic liver disease which correlated with the severity of the disease . However, the mean plasma clearance and apparent volume of distribution were not significantly affected .\r\n\r\nLD<sub>50</sub>=500 mg/kg (orally in rats). Considerable overdosage can lead to myocardial infarction (heart attack), serious ventricular dysrhythmias, coma and death.",
+    "food_interactions": [
+     "Avoid alcohol.",
+     "Take before a meal. Take 30 minutes before a meal or 30 minutes before departure for motion sickness."
+    ],
+    "products": [
+     "24 / 7 Life Extra Strength Pain Reliever PM",
+     "24/7 Life Allergy Relief",
+     "7 Select Allergy",
+     "7 Select Allergy Childrens",
+     "7 Select Ibuprofen PM",
+     "7 Select Night Time Severe Cold Cough and Flu",
+     "7 Select Night Time severe cold, cough and flu",
+     "7 Select Night Time Sleep Aid"
+    ],
+    "n_drug_interactions": 2263,
+    "sample_interactions": [
+     {
+      "drug": "Buprenorphine",
+      "description": "Diphenhydramine may increase the central nervous system depressant (CNS depressant) activities of Buprenorphine."
+     },
+     {
+      "drug": "Doxylamine",
+      "description": "Doxylamine may increase the central nervous system depressant (CNS depressant) activities of Diphenhydramine."
+     },
+     {
+      "drug": "Dronabinol",
+      "description": "Dronabinol may increase the central nervous system depressant (CNS depressant) activities of Diphenhydramine."
+     },
+     {
+      "drug": "Droperidol",
+      "description": "Droperidol may increase the central nervous system depressant (CNS depressant) activities of Diphenhydramine."
+     },
+     {
+      "drug": "Hydrocodone",
+      "description": "Diphenhydramine may increase the central nervous system depressant (CNS depressant) activities of Hydrocodone."
+     },
+     {
+      "drug": "Magnesium sulfate",
+      "description": "The therapeutic efficacy of Diphenhydramine can be increased when used in combination with Magnesium sulfate."
+     }
+    ]
+   },
+   "contraindications": [
+    {
+     "condition": "Drug Hypersensitivity",
+     "level": "contraindicated",
+     "source": "UMLS"
+    },
+    {
+     "condition": "Status Asthmaticus",
+     "level": "contraindicated",
+     "source": "UMLS"
+    },
+    {
+     "condition": "Infant, Premature",
+     "level": "contraindicated",
+     "source": "UMLS"
+    },
+    {
+     "condition": "Lactation",
+     "level": "contraindicated",
+     "source": "UMLS"
+    },
+    {
+     "condition": "Infant, Newborn",
+     "level": "contraindicated",
+     "source": "UMLS"
+    },
+    {
+     "condition": "documented hypersensitivity",
+     "level": "contraindicated",
+     "source": "Web (maidenlanemedical.storymd.com)"
+    },
+    {
+     "condition": "premature infants",
+     "level": "contraindicated",
+     "source": "Web (maidenlanemedical.storymd.com)"
+    },
+    {
+     "condition": "neonates",
+     "level": "contraindicated",
+     "source": "Web (maidenlanemedical.storymd.com)"
+    },
+    {
+     "condition": "glaucoma",
+     "level": "caution",
+     "source": "Web (dailymed.nlm.nih.gov)"
+    },
+    {
+     "condition": "asthma",
+     "level": "caution",
+     "source": "Web (hcghospitals.com)"
+    },
+    {
+     "condition": "an enlarged prostate",
+     "level": "caution",
+     "source": "Web (hcghospitals.com)"
+    }
+   ],
+   "web": {
+    "query": "Diphenhydramine contraindications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Allergy",
+      "snippet": "Do not use to make a child sleepy with any other product containing Diphenhydramine, even one used on the skin Ask a doctor before use if you ...",
+      "link": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=a1e4781a-6715-461a-9289-94da68129f4a&type=display",
+      "domain": "dailymed.nlm.nih.gov"
+     },
+     {
+      "title": "diphenhydramine",
+      "snippet": "WARNINGS. Do not use with any other product containing diphenhydramine, even one used on skin. Ask a doctor before use if you have. glaucoma",
+      "link": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=6ab14206-d66b-441a-e053-2a91aa0a0052",
+      "domain": "dailymed.nlm.nih.gov"
+     },
+     {
+      "title": "Diphenhydramine - Maiden Lane Medical - StoryMD",
+      "snippet": "Contraindications. Diphenhydramine is contraindicated for patients with documented hypersensitivity, premature infants, and neonates. Diphenhydramine should ...",
+      "link": "https://maidenlanemedical.storymd.com/topic/Qd983rRU2o/page/pqDz1Epc3o",
+      "domain": "maidenlanemedical.storymd.com"
+     },
+     {
+      "title": "Labeling of diphenhydramine-containing drug products for over- ...",
+      "snippet": "by Food and Drug Administration, HHS · 2002 · Cited by 8 — The warning advises consumers not to use oral OTC diphenhydramine products with any other product containing diphenhydramine, including ...",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/12474879/",
+      "domain": "pubmed.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Diphenhydramine: Uses, Side Effects & Precautions",
+      "snippet": "Diphenhydramine contraindications and cautions start with any previous reaction to the medicine. A doctor should be told about asthma, glaucoma, an enlarged ...",
+      "link": "https://www.hcghospitals.com/medicines/diphenhydramine",
+      "domain": "hcghospitals.com"
+     }
+    ]
+   }
+  }
+ },
+ "highlights": {
+  "n0": [
+   {
+    "turn": 0,
+    "role": "user",
+    "start": 66,
+    "end": 82
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 101,
+    "end": 117
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 421,
+    "end": 437
+   }
+  ],
+  "n1": [
+   {
+    "turn": 0,
+    "role": "user",
+    "start": 84,
+    "end": 94
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 121,
+    "end": 131
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 442,
+    "end": 452
+   }
+  ],
+  "n2": [
+   {
+    "turn": 0,
+    "role": "user",
+    "start": 100,
+    "end": 119
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 139,
+    "end": 158
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 502,
+    "end": 521
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 197,
+    "end": 219
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 535,
+    "end": 555
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 734,
+    "end": 751
+   }
+  ],
+  "n3": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 765,
+    "end": 779
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 560,
+    "end": 574
+   }
+  ],
+  "n4": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 1134,
+    "end": 1148
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 298,
+    "end": 312
+   }
+  ],
+  "n5": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 1152,
+    "end": 1165
+   }
+  ],
+  "n6": [
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 420,
+    "end": 446
+   }
+  ],
+  "n7": [
+   {
+    "turn": 1,
+    "role": "user",
+    "start": 209,
+    "end": 235
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 242,
+    "end": 268
+   }
+  ],
+  "n8": [
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 734,
+    "end": 753
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 869,
+    "end": 888
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 1033,
+    "end": 1052
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 954,
+    "end": 974
+   }
+  ],
+  "n9": [
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 1147,
+    "end": 1182
+   }
+  ],
+  "n10": [
+   {
+    "turn": 1,
+    "role": "user",
+    "start": 94,
+    "end": 113
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 1239,
+    "end": 1258
+   }
+  ],
+  "n11": [
+   {
+    "turn": 2,
+    "role": "user",
+    "start": 153,
+    "end": 174
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 124,
+    "end": 145
+   }
+  ],
+  "n12": [
+   {
+    "turn": 2,
+    "role": "user",
+    "start": 180,
+    "end": 195
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 151,
+    "end": 166
+   }
+  ],
+  "n13": [
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 168,
+    "end": 198
+   }
+  ],
+  "n14": [
+   {
+    "turn": 2,
+    "role": "user",
+    "start": 282,
+    "end": 300
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 209,
+    "end": 227
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 592,
+    "end": 610
+   }
+  ],
+  "n15": [
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 844,
+    "end": 904
+   }
+  ],
+  "n16": [
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 1348,
+    "end": 1374
+   }
+  ],
+  "n17": [
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 1430,
+    "end": 1466
+   }
+  ],
+  "n18": [
+   {
+    "turn": 3,
+    "role": "user",
+    "start": 121,
+    "end": 136
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 124,
+    "end": 139
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 318,
+    "end": 333
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 1101,
+    "end": 1116
+   }
+  ]
+ },
+ "key": 112,
+ "role": "set1",
+ "question": "Which of the following is the most appropriate pharmacotherapy for this patient's cough?",
+ "options": [
+  "Codeine",
+  "Diphenhydramine",
+  "Guaifenesin",
+  "Ipratropium bromide",
+  "Prednisone"
+ ],
+ "selected_option": "B",
+ "correct_option": "E",
+ "answer_correct": false,
+ "model": "openai/gpt-4o-mini",
+ "temperature": 0.0
+}

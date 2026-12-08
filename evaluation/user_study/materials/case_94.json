@@ -1,0 +1,2091 @@
+{
+ "turns": [
+  {
+   "user": "I am a 23-year-old man who has recently moved to the area for my first job after graduating from college. I have felt well.",
+   "assistant": "Thank you for sharing your initial information. As a 23-year-old man who has recently moved and feels well, there are several considerations to keep in mind. \n\nSince you mentioned that you feel well, it suggests that you are not currently experiencing any acute symptoms or health issues. However, it's important to consider factors that could affect your health, especially after a significant life change like moving for a job. \n\n1. **Lifestyle Changes**: Moving to a new area often involves changes in routine, diet, and physical activity. It's essential to maintain a balanced lifestyle to prevent potential health issues.\n  \n2. **Mental Health**: Transitioning to a new job and environment can be stressful. It's important to monitor your mental well-being and seek support if you feel overwhelmed.\n\n3. **Preventive Care**: Since you are feeling well, this might be a good time to consider preventive health measures, such as vaccinations or routine check-ups, especially if you are in a new environment where you may be exposed to different pathogens.\n\nAt this stage, there are no specific symptoms or concerns to address, but maintaining awareness of your health is crucial as you settle into your new job and lifestyle.",
+   "tuples": [
+    {
+     "Diagnosis": [
+      "Wellness"
+     ],
+     "Treatment-Examination": [
+      "Routine check-up",
+      "Preventive health measures"
+     ]
+    }
+   ]
+  },
+  {
+   "user": "I was diagnosed with Hodgkin lymphoma 10 years ago, which was treated with radiation therapy and a chemotherapy regimen of vinblastine, doxorubicin, methotrexate, and prednisone. I have no history of any social diseases. I have no known allergies.",
+   "assistant": "Thank you for providing more detailed information about your medical history. Given your diagnosis of Hodgkin lymphoma 10 years ago and the treatment you received, there are several important considerations to keep in mind.\n\n1. **Long-term Effects of Treatment**: Treatments for Hodgkin lymphoma, such as radiation and chemotherapy, can have long-term effects on your health. It's essential to monitor for potential late effects, including secondary cancers, cardiovascular issues, or pulmonary complications.\n\n2. **Surveillance**: Regular follow-up appointments are crucial for monitoring your health after treatment for Hodgkin lymphoma. This typically includes physical exams, imaging studies, and blood tests to check for any signs of recurrence or complications.\n\n3. **Mental Health**: Having a history of cancer can also impact mental health. It's important to be aware of any feelings of anxiety or depression that may arise, especially after significant life changes like moving for a new job.\n\n4. **Preventive Care**: Given your history, it may be beneficial to discuss vaccinations and other preventive measures with your healthcare provider, as your immune system may have been affected by past treatments.",
+   "tuples": [
+    {
+     "Symptom": [
+      "History of Hodgkin lymphoma"
+     ],
+     "Diagnosis": [
+      "Hodgkin lymphoma"
+     ],
+     "Complication": [
+      "Long-term effects of treatment",
+      "Secondary cancers",
+      "Cardiovascular issues",
+      "Pulmonary complications"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "Hodgkin lymphoma"
+     ],
+     "Treatment-Examination": [
+      "Regular follow-up appointments",
+      "Surveillance imaging and blood tests"
+     ]
+    }
+   ]
+  },
+  {
+   "user": "My BMI is 20 kg/m² and my vital signs are within normal limits. I appear well. Physical examination discloses no abnormalities.",
+   "assistant": "Thank you for providing additional details about your current health status. Your BMI of 20 kg/m² indicates that you are within the normal weight range, which is a positive sign for overall health. Additionally, having normal vital signs and a physical examination that discloses no abnormalities further supports that you are currently in good health.\n\n1. **Current Health Status**: Your normal BMI, vital signs, and lack of abnormalities on physical examination suggest that you are maintaining a healthy lifestyle and that there are no immediate health concerns.\n\n2. **Monitoring**: Even though you appear well, it is still important to continue regular monitoring, especially considering your history of Hodgkin lymphoma. This includes routine check-ups and being vigilant for any new symptoms.\n\n3. **Lifestyle Maintenance**: Maintaining a balanced diet and regular physical activity will help you sustain your health. Given your history, it’s also important to manage stress and ensure mental well-being.\n\n4. **Preventive Health**: Continue to engage in preventive health measures, including vaccinations and screenings as recommended by your healthcare provider.",
+   "tuples": [
+    {
+     "Symptom": [
+      "Normal BMI",
+      "Normal vital signs",
+      "No abnormalities on physical examination"
+     ],
+     "Diagnosis": [
+      "Wellness"
+     ],
+     "Treatment-Examination": [
+      "Regular monitoring",
+      "Routine check-ups"
+     ]
+    }
+   ]
+  },
+  {
+   "user": "My question is: Which of the following screening studies is most appropriate to include in this patient's annual examinations? (A) Bone marrow aspiration and complete blood count (B) CT scan of the chest, abdomen, and pelvis (C) Echocardiography (D) Fine-needle aspiration biopsy of the thyroid gland (E) Nerve conduction studies",
+   "assistant": "Given your history of Hodgkin lymphoma and the importance of monitoring for potential late effects or recurrence, the most appropriate screening study to include in your annual examinations would be:\n\n**(B) CT scan of the chest, abdomen, and pelvis.**\n\n### Clinical Reasoning:\n1. **Surveillance for Recurrence**: After treatment for Hodgkin lymphoma, patients are at risk for recurrence, and imaging studies such as CT scans are commonly used to monitor for this.\n\n2. **Assessment of Late Effects**: Patients who have undergone radiation therapy may also be at risk for secondary malignancies or complications in the areas that were treated. A CT scan can help identify any abnormalities in the chest, abdomen, and pelvis.\n\n3. **Other Options**:\n   - **(A) Bone marrow aspiration and complete blood count**: While useful in certain contexts, it is not routinely performed for surveillance in asymptomatic patients post-Hodgkin lymphoma unless there are specific concerns.\n   - **(C) Echocardiography**: This may be indicated if there are symptoms of cardiac issues, especially after certain chemotherapy regimens, but it is not a routine screening.\n   - **(D) Fine-needle aspiration biopsy of the thyroid gland**: This is not indicated unless there are specific thyroid abnormalities noted.\n   - **(E) Nerve conduction studies**: These are typically used for evaluating neuropathies and are not relevant in the context of lymphoma surveillance.",
+   "tuples": [
+    {
+     "Diagnosis": [
+      "Hodgkin lymphoma"
+     ],
+     "Treatment-Examination": [
+      "CT scan of the chest",
+      "abdomen",
+      "and pelvis for surveillance"
+     ]
+    }
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "id": "n0",
+   "type": "Diagnosis",
+   "label": "Wellness",
+   "aliases": [
+    "Wellness"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n1",
+   "type": "Treatment-Examination",
+   "label": "Routine check-up",
+   "aliases": [
+    "Routine check-up",
+    "Routine check-ups"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n2",
+   "type": "Treatment-Examination",
+   "label": "Preventive health measures",
+   "aliases": [
+    "Preventive health measures"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n3",
+   "type": "Symptom",
+   "label": "History of Hodgkin lymphoma",
+   "aliases": [
+    "History of Hodgkin lymphoma"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n4",
+   "type": "Diagnosis",
+   "label": "Hodgkin lymphoma",
+   "aliases": [
+    "Hodgkin lymphoma"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n5",
+   "type": "Complication",
+   "label": "Long-term effects of treatment",
+   "aliases": [
+    "Long-term effects of treatment"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n6",
+   "type": "Complication",
+   "label": "Secondary cancers",
+   "aliases": [
+    "Secondary cancers"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n7",
+   "type": "Complication",
+   "label": "Cardiovascular issues",
+   "aliases": [
+    "Cardiovascular issues"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n8",
+   "type": "Complication",
+   "label": "Pulmonary complications",
+   "aliases": [
+    "Pulmonary complications"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n9",
+   "type": "Treatment-Examination",
+   "label": "Regular follow-up appointments",
+   "aliases": [
+    "Regular follow-up appointments"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n10",
+   "type": "Treatment-Examination",
+   "label": "Surveillance imaging and blood tests",
+   "aliases": [
+    "Surveillance imaging and blood tests"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n11",
+   "type": "Symptom",
+   "label": "Normal BMI",
+   "aliases": [
+    "Normal BMI"
+   ],
+   "first_turn": 2
+  },
+  {
+   "id": "n12",
+   "type": "Symptom",
+   "label": "Normal vital signs",
+   "aliases": [
+    "Normal vital signs"
+   ],
+   "first_turn": 2
+  },
+  {
+   "id": "n13",
+   "type": "Symptom",
+   "label": "No abnormalities on physical examination",
+   "aliases": [
+    "No abnormalities on physical examination"
+   ],
+   "first_turn": 2
+  },
+  {
+   "id": "n14",
+   "type": "Treatment-Examination",
+   "label": "Regular monitoring",
+   "aliases": [
+    "Regular monitoring"
+   ],
+   "first_turn": 2
+  },
+  {
+   "id": "n15",
+   "type": "Treatment-Examination",
+   "label": "CT scan of the chest",
+   "aliases": [
+    "CT scan of the chest"
+   ],
+   "first_turn": 3
+  },
+  {
+   "id": "n16",
+   "type": "Treatment-Examination",
+   "label": "abdomen",
+   "aliases": [
+    "abdomen"
+   ],
+   "first_turn": 3
+  },
+  {
+   "id": "n17",
+   "type": "Treatment-Examination",
+   "label": "and pelvis for surveillance",
+   "aliases": [
+    "and pelvis for surveillance"
+   ],
+   "first_turn": 3
+  }
+ ],
+ "views": [
+  {
+   "turn": 0,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Diagnosis",
+     "label": "Wellness",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n1",
+     "type": "Treatment-Examination",
+     "label": "Routine check-up",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n2",
+     "type": "Treatment-Examination",
+     "label": "Preventive health measures",
+     "current": true,
+     "new": true
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n1",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n0",
+     "target": "n2",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "turn": 1,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Diagnosis",
+     "label": "Wellness",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n1",
+     "type": "Treatment-Examination",
+     "label": "Routine check-up",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n2",
+     "type": "Treatment-Examination",
+     "label": "Preventive health measures",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n3",
+     "type": "Symptom",
+     "label": "History of Hodgkin lymphoma",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n4",
+     "type": "Diagnosis",
+     "label": "Hodgkin lymphoma",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n5",
+     "type": "Complication",
+     "label": "Long-term effects of treatment",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n6",
+     "type": "Complication",
+     "label": "Secondary cancers",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n7",
+     "type": "Complication",
+     "label": "Cardiovascular issues",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n8",
+     "type": "Complication",
+     "label": "Pulmonary complications",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n9",
+     "type": "Treatment-Examination",
+     "label": "Regular follow-up appointments",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n10",
+     "type": "Treatment-Examination",
+     "label": "Surveillance imaging and blood tests",
+     "current": true,
+     "new": true
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n1",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n0",
+     "target": "n2",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n4",
+     "current": true,
+     "status": "confirmed",
+     "evidence_source": "UMLS",
+     "relation": "associated_with",
+     "matched": "Lymphoma associated_with non-hodgkin's lymphoma"
+    },
+    {
+     "source": "n4",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n6",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n7",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n8",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n9",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n10",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "turn": 2,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Diagnosis",
+     "label": "Wellness",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n1",
+     "type": "Treatment-Examination",
+     "label": "Routine check-up",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n2",
+     "type": "Treatment-Examination",
+     "label": "Preventive health measures",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n3",
+     "type": "Symptom",
+     "label": "History of Hodgkin lymphoma",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n4",
+     "type": "Diagnosis",
+     "label": "Hodgkin lymphoma",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n5",
+     "type": "Complication",
+     "label": "Long-term effects of treatment",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n6",
+     "type": "Complication",
+     "label": "Secondary cancers",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n7",
+     "type": "Complication",
+     "label": "Cardiovascular issues",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n8",
+     "type": "Complication",
+     "label": "Pulmonary complications",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n9",
+     "type": "Treatment-Examination",
+     "label": "Regular follow-up appointments",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n10",
+     "type": "Treatment-Examination",
+     "label": "Surveillance imaging and blood tests",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n11",
+     "type": "Symptom",
+     "label": "Normal BMI",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n12",
+     "type": "Symptom",
+     "label": "Normal vital signs",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n13",
+     "type": "Symptom",
+     "label": "No abnormalities on physical examination",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n14",
+     "type": "Treatment-Examination",
+     "label": "Regular monitoring",
+     "current": true,
+     "new": true
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n1",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n0",
+     "target": "n2",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n4",
+     "current": false,
+     "status": "confirmed",
+     "evidence_source": "UMLS",
+     "relation": "associated_with",
+     "matched": "Lymphoma associated_with non-hodgkin's lymphoma"
+    },
+    {
+     "source": "n4",
+     "target": "n5",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n6",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n7",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n8",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n9",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n10",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n11",
+     "target": "n0",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n12",
+     "target": "n0",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n13",
+     "target": "n0",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n0",
+     "target": "n14",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "turn": 3,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Diagnosis",
+     "label": "Wellness",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n1",
+     "type": "Treatment-Examination",
+     "label": "Routine check-up",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n2",
+     "type": "Treatment-Examination",
+     "label": "Preventive health measures",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n3",
+     "type": "Symptom",
+     "label": "History of Hodgkin lymphoma",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n4",
+     "type": "Diagnosis",
+     "label": "Hodgkin lymphoma",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n5",
+     "type": "Complication",
+     "label": "Long-term effects of treatment",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n6",
+     "type": "Complication",
+     "label": "Secondary cancers",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n7",
+     "type": "Complication",
+     "label": "Cardiovascular issues",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n8",
+     "type": "Complication",
+     "label": "Pulmonary complications",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n9",
+     "type": "Treatment-Examination",
+     "label": "Regular follow-up appointments",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n10",
+     "type": "Treatment-Examination",
+     "label": "Surveillance imaging and blood tests",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n11",
+     "type": "Symptom",
+     "label": "Normal BMI",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n12",
+     "type": "Symptom",
+     "label": "Normal vital signs",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n13",
+     "type": "Symptom",
+     "label": "No abnormalities on physical examination",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n14",
+     "type": "Treatment-Examination",
+     "label": "Regular monitoring",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n15",
+     "type": "Treatment-Examination",
+     "label": "CT scan of the chest",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n16",
+     "type": "Treatment-Examination",
+     "label": "abdomen",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n17",
+     "type": "Treatment-Examination",
+     "label": "and pelvis for surveillance",
+     "current": true,
+     "new": true
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n1",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n0",
+     "target": "n2",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n4",
+     "current": true,
+     "status": "confirmed",
+     "evidence_source": "UMLS",
+     "relation": "associated_with",
+     "matched": "Lymphoma associated_with non-hodgkin's lymphoma"
+    },
+    {
+     "source": "n4",
+     "target": "n5",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n6",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n7",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n8",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n9",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n10",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n11",
+     "target": "n0",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n12",
+     "target": "n0",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n13",
+     "target": "n0",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n0",
+     "target": "n14",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n15",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n16",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n17",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": []
+  }
+ ],
+ "evidence": {
+  "n0": {
+   "element": "Wellness",
+   "type": "Diagnosis",
+   "umls": {
+    "cui": "C0043113",
+    "name": "Wellness Programs",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "Wellness diagnosis and treatment",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Nursing Diagnosis Guide: All You Need to Know to Master Diagnosing",
+      "snippet": "Health promotion diagnosis (also known as wellness diagnosis) is a clinical judgment about motivation and desire to increase well-being.",
+      "link": "https://nurseslabs.com/nursing-diagnosis/",
+      "domain": "nurseslabs.com"
+     },
+     {
+      "title": "Wellness Nursing Diagnosis For Health Promotion",
+      "snippet": "Wellness nursing diagnoses are powerful tools for health promotion, enabling nurses to move beyond reactive care towards a proactive and ...",
+      "link": "https://institutional-partnerships.unm.edu/Download_PDFS/uploaded-files/Wellness%20Nursing%20Diagnosis%20For%20Health%20Promotion/T61A9D451501",
+      "domain": "institutional-partnerships.unm.edu"
+     },
+     {
+      "title": "Community Wellness Nursing Diagnoses | PDF | Self-Improvement",
+      "snippet": "Wellness diagnoses describe human responses to different wellness levels and or state) and implies an etiology (reason) and gives evidence to support the ...",
+      "link": "https://www.scribd.com/doc/303846006/Nursing-Family-Community-Wellness-Diagnoses-Sutton",
+      "domain": "scribd.com"
+     },
+     {
+      "title": "Wellness Basics - Diagnoses and Self-Diagnosis | Ellie Mental Health",
+      "snippet": "Having a diagnosis guides what kinds of therapies or medications you might benefit from. It makes it easier for therapists and med management ...",
+      "link": "https://www.youtube.com/watch?v=9079DDyEIjQ",
+      "domain": "youtube.com"
+     },
+     {
+      "title": "4.4 Diagnosis – Nursing Fundamentals",
+      "snippet": "A health promotion-wellness nursing diagnosis is “a clinical judgment concerning motivation and desire to increase well-being and to actualize human health ...",
+      "link": "https://openwa.pressbooks.pub/nursingfundamentals/chapter/4-4-diagnosis/",
+      "domain": "openwa.pressbooks.pub"
+     }
+    ]
+   }
+  },
+  "n1": {
+   "element": "Routine check-up",
+   "type": "Treatment-Examination",
+   "umls": {
+    "cui": "C0850184",
+    "name": "cardiac check up",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "Routine check-up indications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Regular health checks",
+      "snippet": "Regular health checks can help to identify early warning signs of disease or illness. Heart disease, diabetes and some cancers can often be picked up in their ...",
+      "link": "https://www.betterhealth.vic.gov.au/health/servicesandsupport/regular-health-checks",
+      "domain": "betterhealth.vic.gov.au"
+     },
+     {
+      "title": "Checkups and Tests You Shouldn't Miss",
+      "snippet": "Routine Physical Exam · Height and Weight · Blood Pressure · Cholesterol · Colorectal Cancer Screening · Blood Sugar Test · Skin Check.",
+      "link": "https://www.webmd.com/a-to-z-guides/ss/slideshow-checkups-needed",
+      "domain": "webmd.com"
+     },
+     {
+      "title": "Health Checkup",
+      "snippet": "These checkups include physical exams as well as preventive care. Age Sex Overall health Family health history Risks for certain diseases ...",
+      "link": "https://medlineplus.gov/healthcheckup.html",
+      "domain": "medlineplus.gov"
+     },
+     {
+      "title": "Evidence-Based Periodic Health Examinations for Adults: A Practical Guide - PMC - NIH",
+      "snippet": "by GC Araujo · 2025 · Cited by 5 — The USPSTF recommends screening for anxiety disorders in adults up to age 64, including pregnant and postpartum women (grade B) Anxiety ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11964159/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "What to Expect During a Routine Medical Checkup",
+      "snippet": "A routine checkup may also help determine ... This examination may help identify signs of infection, inflammation or another concern.",
+      "link": "https://www.fastmed.com/articles/what-to-expect-during-a-routine-medical-checkup/",
+      "domain": "fastmed.com"
+     }
+    ]
+   }
+  },
+  "n2": {
+   "element": "Preventive health measures",
+   "type": "Treatment-Examination",
+   "umls": {
+    "cui": "C1822486",
+    "name": "Evidence of health protection measures",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "Preventive health measures indications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Importance of Preventive Care",
+      "snippet": "No information is available for this page.",
+      "link": "https://www.healthcare.gov/blog/learn-the-importance-of-preventive-health/",
+      "domain": "healthcare.gov"
+     },
+     {
+      "title": "How Preventive Health Screenings by Primary Care Clinics Help Patients Detect Chronic Conditions Early",
+      "snippet": "Preventive health screenings are medical evaluations used to monitor a patient's health and identify potential concerns. These screenings can ...",
+      "link": "https://www.troymedicalpc.com/how-preventive-health-screenings-by-primary-care-clinics-help-patients-detect-chronic-conditions-early",
+      "domain": "troymedicalpc.com"
+     },
+     {
+      "title": "What Is Preventive Care? - Neighborhood Health Center",
+      "snippet": "Annual wellness visits or physical exams · Blood pressure, cholesterol, or diabetes screenings · Cancer screenings · Vaccines · Mental health screenings · Counseling ...",
+      "link": "https://nhcoregon.org/for-patients/health-literacy/what-is-preventive-care/",
+      "domain": "nhcoregon.org"
+     },
+     {
+      "title": "Your Preventive Care Checklist",
+      "snippet": "Comprehensive physical exam · Assess your overall health · Take your vital signs, height and weight · Review your health history, allergies and medication list ...",
+      "link": "https://info.atlantichealth.org/preventive-care-health-tool-results-a1.html",
+      "domain": "info.atlantichealth.org"
+     },
+     {
+      "title": "Preventive Care Planning: A Proactive Health Guide",
+      "snippet": "The Centers for Disease Control and Prevention explains that preventive care includes vaccinations, health screenings, and annual checkups.",
+      "link": "https://www.plotline.health/blog/preventive-care-proactive-health-guide",
+      "domain": "plotline.health"
+     }
+    ]
+   }
+  },
+  "n3": {
+   "element": "History of Hodgkin lymphoma",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C4524856",
+    "name": "Classical Hodgkin lymphoma refractory",
+    "definition": "A classic Hodgkin lymphoma that is resistant to treatment.",
+    "definition_source": "NCI",
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "History of Hodgkin lymphoma causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Hodgkin Lymphoma",
+      "snippet": "The specific cause of Hodgkin lymphoma is unknown. It is possible that a genetic predisposition and exposure to viral infections may increase the risk for ...",
+      "link": "https://www.lvhn.org/conditions/hodgkin-lymphoma",
+      "domain": "lvhn.org"
+     },
+     {
+      "title": "Hodgkin's Disease",
+      "snippet": "With Hodgkin lymphoma, cancer cells make up only a small part of the cells in a cancerous lymph node. The rest of the cells are normal immune cells. Hodgkin ...",
+      "link": "https://lluh.org/conditions/hodgkins-disease",
+      "domain": "lluh.org"
+     },
+     {
+      "title": "What causes Hodgkin's disease in children?",
+      "snippet": "by CA Stiller · 1998 · Cited by 76 — Hodgkin's disease is one of the commonest cancers of older children and adolescents, but little is known about its aetiology. Recent data, particularly in ...",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/9713303/",
+      "domain": "pubmed.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Hodgkin Lymphoma - Health Library",
+      "snippet": "The cause of Hodgkin lymphoma is not known. Treatment for Hodgkin lymphoma depends on the stage of the lymphoma and may include radiation or chemotherapy.",
+      "link": "https://www.nyp.org/healthlibrary/definitions/hodgkin-lymphoma",
+      "domain": "nyp.org"
+     },
+     {
+      "title": "Understanding the Origins of Hodgkin Lymphoma Cells Could Lead to ...",
+      "snippet": "“Hodgkin lymphoma cells were assumed to originate from B cells that are in the process of developing the ability to produce immunoglobulins in ...",
+      "link": "https://meyercancer.weill.cornell.edu/news/2026-04-24/understanding-origins-hodgkin-lymphoma-cells-could-lead-better-diagnostics",
+      "domain": "meyercancer.weill.cornell.edu"
+     }
+    ]
+   }
+  },
+  "n4": {
+   "element": "Hodgkin lymphoma",
+   "type": "Diagnosis",
+   "umls": {
+    "cui": "C4524856",
+    "name": "Classical Hodgkin lymphoma refractory",
+    "definition": "A classic Hodgkin lymphoma that is resistant to treatment.",
+    "definition_source": "NCI",
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "Hodgkin lymphoma diagnosis and treatment",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Current directions in the treatment of classical Hodgkin lymphoma - PMC - NIH",
+      "snippet": "by FG Keller · 2023 · Cited by 5 — Fortunately, the majority of patients diagnosed with Hodgkin lymphoma will be cured with frontline therapy. For patients who relapse after ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10660392/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "The Cure of Hodgkin Lymphoma",
+      "snippet": "The cure of Hodgkin lymphoma in the 20th century is another one of cancer's biggest success stories. Breakthroughs in radiation therapy and chemotherapy paired ...",
+      "link": "https://www.hematology.org/about/history/50-years/cure-of-hodgkin-lymphoma",
+      "domain": "hematology.org"
+     },
+     {
+      "title": "Treatment Planning - Lymphoma",
+      "snippet": "Some people with early stage 1 Hodgkin disease may get abbreviated drug therapy (chemotherapy) with radiation therapy. Those with stage 3 or 4 may get more ...",
+      "link": "https://stanfordhealthcare.org/medical-conditions/cancer/lymphoma/patient-care-resources/treatment-planning.html",
+      "domain": "stanfordhealthcare.org"
+     },
+     {
+      "title": "Hodgkin Lymphoma Treatment Options",
+      "snippet": "Explore treatment options for Hodgkin lymphoma, including chemotherapy, radiation therapy, and stem cell transplantation, tailored to your specific needs ...",
+      "link": "https://blueridgecancercare.com/hodgkin-lymphoma/treatment-options",
+      "domain": "blueridgecancercare.com"
+     },
+     {
+      "title": "Hodgkin Lymphoma: Newly Diagnosed",
+      "snippet": "Hodgkin lymphoma is a type of cancer that starts in your lymphatic system. This is a doctor who diagnoses cancer and uses chemotherapy and other medicines to ...",
+      "link": "https://www.ummhealth.org/health-library/hodgkin-lymphoma-newly-diagnosed",
+      "domain": "ummhealth.org"
+     }
+    ]
+   }
+  },
+  "n5": {
+   "element": "Long-term effects of treatment",
+   "type": "Complication",
+   "umls": {
+    "cui": "C4733064",
+    "name": "long-term effects of cancer treatment",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "Long-term effects of treatment",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Long-term and Late Effects of Cancer",
+      "snippet": "Cancer-related fatigue is the most common long-term effect of cancer treatment. Fatigue. Bone, joint, or muscle problems Osteoporosis. Changes ...",
+      "link": "https://www.cancer.org/cancer/survivorship/long-term-side-effects-of-cancer.html",
+      "domain": "cancer.org"
+     },
+     {
+      "title": "Long Term and Latent Side Effects of Specific Cancer Types - PMC",
+      "snippet": "by N Gegechkori · 2017 · Cited by 344 — Common long-term treatment side effects include impaired pulmonary function, fatigue, neuropathy, and mental health issues",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5777532/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Cancer survivors: Late effects of cancer treatment",
+      "snippet": "What cancer treatments cause late effects? · Blood clots · Hot flashes · Increased risk of other cancers · Menopausal symptoms · Osteoporosis · Sexual side effects.",
+      "link": "https://www.mayoclinic.org/diseases-conditions/cancer/in-depth/cancer-survivor/art-20045524",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Side Effects of Cancer Treatment | Cancer Survivors",
+      "snippet": "Cancer treatments can cause many other side effects, including tiredness, trouble eating, and depression. Hair loss Nausea and vomiting",
+      "link": "https://www.cdc.gov/cancer-survivors/patients/side-effects-of-treatment.html",
+      "domain": "cdc.gov"
+     },
+     {
+      "title": "Coping – Late Effects",
+      "snippet": "What Are Late Effects of Cancer Treatment? · Bone Loss · Brain Changes · Digestive System Problems · Endocrine System Changes · Eye Problems · Hearing ...",
+      "link": "https://www.cancer.gov/about-cancer/coping/survivorship/late-effects",
+      "domain": "cancer.gov"
+     }
+    ]
+   }
+  },
+  "n6": {
+   "element": "Secondary cancers",
+   "type": "Complication",
+   "umls": {
+    "cui": "C0343748",
+    "name": "HIV infection with secondary cancers",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "Secondary cancers",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Second Cancers May Be Deadlier in Child, Adolescent, and Young Adult ...",
+      "snippet": "Second cancers in children and adolescents and young adults (AYAs) are far deadlier than they are in older adults and may partially account ...",
+      "link": "https://ascopost.com/issues/july-10-2017/second-cancers-may-be-deadlier-in-child-adolescent-and-young-adult-patients/?utm_medium=Email&utm_source=ExactTarget&utm_campaign=&utm_term=6814530",
+      "domain": "ascopost.com"
+     },
+     {
+      "title": "Secondary neoplasms in patients treated for cancer: Etiology and ...",
+      "snippet": "by CN Coleman · 1982 · Cited by 71 — A wide variety of second tumors have been described with solid tumors having latency periods of 10 years and with leukemia 5 years.",
+      "link": "https://pure.johnshopkins.edu/en/publications/secondary-neoplasms-in-patients-treated-for-cancer-etiology-and-p-3/",
+      "domain": "pure.johnshopkins.edu"
+     },
+     {
+      "title": "secondary tumor",
+      "snippet": "Cancer that has spread from the organ in which it first appeared to another organ. For example, breast cancer cells may spread (metastasize) to the lungs ...",
+      "link": "https://www.oncolink.org/glossary/secondary-tumor",
+      "domain": "oncolink.org"
+     },
+     {
+      "title": "Second malignancies after Ewing's sarcoma: radiation dose- ...",
+      "snippet": "by JF Kuttesch Jr · 1996 · Cited by 438 — 16 patients have developed second malignancies, which included 10 sarcomas (five osteosarcomas, three fibrosarcomas, and two malignant fibrous histiocytomas) ...",
+      "link": "https://ascopubs.org/doi/10.1200/JCO.1996.14.10.2818",
+      "domain": "ascopubs.org"
+     },
+     {
+      "title": "Do second primary malignant neoplasms have a similar impact on ...",
+      "snippet": "However, if the same cancer reappeared as a secondary malignancy, the 5-year survival rate dropped to 47% in children, and 60% in AYAs.",
+      "link": "https://www.oncology-central.com/second-primary-malignant-neoplasms-similar-impact-survival-young-patients-older-adults/",
+      "domain": "oncology-central.com"
+     }
+    ]
+   }
+  },
+  "n7": {
+   "element": "Cardiovascular issues",
+   "type": "Complication",
+   "umls": {
+    "cui": "C4425020",
+    "name": "Issus",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "Cardiovascular issues",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Cardiovascular Disease: Types, Causes & Symptoms",
+      "snippet": "Cardiovascular disease includes several heart and blood vessel problems. Symptoms include chest pain, shortness of breath, exhaustion, ...",
+      "link": "https://my.clevelandclinic.org/health/diseases/21493-cardiovascular-disease",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Cardiovascular diseases (CVDs)",
+      "snippet": "Cardiovascular diseases (CVDs) are the leading cause of death globally. An estimated 19.8 million people died from CVDs in 2022, representing ...",
+      "link": "https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)",
+      "domain": "who.int"
+     },
+     {
+      "title": "Heart disease - Symptoms and causes",
+      "snippet": "Heart disease includes: Blood vessel disease, such as coronary artery disease. Irregular heartbeats, called arrhythmias.",
+      "link": "https://www.mayoclinic.org/diseases-conditions/heart-disease/symptoms-causes/syc-20353118",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Cardiovascular Disease (CVD)",
+      "snippet": "Cardiovascular disease (CVD) is a class of diseases that affect the heart or blood vessels (veins and arteries). including high blood pressure, unhealthy diet, ...",
+      "link": "https://world-heart-federation.org/what-is-cvd/",
+      "domain": "world-heart-federation.org"
+     },
+     {
+      "title": "Heart Disease Facts",
+      "snippet": "Heart disease is the leading cause of death for men, women, and people of most racial and ethnic groups.1 One person dies every 46 seconds from heart disease.2",
+      "link": "https://www.cdc.gov/heart-disease/data-research/facts-stats/index.html",
+      "domain": "cdc.gov"
+     }
+    ]
+   }
+  },
+  "n8": {
+   "element": "Pulmonary complications",
+   "type": "Complication",
+   "umls": {
+    "cui": "C0281169",
+    "name": "Pulmonary Complication",
+    "definition": "Any pulmonary disorder occurring as a consequence of injury to the lungs.",
+    "definition_source": "NCI",
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "Pulmonary complications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Postoperative Pulmonary Complications: Clinical and Imaging Insights - PMC - NIH",
+      "snippet": "by F Ufuk · 2025 · Cited by 17 — Among postoperative patients, it often arises from issues such as pneumonia, intra-abdominal abscesses, or urinary tract infections. Early ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12402958/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Postoperative airway and pulmonary complications in adults: Management following initial stabilization",
+      "snippet": "Outline · - Bronchospasm · - Atelectasis · - Pneumonia · - Pulmonary embolism · - Pulmonary edema · - Pleural effusion · - Aspiration (chemical) ...",
+      "link": "https://www.uptodate.com/contents/postoperative-airway-and-pulmonary-complications-in-adults-management-following-initial-stabilization",
+      "domain": "uptodate.com"
+     },
+     {
+      "title": "Lung Disease: Types, Causes, Symptoms & Treatments",
+      "snippet": "Complications of lung disease · Collapsed lung (pneumothorax) · Fluid around your lungs (pleural effusion) · High levels of carbon dioxide in your ...",
+      "link": "https://my.clevelandclinic.org/health/diseases/lung-disease",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Postoperative Pulmonary Complications: A Preventable Danger with a Clear Solution",
+      "snippet": "PPCs Significantly Increase 30-Day Mortality · Respiratory infection · Respiratory failure · Bronchospasm · Atelectasis · Pleural effusion ...",
+      "link": "https://clinicalview.gehealthcare.com/article/postoperative-pulmonary-complications-preventable-danger-clear-solution",
+      "domain": "clinicalview.gehealthcare.com"
+     },
+     {
+      "title": "Pulmonary complications of bone marrow transplantation | European Respiratory Society",
+      "snippet": "by H O'Brien · 2024 · Cited by 11 — Pulmonary complications in general are common after HSCT, occurring in up to 50% of recipients, and are also a major cause of morbidity and mortality, both ...",
+      "link": "https://publications.ersnet.org/content/breathe/20/3/240043",
+      "domain": "publications.ersnet.org"
+     }
+    ]
+   }
+  },
+  "n9": {
+   "element": "Regular follow-up appointments",
+   "type": "Treatment-Examination",
+   "umls": {
+    "cui": "C3650862",
+    "name": "Scheduling of follow up appointment",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "Regular follow-up appointments indications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Follow-Up Appointment Cadence for Better Care",
+      "snippet": "Evaluate how well medications are working; Track changes in mood, sleep, focus, and energy; Adjust dosages or switch medications if needed ...",
+      "link": "https://www.bluewaterpsychiatry.com/how-often-do-i-need-appointments-follow-up-cadence-explained/",
+      "domain": "bluewaterpsychiatry.com"
+     },
+     {
+      "title": "The Importance of Regular Follow-Up in Psychiatric Care",
+      "snippet": "Why regular psychiatric follow-up matters: many medications take weeks to reach full effect, and check-ins catch side effects early so care can be adjusted.",
+      "link": "https://www.arleneholland.net/blog/the-importance-of-regular-follow-up-in-psychiatric-care",
+      "domain": "arleneholland.net"
+     },
+     {
+      "title": "The Relationship Between Follow-up Appointments and Access to ... - PMC",
+      "snippet": "by ME Price · 2020 · Cited by 17 — We find that shorter average follow-up times are associated with better access for patients needing urgent or routine care. A 1-month increase ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7280427/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Follow-Up Appointment Checklist: What To Bring And Ask",
+      "snippet": "Prepare for your follow-up appointment with this simple checklist, including symptom tracking, what to bring, and what to ask your doctor.",
+      "link": "https://neurotraumacenters.com/follow-up-appointment-checklist/",
+      "domain": "neurotraumacenters.com"
+     },
+     {
+      "title": "Follow Up Visits Boost Your Health While Saving You Time And Money",
+      "snippet": "Why Follow-Up Appointments Matter · 1. Ensuring Continuity of Care · 2. Preventing Medication Errors · 3. Reviewing and Adjusting Your Treatment ...",
+      "link": "https://www.altitudemedicine.com/the-hidden-benefits-of-follow-up-appointments-how-a-simple-visit-can-boost-your-health-and-save-you-money/",
+      "domain": "altitudemedicine.com"
+     }
+    ]
+   }
+  },
+  "n10": {
+   "element": "Surveillance imaging and blood tests",
+   "type": "Treatment-Examination",
+   "umls": {
+    "cui": "C1656923",
+    "name": "blood test for a disease of the blood",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "Surveillance imaging and blood tests indications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "The role of imaging in health screening: overview, rationale of screening, and screening economics - PMC",
+      "snippet": "by DH Ballard · 2020 · Cited by 18 — Imaging screening examinations are growing in their indications and volume to identify conditions at an early, treatable stage.",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7655697/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Blood Tests for Cancer: Diagnosis & Screening",
+      "snippet": "Blood tests for cancer are one of the many tools that healthcare providers may use to diagnose and stage malignancies (cancers).",
+      "link": "https://my.clevelandclinic.org/health/diagnostics/22338-blood-tests-for-cancer",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Regular checks for liver cancer (surveillance)",
+      "snippet": "Doctors use regular checks called surveillance to help find cancer early. A liver ultrasound scan. Some hospitals also carry out a blood test for alpha- ...",
+      "link": "https://liveruk.org/about-liver-disease/tests/regular-checks-for-liver-cancer-surveillance/",
+      "domain": "liveruk.org"
+     },
+     {
+      "title": "All About Blood Tests for Breast Cancer | BCRF",
+      "snippet": "Doctors are also currently using blood tests for breast cancer diagnosis, treatment, and recurrence surveillance. diagnosis, monitoring treatment progress,",
+      "link": "https://www.bcrf.org/about-breast-cancer/blood-tests-for-breast-cancer/",
+      "domain": "bcrf.org"
+     },
+     {
+      "title": "Screening and Surveillance Guidelines - Viral Hepatitis and Liver Disease",
+      "snippet": "Screening is generally performed using both serum alpha-fetoprotein (AFP) and hepatic imaging by ultrasound, computed tomography (CT), or ...",
+      "link": "https://www.hepatitis.va.gov/HEPATITIS/liver-cancer/for_providers/guidelines.asp",
+      "domain": "hepatitis.va.gov"
+     }
+    ]
+   }
+  },
+  "n11": {
+   "element": "Normal BMI",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C4229017",
+    "name": "Normal BMI",
+    "definition": "",
+    "definition_source": null,
+    "related": {
+     "manifestation_of": [
+      "MATURITY-ONSET DIABETES OF THE YOUNG, TYPE 12",
+      "MATURITY-ONSET DIABETES OF THE YOUNG, TYPE 13"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "Normal BMI causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Obesity - Symptoms and causes",
+      "snippet": "There are several online calculators available that help calculate BMI. BMI, Weight status. Below 18.5, Underweight. 18.5-24.9, Healthy. 25.0-29.9, Overweight.",
+      "link": "https://www.mayoclinic.org/diseases-conditions/obesity/symptoms-causes/syc-20375742",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Overweight and Obesity - Causes and Risk Factors | NHLBI, NIH",
+      "snippet": "Overweight and obesity can develop over time when you consume more calories than you use. This is also described as an energy imbalance: ...",
+      "link": "https://www.nhlbi.nih.gov/health/overweight-and-obesity/causes",
+      "domain": "nhlbi.nih.gov"
+     },
+     {
+      "title": "Why am I still so fat at a \"normal BMI\"?",
+      "snippet": null,
+      "link": "https://www.reddit.com/r/loseit/comments/7e4vr6/why_am_i_still_so_fat_at_a_normal_bmi/",
+      "domain": "reddit.com"
+     },
+     {
+      "title": "Many people with a normal BMI are clinically obese, according to a study. What are your ...",
+      "snippet": null,
+      "link": "https://www.quora.com/Many-people-with-a-normal-BMI-are-clinically-obese-according-to-a-study-What-are-your-thoughts-on-this",
+      "domain": "quora.com"
+     },
+     {
+      "title": "Why is someone's BMI high when he/she is not fat?",
+      "snippet": null,
+      "link": "https://www.quora.com/Why-is-someone-s-BMI-high-when-he-she-is-not-fat",
+      "domain": "quora.com"
+     }
+    ]
+   }
+  },
+  "n12": {
+   "element": "Normal vital signs",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C0277803",
+    "name": "Normal vital signs",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "Normal vital signs causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Vital Signs",
+      "snippet": "The normal respiratory rate for an adult at rest is 12 to 18 breaths per minute. A respiration rate under 12 or over 25 breaths per minute while ...",
+      "link": "https://my.clevelandclinic.org/health/articles/10881-vital-signs",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "The Organization of Vital Signs for Pattern Recognition - PMC - NIH",
+      "snippet": "by C Zhang · 2024 · Cited by 3 — The normal resting pulse rate for healthy adults is 60 to 100 beats per minute (bpm). A resting heart rate over 100 bpm is considered ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11933627/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Vital Signs (Body Temperature, Pulse Rate, Respiration Rate, Blood ...",
+      "snippet": "With high blood pressure, the arteries may have an increased resistance against the flow of blood, causing the heart to pump harder to circulate the blood.",
+      "link": "https://www.hopkinsmedicine.org/health/conditions-and-diseases/vital-signs-body-temperature-pulse-rate-respiration-rate-blood-pressure",
+      "domain": "hopkinsmedicine.org"
+     },
+     {
+      "title": "Vital Signs",
+      "snippet": "Your normal heart rate depends on factors such as your age, how much you exercise, whether you are sitting or standing, which medicines you take ...",
+      "link": "https://medlineplus.gov/vitalsigns.html",
+      "domain": "medlineplus.gov"
+     },
+     {
+      "title": "Understanding Normal vs Abnormal Vital Signs: A Nurse's Guide",
+      "snippet": "Understanding Normal vs Abnormal Vital Signs: A Nurse's Guide. On your ... Common causes include dehydration, blood loss, sepsis, and certain medications.",
+      "link": "https://vervecollege.edu/normal-vs-abnormal-vital-signs/",
+      "domain": "vervecollege.edu"
+     }
+    ]
+   }
+  },
+  "n13": {
+   "element": "No abnormalities on physical examination",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C0031809",
+    "name": "Physical Examination",
+    "definition": "Systematic and thorough inspection of the patient for physical signs of disease or abnormality.",
+    "definition_source": "MSH",
+    "related": {
+     "clinically_associated_with": [
+      "CONGESTIVE HEART FAILURE DECOMPENSATED",
+      "LUNG LLL PNEUMONIA"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "No abnormalities on physical examination causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Unit 10: Physical Examinations Flashcards",
+      "snippet": "Study with Quizlet and memorize flashcards containing terms like physical examination, vital signs, pulse and more.",
+      "link": "https://quizlet.com/sa/371298583/unit-10-physical-examinations-flash-cards/",
+      "domain": "quizlet.com"
+     },
+     {
+      "title": "Chapter 20 Physical Examination Flashcards",
+      "snippet": "Study with Quizlet and memorize flashcards containing terms like Final Diagnosis, Clinical Diagnosis, differential diagnosis and more.",
+      "link": "https://quizlet.com/54742513/chapter-20-physical-examination-flash-cards/",
+      "domain": "quizlet.com"
+     },
+     {
+      "title": "Quiz # 4: Physical Exam + OBS Flashcards",
+      "snippet": "abnormal heart sound described as a \"whooshing\" or \"swishing\" caused by turbulent blood flow in the heart; may indicate valve abnormality.",
+      "link": "https://quizlet.com/517710743/quiz-4-physical-exam-obs-flash-cards/",
+      "domain": "quizlet.com"
+     },
+     {
+      "title": "In the above patient, what other abnormality on physical would be ...",
+      "snippet": "This can be due to the tremors affecting the patient's ability to focus or maintain steady vision, leading to difficulties in visual acuity ...",
+      "link": "https://www.transtutors.com/questions/in-the-above-patient-what-other-abnormality-on-physical-would-be-consistent-with-the-8087802.htm",
+      "domain": "transtutors.com"
+     },
+     {
+      "title": "Robert complained of a complete lack of sensation in both knees, but ...",
+      "snippet": "Explanation. Robert's complaint of complete lack of sensation in both knees without any physiological damage suggests a neurological issue.",
+      "link": "https://brainly.com/question/35416172",
+      "domain": "brainly.com"
+     }
+    ]
+   }
+  },
+  "n14": {
+   "element": "Regular monitoring",
+   "type": "Treatment-Examination",
+   "umls": {
+    "cui": "C2958537",
+    "name": "RNAx monitor regular diet",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "Regular monitoring indications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Update to Practice Standards for Electrocardiographic Monitoring in ...",
+      "snippet": "by KE Sandau · 2017 · Cited by 457 — ... monitoring is considered a gold standard for the diagnosis of arrhythmia. However, asymptomatic findings on monitoring, including asystole ...",
+      "link": "https://www.ahajournals.org/doi/10.1161/cir.0000000000000527",
+      "domain": "ahajournals.org"
+     },
+     {
+      "title": "One Minute Guide to: Telemetry Inpatient Cardiac Monitoring",
+      "snippet": "Cardiac monitoring is indicated for specific patient populations at high risk for life-threatening arrhythmias and",
+      "link": "https://medicine-matters.blogs.hopkinsmedicine.org/2015/06/one-minute-guide-to-telemetry-inpatient-cardiac-monitoring/",
+      "domain": "medicine-matters.blogs.hopkinsmedicine.org"
+     },
+     {
+      "title": "Standards for continuous cardiac monitoring in-hospital (telemetry)",
+      "snippet": "Based on expert guidelines (1-4), patients with primary cardiac diagnoses including acute coronary syndrome, post-cardiac surgery and arrhythmia, are the most ...",
+      "link": "https://bhrs.com/wp-content/uploads/2020/09/BHRS-cardiac-monitoring.pdf",
+      "domain": "bhrs.com"
+     },
+     {
+      "title": "NINDS Guidelines for Monitoring in Clinical Trials",
+      "snippet": "Monitoring must be performed on a regular basis throughout the participant accrual, treatment, and follow-up periods. Monitoring activities ...",
+      "link": "https://www.ninds.nih.gov/current-research/research-funded-ninds/clinical-research/ninds-guidelines-monitoring-clinical-trials",
+      "domain": "ninds.nih.gov"
+     },
+     {
+      "title": "When Should Hospitalists Order Continuous Cardiac Monitoring?",
+      "snippet": "by K Davis · 2015 · Cited by 3 — The AHA guidelines address which patients will benefit from CCM; the main indications include an acute cardiac diagnosis or critical illness.1.",
+      "link": "https://www.the-hospitalist.org/hospitalist/article/122074/when-should-hospitalists-order-continuous-cardiac-monitoring",
+      "domain": "the-hospitalist.org"
+     }
+    ]
+   }
+  },
+  "n15": {
+   "element": "CT scan of the chest",
+   "type": "Treatment-Examination",
+   "umls": {
+    "cui": "C5223365",
+    "name": "CT scan of chest for screening",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "CT scan of the chest indications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Chest CT Scan - Clinica Ars Medica",
+      "snippet": "A chest CT scan is a second-level radiological imaging test that provides an in-depth evaluation of the lungs, the bony chest cage, blood vessels (such as the ...",
+      "link": "https://www.clinicaarsmedica.it/en/chest-ct-scan/",
+      "domain": "clinicaarsmedica.it"
+     },
+     {
+      "title": "https://www.southcarolinablues.com/web/public/bran...",
+      "snippet": "No information is available for this page.",
+      "link": "https://www.southcarolinablues.com/web/public/brands/medicalpolicy/external-policies/ct-chest-thorax",
+      "domain": "southcarolinablues.com"
+     },
+     {
+      "title": "Does CT Scan of the Chest Add Any Value to Plain Chest X‐Ray in Patient ...",
+      "snippet": "Chest CT was often useful in guiding therapy or providing an alternative diagnosis; however, radiation exposure, length of stay, over‐reading ...",
+      "link": "https://shmabstracts.org/abstract/does-ct-scan-of-the-chest-add-any-value-to-plain-chest-xray-in-patient-with-pneumonia/",
+      "domain": "shmabstracts.org"
+     },
+     {
+      "title": "CT Scan",
+      "snippet": "It is performed on a multislice spiral computed tomography (CT) scanner and can detect smaller nodules or cancer than standard chest X-rays.",
+      "link": "https://pulmonarypracticeassociates.com/education/ct-scan/",
+      "domain": "pulmonarypracticeassociates.com"
+     },
+     {
+      "title": "CT SCAN- CHEST",
+      "snippet": "A CT scan of the chest may be performed to assess the chest and its organs for tumors and other lesions, injuries, intrathoracic bleeding, infections, ...",
+      "link": "https://www.unchealthjohnston.org/app/files/public/917/ct-scan-of-chest.pdf",
+      "domain": "unchealthjohnston.org"
+     }
+    ]
+   }
+  },
+  "n16": {
+   "element": "abdomen",
+   "type": "Treatment-Examination",
+   "umls": {
+    "cui": "C0000726",
+    "name": "Abdomen",
+    "definition": "That portion of the body that lies between the THORAX and the PELVIS.",
+    "definition_source": "MSH",
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "abdomen indications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Abdomen (AP supine view) | Radiology Reference Article",
+      "snippet": "Indications. This view is useful in assessing abdominal pathologies, including bowel obstructions, calcifications and neoplastic changes.",
+      "link": "https://radiopaedia.org/articles/abdomen-ap-supine-view-1?lang=us",
+      "domain": "radiopaedia.org"
+     },
+     {
+      "title": "The open abdomen, indications, management and definitive closure",
+      "snippet": "by F Coccolini · 2015 · Cited by 226 — The indications for Open Abdomen (OA) are generally all those situations in which is ongoing the development an intra-abdominal hypertension ...",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/26213565/",
+      "domain": "pubmed.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "How to Approach Abdominal Radiographs in Adults – A Primer",
+      "snippet": "Common indications for abdominal radiographs in adults include: – Evaluation and follow-up of abdominal distension, bowel.",
+      "link": "https://www.aarad.org/assets/Affinity_Groups/ACER/Educator-Resources/How-to-Page/How%20to%20Approach%20Abdominal%20Radiographsbf72.pdf",
+      "domain": "aarad.org"
+     },
+     {
+      "title": "Indications for abdominal imaging: When and what to choose? - PMC",
+      "snippet": "by C Caraiani · 2020 · Cited by 108 — US is the most widely used imaging technique in abdominal emergencies. It can be used in the setting of both acute and chronic pain. US excludes important ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7266076/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Order Wisely: Selecting the Optimal Abdominal CT Protocol",
+      "snippet": "This protocol should only be used for the following indications: Renal lesion characterization – mass vs cyst; Hematuria work up – to evaluate kidney, ...",
+      "link": "https://www.hopkinsmedicine.org/imaging/provider-information/order-wisely/abdominal-ct-protocol",
+      "domain": "hopkinsmedicine.org"
+     }
+    ]
+   }
+  },
+  "n17": {
+   "element": "and pelvis for surveillance",
+   "type": "Treatment-Examination",
+   "umls": {
+    "cui": "C0220920",
+    "name": "surveillance aspects",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "and pelvis for surveillance indications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Imaging of the Abdomen and Pelvis 2026-04-04 - Carelon guidelines",
+      "snippet": "Surveillance – periodic assessment following completion of therapy, or for monitoring known disease that is stable or asymptomatic; Indeterminate lesion ...",
+      "link": "https://guidelines.carelonmedicalbenefitsmanagement.com/imaging-of-the-abdomen-and-pelvis-2026-04-04/",
+      "domain": "guidelines.carelonmedicalbenefitsmanagement.com"
+     },
+     {
+      "title": "MRI Pelvis",
+      "snippet": "INDICATIONS FOR PELVIC MRI Inflammatory Bowel Disease For suspected inflammatory bowel disease after complete work up including physical exam, labs, and recent ...",
+      "link": "https://employer.myhealthtoolkitvt.com/web/public/brands/medicalpolicy/external-policies/mri-pelvis/",
+      "domain": "employer.myhealthtoolkitvt.com"
+     },
+     {
+      "title": "Evaluation of the indications for performing magnetic resonance ...",
+      "snippet": "by CS Boaventura · 2017 · Cited by 18 — The main indication was local recurrence after surgical treatment of pelvic malignancies, which is consistent with the routine protocols at cancer centers.",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5347495/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "MRI Pelvis",
+      "snippet": "Initial treatment by active surveillance (asymptomatic very low, low, or intermediate risk with expected patient survival ≥ 10 years):. Initial multiparametric ...",
+      "link": "https://member.myhealthtoolkitfl.com/web/public/brands/medicalpolicyih/external-policies/mri-pelvis/",
+      "domain": "member.myhealthtoolkitfl.com"
+     },
+     {
+      "title": "CT Pelvis - My Health Toolkit - Alliances - Lousiana",
+      "snippet": "Surveillance: One follow-up exam to ensure no suspicious change has occurred in a tumor in the pelvis. No further surveillance CT unless tumor(s) are specified ...",
+      "link": "https://employer.myhealthtoolkitri.com/web/public/brands/medicalpolicyih/external-policies/ct-pelvis/",
+      "domain": "employer.myhealthtoolkitri.com"
+     }
+    ]
+   }
+  }
+ },
+ "highlights": {
+  "n0": [],
+  "n1": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 947,
+    "end": 964
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 740,
+    "end": 757
+   }
+  ],
+  "n2": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 895,
+    "end": 921
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 1059,
+    "end": 1085
+   }
+  ],
+  "n3": [
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 697,
+    "end": 724
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 11,
+    "end": 38
+   }
+  ],
+  "n4": [
+   {
+    "turn": 1,
+    "role": "user",
+    "start": 21,
+    "end": 37
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 102,
+    "end": 118
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 279,
+    "end": 295
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 622,
+    "end": 638
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 708,
+    "end": 724
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 22,
+    "end": 38
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 333,
+    "end": 349
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 914,
+    "end": 935
+   }
+  ],
+  "n5": [
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 225,
+    "end": 247
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 337,
+    "end": 359
+   }
+  ],
+  "n6": [
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 440,
+    "end": 457
+   }
+  ],
+  "n7": [
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 459,
+    "end": 480
+   }
+  ],
+  "n8": [
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 485,
+    "end": 508
+   }
+  ],
+  "n9": [
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 532,
+    "end": 549
+   }
+  ],
+  "n10": [
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 680,
+    "end": 712
+   }
+  ],
+  "n11": [
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 389,
+    "end": 399
+   }
+  ],
+  "n12": [
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 219,
+    "end": 237
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 389,
+    "end": 412
+   }
+  ],
+  "n13": [
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 426,
+    "end": 463
+   }
+  ],
+  "n14": [
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 649,
+    "end": 667
+   }
+  ],
+  "n15": [
+   {
+    "turn": 3,
+    "role": "user",
+    "start": 186,
+    "end": 203
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 210,
+    "end": 227
+   }
+  ],
+  "n16": [
+   {
+    "turn": 3,
+    "role": "user",
+    "start": 205,
+    "end": 212
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 229,
+    "end": 236
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 702,
+    "end": 709
+   }
+  ],
+  "n17": [
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 242,
+    "end": 294
+   }
+  ]
+ },
+ "key": 94,
+ "role": "set2",
+ "question": "Which of the following screening studies is most appropriate to include in this patient's annual examinations?",
+ "options": [
+  "Bone marrow aspiration and complete blood count",
+  "CT scan of the chest, abdomen, and pelvis",
+  "Echocardiography",
+  "Fine-needle aspiration biopsy of the thyroid gland",
+  "Nerve conduction studies"
+ ],
+ "selected_option": "B",
+ "correct_option": "C",
+ "answer_correct": false,
+ "model": "openai/gpt-4o-mini",
+ "temperature": 0.0
+}

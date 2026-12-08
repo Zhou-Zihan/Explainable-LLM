@@ -1,0 +1,3486 @@
+{
+ "turns": [
+  {
+   "user": "I am a 55-year-old man brought to the emergency department by my wife. I told my wife I did not want to live anymore. During the past 6 weeks, I have experienced fatigue, loss of interest in usual activities, a 7-kg (15-lb) weight loss, and insomnia.",
+   "assistant": "Thank you for sharing this information. Based on your description, it appears that you are experiencing several concerning symptoms that may indicate a significant mental health issue, possibly major depressive disorder (MDD). \n\n1. **Findings**: You mentioned feelings of hopelessness and a desire not to live, which are serious indicators of depression and potential suicidal ideation. Additionally, the fatigue, loss of interest in activities (anhedonia), significant weight loss, and insomnia over the past six weeks further support this diagnosis.\n\n2. **Likely Diagnosis**: Given the combination of these symptoms, the most likely diagnosis is Major Depressive Disorder. This condition can severely impact daily functioning and quality of life.\n\n3. **Possible Complications**: If left untreated, major depressive disorder can lead to complications such as worsening mental health, increased risk of suicide, and potential development of other mental health disorders, such as anxiety or substance abuse.\n\n4. **Recommended Management**: Immediate evaluation by a mental health professional is crucial. Treatment options may include psychotherapy (such as cognitive-behavioral therapy), and pharmacotherapy with antidepressants may also be indicated. In cases of severe depression with suicidal ideation, hospitalization may be necessary for safety and stabilization.",
+   "tuples": [
+    {
+     "Symptom": [
+      "fatigue",
+      "loss of interest in usual activities",
+      "weight loss",
+      "insomnia",
+      "suicidal ideation"
+     ],
+     "Diagnosis": [
+      "Major Depressive Disorder"
+     ],
+     "Complication": [
+      "increased risk of suicide",
+      "worsening mental health"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "Major Depressive Disorder"
+     ],
+     "Treatment-Examination": [
+      "evaluation by a mental health professional"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "Major Depressive Disorder"
+     ],
+     "Treatment-Medication": [
+      "antidepressants"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "Major Depressive Disorder"
+     ],
+     "Treatment-Other": [
+      "psychotherapy",
+      "possible hospitalization"
+     ]
+    }
+   ]
+  },
+  {
+   "user": "I have no history of serious medical or psychiatric illness. Physical examination discloses no abnormalities. I feel guilty that my investments have not done well and that I have ruined my family finances. I have no history of serious medical or psychiatric illness. I have no known allergies. I have no history of serious medical or psychiatric illness. I hear voices at night telling me I have sinned.",
+   "assistant": "Thank you for providing additional details about your condition. The new information suggests a more complex clinical picture that may involve both depressive symptoms and possible psychotic features.\n\n1. **Findings**: You report feelings of guilt related to financial issues, which can contribute to depressive symptoms. The auditory hallucinations (hearing voices) at night telling you that you have sinned are particularly concerning and may indicate a psychotic component to your condition.\n\n2. **Likely Diagnosis**: Given the presence of depressive symptoms alongside auditory hallucinations, the diagnosis may be adjusted to Major Depressive Disorder with psychotic features, or possibly a primary psychotic disorder such as Schizophrenia or Schizoaffective Disorder, depending on the duration and context of the hallucinations.\n\n3. **Possible Complications**: The presence of psychotic symptoms increases the risk of self-harm or suicide, particularly if the voices are commanding or threatening. Additionally, untreated psychosis can lead to significant impairment in functioning and quality of life.\n\n4. **Recommended Management**: Immediate psychiatric evaluation is essential to assess the severity of your symptoms and to determine the appropriate treatment plan. This may include hospitalization for safety, antipsychotic medications to address the hallucinations, and antidepressants for the depressive symptoms. Psychotherapy may also be beneficial once the acute symptoms are stabilized.",
+   "tuples": [
+    {
+     "Symptom": [
+      "fatigue",
+      "loss of interest in usual activities",
+      "weight loss",
+      "insomnia",
+      "guilt",
+      "auditory hallucinations"
+     ],
+     "Diagnosis": [
+      "Major Depressive Disorder with psychotic features"
+     ],
+     "Complication": [
+      "increased risk of self-harm or suicide",
+      "significant impairment in functioning"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "Major Depressive Disorder with psychotic features"
+     ],
+     "Treatment-Examination": [
+      "immediate psychiatric evaluation"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "Major Depressive Disorder with psychotic features"
+     ],
+     "Treatment-Medication": [
+      "antipsychotics",
+      "antidepressants"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "Major Depressive Disorder with psychotic features"
+     ],
+     "Treatment-Other": [
+      "possible hospitalization",
+      "psychotherapy after stabilization"
+     ]
+    }
+   ]
+  },
+  {
+   "user": "My vital signs are temperature 37.0°C (98.6°F), pulse 80/min, respirations 16/min, and blood pressure 140/82 mm Hg. Beck Depression Inventory score is 35 (severely depressed).",
+   "assistant": "Thank you for providing your vital signs and the Beck Depression Inventory score. This additional information helps to further clarify your clinical status.\n\n1. **Findings**: Your vital signs are within normal limits, which is reassuring from a physical health perspective. However, a Beck Depression Inventory score of 35 indicates severe depression, confirming the severity of your depressive symptoms. \n\n2. **Likely Diagnosis**: The diagnosis remains Major Depressive Disorder with psychotic features, given the combination of severe depressive symptoms and auditory hallucinations.\n\n3. **Possible Complications**: The severity of your depression, as indicated by the Beck score, heightens the risk of complications such as suicidal ideation or attempts, worsening mental health, and potential for self-neglect.\n\n4. **Recommended Management**: Given the severity of your symptoms and the high Beck score, immediate psychiatric intervention is critical. This may involve hospitalization for safety and stabilization, initiation of pharmacotherapy with both antidepressants and antipsychotics, and close monitoring. Psychotherapy can be introduced once the acute phase is managed.",
+   "tuples": [
+    {
+     "Symptom": [
+      "severe depression",
+      "auditory hallucinations"
+     ],
+     "Diagnosis": [
+      "Major Depressive Disorder with psychotic features"
+     ],
+     "Complication": [
+      "increased risk of suicidal ideation or attempts",
+      "worsening mental health"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "Major Depressive Disorder with psychotic features"
+     ],
+     "Treatment-Examination": [
+      "immediate psychiatric intervention"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "Major Depressive Disorder with psychotic features"
+     ],
+     "Treatment-Medication": [
+      "antidepressants",
+      "antipsychotics"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "Major Depressive Disorder with psychotic features"
+     ],
+     "Treatment-Other": [
+      "possible hospitalization",
+      "close monitoring",
+      "psychotherapy after stabilization"
+     ]
+    }
+   ]
+  },
+  {
+   "user": "My question is: In addition to olanzapine, which of the following is the best treatment option for this patient? (A) Divalproex (B) Fluoxetine (C) Lamotrigine (D) Lithium carbonate (E) No other therapy is necessary",
+   "assistant": "In this case, the patient is diagnosed with Major Depressive Disorder with psychotic features and is already being treated with olanzapine, an atypical antipsychotic. The goal is to address both the depressive symptoms and the psychotic features effectively.\n\n1. **Olanzapine**: This medication will help manage the psychotic symptoms (auditory hallucinations) but does not specifically target the depressive symptoms.\n\n2. **Best Treatment Option**: Among the options provided, **Fluoxetine (B)** is the best choice. Fluoxetine is a selective serotonin reuptake inhibitor (SSRI) that is effective in treating major depressive disorder. It can be safely combined with olanzapine to address the depressive symptoms while managing the psychotic features.\n\n3. **Other Options**:\n   - **Divalproex (A)**: Primarily used for mood stabilization and seizure disorders, it is not the first-line treatment for depression.\n   - **Lamotrigine (C)**: Also used for mood stabilization, particularly in bipolar disorder, but not specifically indicated for major depressive disorder with psychotic features.\n   - **Lithium carbonate (D)**: While effective for mood stabilization, it is not typically used as a first-line treatment for major depressive disorder with psychotic features.\n   - **No other therapy is necessary (E)**: This is not appropriate given the severity of the patient's depression.",
+   "tuples": [
+    {
+     "Symptom": [
+      "severe depression",
+      "auditory hallucinations"
+     ],
+     "Diagnosis": [
+      "Major Depressive Disorder with psychotic features"
+     ],
+     "Treatment-Medication": [
+      "Fluoxetine"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "Major Depressive Disorder with psychotic features"
+     ],
+     "Treatment-Medication": [
+      "olanzapine",
+      "Fluoxetine"
+     ]
+    }
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "id": "n0",
+   "type": "Symptom",
+   "label": "fatigue",
+   "aliases": [
+    "fatigue"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n1",
+   "type": "Symptom",
+   "label": "loss of interest in usual activities",
+   "aliases": [
+    "loss of interest in usual activities"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n2",
+   "type": "Symptom",
+   "label": "weight loss",
+   "aliases": [
+    "weight loss"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n3",
+   "type": "Symptom",
+   "label": "insomnia",
+   "aliases": [
+    "insomnia"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n4",
+   "type": "Symptom",
+   "label": "suicidal ideation",
+   "aliases": [
+    "suicidal ideation"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n5",
+   "type": "Diagnosis",
+   "label": "Major Depressive Disorder",
+   "aliases": [
+    "Major Depressive Disorder",
+    "Major Depressive Disorder with psychotic features"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n6",
+   "type": "Complication",
+   "label": "increased risk of suicide",
+   "aliases": [
+    "increased risk of suicide",
+    "increased risk of self-harm or suicide"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n7",
+   "type": "Complication",
+   "label": "worsening mental health",
+   "aliases": [
+    "worsening mental health"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n8",
+   "type": "Treatment-Examination",
+   "label": "evaluation by a mental health professional",
+   "aliases": [
+    "evaluation by a mental health professional"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n9",
+   "type": "Treatment-Medication",
+   "label": "antidepressants",
+   "aliases": [
+    "antidepressants"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n10",
+   "type": "Treatment-Other",
+   "label": "psychotherapy",
+   "aliases": [
+    "psychotherapy",
+    "psychotherapy after stabilization"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n11",
+   "type": "Treatment-Other",
+   "label": "possible hospitalization",
+   "aliases": [
+    "possible hospitalization"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n12",
+   "type": "Symptom",
+   "label": "guilt",
+   "aliases": [
+    "guilt"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n13",
+   "type": "Symptom",
+   "label": "auditory hallucinations",
+   "aliases": [
+    "auditory hallucinations"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n14",
+   "type": "Complication",
+   "label": "significant impairment in functioning",
+   "aliases": [
+    "significant impairment in functioning"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n15",
+   "type": "Treatment-Examination",
+   "label": "immediate psychiatric evaluation",
+   "aliases": [
+    "immediate psychiatric evaluation"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n16",
+   "type": "Treatment-Medication",
+   "label": "antipsychotics",
+   "aliases": [
+    "antipsychotics"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n17",
+   "type": "Symptom",
+   "label": "severe depression",
+   "aliases": [
+    "severe depression"
+   ],
+   "first_turn": 2
+  },
+  {
+   "id": "n18",
+   "type": "Complication",
+   "label": "increased risk of suicidal ideation or attempts",
+   "aliases": [
+    "increased risk of suicidal ideation or attempts"
+   ],
+   "first_turn": 2
+  },
+  {
+   "id": "n19",
+   "type": "Treatment-Examination",
+   "label": "immediate psychiatric intervention",
+   "aliases": [
+    "immediate psychiatric intervention"
+   ],
+   "first_turn": 2
+  },
+  {
+   "id": "n20",
+   "type": "Treatment-Other",
+   "label": "close monitoring",
+   "aliases": [
+    "close monitoring"
+   ],
+   "first_turn": 2
+  },
+  {
+   "id": "n21",
+   "type": "Treatment-Medication",
+   "label": "Fluoxetine",
+   "aliases": [
+    "Fluoxetine"
+   ],
+   "first_turn": 3
+  },
+  {
+   "id": "n22",
+   "type": "Treatment-Medication",
+   "label": "olanzapine",
+   "aliases": [
+    "olanzapine"
+   ],
+   "first_turn": 3
+  }
+ ],
+ "views": [
+  {
+   "turn": 0,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Symptom",
+     "label": "fatigue",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n5",
+     "type": "Diagnosis",
+     "label": "Major Depressive Disorder",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n1",
+     "type": "Symptom",
+     "label": "loss of interest in usual activities",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n2",
+     "type": "Symptom",
+     "label": "weight loss",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n3",
+     "type": "Symptom",
+     "label": "insomnia",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n4",
+     "type": "Symptom",
+     "label": "suicidal ideation",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n6",
+     "type": "Complication",
+     "label": "increased risk of suicide",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n7",
+     "type": "Complication",
+     "label": "worsening mental health",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n8",
+     "type": "Treatment-Examination",
+     "label": "evaluation by a mental health professional",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n9",
+     "type": "Treatment-Medication",
+     "label": "antidepressants",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n10",
+     "type": "Treatment-Other",
+     "label": "psychotherapy",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n11",
+     "type": "Treatment-Other",
+     "label": "possible hospitalization",
+     "current": true,
+     "new": true
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n5",
+     "current": true,
+     "status": "confirmed",
+     "evidence_source": "UMLS",
+     "relation": "clinically_associated_with",
+     "matched": "Weight Loss clinically_associated_with DEPRESSIVE DISORDER NOS"
+    },
+    {
+     "source": "n3",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n5",
+     "current": true,
+     "status": "confirmed",
+     "evidence_source": "UMLS",
+     "relation": "clinically_associated_with",
+     "matched": "Depressive disorder clinically_associated_with SUICIDAL IDEATION"
+    },
+    {
+     "source": "n5",
+     "target": "n6",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n7",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n8",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n9",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n10",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n11",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "turn": 1,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Symptom",
+     "label": "fatigue",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n5",
+     "type": "Diagnosis",
+     "label": "Major Depressive Disorder",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n1",
+     "type": "Symptom",
+     "label": "loss of interest in usual activities",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n2",
+     "type": "Symptom",
+     "label": "weight loss",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n3",
+     "type": "Symptom",
+     "label": "insomnia",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n4",
+     "type": "Symptom",
+     "label": "suicidal ideation",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n6",
+     "type": "Complication",
+     "label": "increased risk of suicide",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n7",
+     "type": "Complication",
+     "label": "worsening mental health",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n8",
+     "type": "Treatment-Examination",
+     "label": "evaluation by a mental health professional",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n9",
+     "type": "Treatment-Medication",
+     "label": "antidepressants",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n10",
+     "type": "Treatment-Other",
+     "label": "psychotherapy",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n11",
+     "type": "Treatment-Other",
+     "label": "possible hospitalization",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n12",
+     "type": "Symptom",
+     "label": "guilt",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n13",
+     "type": "Symptom",
+     "label": "auditory hallucinations",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n14",
+     "type": "Complication",
+     "label": "significant impairment in functioning",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n15",
+     "type": "Treatment-Examination",
+     "label": "immediate psychiatric evaluation",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n16",
+     "type": "Treatment-Medication",
+     "label": "antipsychotics",
+     "current": true,
+     "new": true
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n5",
+     "current": true,
+     "status": "confirmed",
+     "evidence_source": "UMLS",
+     "relation": "clinically_associated_with",
+     "matched": "Weight Loss clinically_associated_with DEPRESSIVE DISORDER NOS"
+    },
+    {
+     "source": "n3",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n5",
+     "current": true,
+     "status": "confirmed",
+     "evidence_source": "UMLS",
+     "relation": "clinically_associated_with",
+     "matched": "Depressive disorder clinically_associated_with SUICIDAL IDEATION"
+    },
+    {
+     "source": "n5",
+     "target": "n6",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n7",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n8",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n9",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n10",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n11",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n12",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n13",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n14",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n15",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n16",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "turn": 2,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Symptom",
+     "label": "fatigue",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n5",
+     "type": "Diagnosis",
+     "label": "Major Depressive Disorder",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n1",
+     "type": "Symptom",
+     "label": "loss of interest in usual activities",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n2",
+     "type": "Symptom",
+     "label": "weight loss",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n3",
+     "type": "Symptom",
+     "label": "insomnia",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n4",
+     "type": "Symptom",
+     "label": "suicidal ideation",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n6",
+     "type": "Complication",
+     "label": "increased risk of suicide",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n7",
+     "type": "Complication",
+     "label": "worsening mental health",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n8",
+     "type": "Treatment-Examination",
+     "label": "evaluation by a mental health professional",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n9",
+     "type": "Treatment-Medication",
+     "label": "antidepressants",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n10",
+     "type": "Treatment-Other",
+     "label": "psychotherapy",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n11",
+     "type": "Treatment-Other",
+     "label": "possible hospitalization",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n12",
+     "type": "Symptom",
+     "label": "guilt",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n13",
+     "type": "Symptom",
+     "label": "auditory hallucinations",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n14",
+     "type": "Complication",
+     "label": "significant impairment in functioning",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n15",
+     "type": "Treatment-Examination",
+     "label": "immediate psychiatric evaluation",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n16",
+     "type": "Treatment-Medication",
+     "label": "antipsychotics",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n17",
+     "type": "Symptom",
+     "label": "severe depression",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n18",
+     "type": "Complication",
+     "label": "increased risk of suicidal ideation or attempts",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n19",
+     "type": "Treatment-Examination",
+     "label": "immediate psychiatric intervention",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n20",
+     "type": "Treatment-Other",
+     "label": "close monitoring",
+     "current": true,
+     "new": true
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n5",
+     "current": true,
+     "status": "confirmed",
+     "evidence_source": "UMLS",
+     "relation": "clinically_associated_with",
+     "matched": "Weight Loss clinically_associated_with DEPRESSIVE DISORDER NOS"
+    },
+    {
+     "source": "n3",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n5",
+     "current": true,
+     "status": "confirmed",
+     "evidence_source": "UMLS",
+     "relation": "clinically_associated_with",
+     "matched": "Depressive disorder clinically_associated_with SUICIDAL IDEATION"
+    },
+    {
+     "source": "n5",
+     "target": "n6",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n7",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n8",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n9",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n10",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n11",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n12",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n13",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n14",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n15",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n16",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n17",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n18",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n19",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n20",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "turn": 3,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Symptom",
+     "label": "fatigue",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n5",
+     "type": "Diagnosis",
+     "label": "Major Depressive Disorder",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n1",
+     "type": "Symptom",
+     "label": "loss of interest in usual activities",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n2",
+     "type": "Symptom",
+     "label": "weight loss",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n3",
+     "type": "Symptom",
+     "label": "insomnia",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n4",
+     "type": "Symptom",
+     "label": "suicidal ideation",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n6",
+     "type": "Complication",
+     "label": "increased risk of suicide",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n7",
+     "type": "Complication",
+     "label": "worsening mental health",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n8",
+     "type": "Treatment-Examination",
+     "label": "evaluation by a mental health professional",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n9",
+     "type": "Treatment-Medication",
+     "label": "antidepressants",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n10",
+     "type": "Treatment-Other",
+     "label": "psychotherapy",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n11",
+     "type": "Treatment-Other",
+     "label": "possible hospitalization",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n12",
+     "type": "Symptom",
+     "label": "guilt",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n13",
+     "type": "Symptom",
+     "label": "auditory hallucinations",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n14",
+     "type": "Complication",
+     "label": "significant impairment in functioning",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n15",
+     "type": "Treatment-Examination",
+     "label": "immediate psychiatric evaluation",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n16",
+     "type": "Treatment-Medication",
+     "label": "antipsychotics",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n17",
+     "type": "Symptom",
+     "label": "severe depression",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n18",
+     "type": "Complication",
+     "label": "increased risk of suicidal ideation or attempts",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n19",
+     "type": "Treatment-Examination",
+     "label": "immediate psychiatric intervention",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n20",
+     "type": "Treatment-Other",
+     "label": "close monitoring",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n21",
+     "type": "Treatment-Medication",
+     "label": "Fluoxetine",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n22",
+     "type": "Treatment-Medication",
+     "label": "olanzapine",
+     "current": true,
+     "new": true
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n5",
+     "current": true,
+     "status": "confirmed",
+     "evidence_source": "UMLS",
+     "relation": "clinically_associated_with",
+     "matched": "Weight Loss clinically_associated_with DEPRESSIVE DISORDER NOS"
+    },
+    {
+     "source": "n3",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n5",
+     "current": true,
+     "status": "confirmed",
+     "evidence_source": "UMLS",
+     "relation": "clinically_associated_with",
+     "matched": "Depressive disorder clinically_associated_with SUICIDAL IDEATION"
+    },
+    {
+     "source": "n5",
+     "target": "n6",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n7",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n8",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n9",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n10",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n11",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n12",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n13",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n14",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n15",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n16",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n17",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n18",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n19",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n20",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n5",
+     "target": "n21",
+     "current": true,
+     "status": "confirmed",
+     "evidence_source": "UMLS",
+     "relation": "may_be_treated_by",
+     "matched": "Major Depressive Disorder may_be_treated_by fluoxetine"
+    },
+    {
+     "source": "n5",
+     "target": "n22",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": [
+    {
+     "kind": "drug-condition",
+     "source": "Web (drugs.com)",
+     "level": "caution",
+     "nodes": [
+      "n21",
+      "n5"
+     ],
+     "description": "Web sources list \"Depression\" as a caution for Fluoxetine."
+    },
+    {
+     "kind": "drug-condition",
+     "source": "Web (drugs.com)",
+     "level": "caution",
+     "nodes": [
+      "n21",
+      "n17"
+     ],
+     "description": "Web sources list \"Depression\" as a caution for Fluoxetine."
+    },
+    {
+     "kind": "drug-drug",
+     "source": "DrugBank",
+     "level": "interaction",
+     "nodes": [
+      "n21",
+      "n22"
+     ],
+     "description": "The serum concentration of Olanzapine can be increased when it is combined with Fluoxetine."
+    }
+   ]
+  }
+ ],
+ "evidence": {
+  "n0": {
+   "element": "fatigue",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C0015672",
+    "name": "Fatigue",
+    "definition": "The state of weariness following a period of exertion, mental or physical, characterized by a decreased capacity for work and reduced efficiency to respond to stimuli.",
+    "definition_source": "MSH",
+    "related": {
+     "manifestation_of": [
+      "HYPOCALCIURIC HYPERCALCEMIA, FAMILIAL, TYPE III",
+      "PROGRESSIVE EXTERNAL OPHTHALMOPLEGIA WITH MITOCHONDRIAL DNA DELETIONS, AUTOSOMAL DOMINANT 3",
+      "GLUCOCORTICOID RESISTANCE, GENERALIZED",
+      "HEMOCHROMATOSIS, TYPE 4",
+      "HEMOCHROMATOSIS, TYPE 3",
+      "SENGERS SYNDROME",
+      "HYPOTHYROIDISM, CONGENITAL, NONGOITROUS, 7",
+      "ANALBUMINEMIA"
+     ],
+     "clinically_associated_with": [
+      "HEADACHE",
+      "HEPATOMEGALY",
+      "PCP",
+      "HIV TEST POSITIVE",
+      "RESPIRATORY ABNORMALITY",
+      "FEVER",
+      "DIZZINESS",
+      "PNEUMONIA ACUTE"
+     ],
+     "associated_with": [
+      "chronic fatigue syndrome",
+      "chronic fatigue",
+      "Rapid fatigue of gait",
+      "fatiga rápida de la marcha",
+      "weakness",
+      "lethargy",
+      "caregiver effectiveness limited by fatigue"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "fatigue causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Fatigue - Causes and definition",
+      "snippet": "Most of the time fatigue can be traced to one or more lifestyle issues, such as poor sleep habits or lack of exercise. Fatigue can be caused by a medicine or ...",
+      "link": "https://www.mayoclinic.org/symptoms/fatigue/basics/causes/sym-20050894",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Fatigue: Causes & Treatment",
+      "snippet": "Lifestyle habits · Poor diet. · Excessive alcohol use. · Illegal drug use. · Stress. · Burnout. · Inactive (sedentary) lifestyle. · Jet lag.",
+      "link": "https://my.clevelandclinic.org/health/symptoms/21206-fatigue",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Fatigue as the Chief Complaint: Epidemiology, Causes, Diagnosis, and Treatment - PMC",
+      "snippet": "by P Maisel · 2021 · Cited by 171 — Fatigue and sleep disturbances often have a common cause, such as depression, psychosocial stress, a painful condition, or a somatic disease. Chronic allergic ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8579431/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Fatigue",
+      "snippet": "What causes fatigue? · Not getting enough sleep · Staying up too late · Drinking too much alcohol · Substance use · Having too much caffeine (which ...",
+      "link": "https://medlineplus.gov/fatigue.html",
+      "domain": "medlineplus.gov"
+     },
+     {
+      "title": "Why Am I So Tired All The Time? Understanding Different Causes Of Fatigue",
+      "snippet": "10 Unexpected Reasons For Your Fatigue · 1. You have an undiagnosed thyroid problem. · 2. You have a sleep disorder. · 3. You have a urinary ...",
+      "link": "https://www.henryford.com/blog/2025/07/10-unexpected-reasons-fatigue",
+      "domain": "henryford.com"
+     }
+    ]
+   }
+  },
+  "n1": {
+   "element": "loss of interest in usual activities",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C0860654",
+    "name": "Reduced interest in usual activities",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "loss of interest in usual activities causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Is slowly losing interest in everything a sign of depression and can it be ...",
+      "snippet": "The causes of disinterest can be a reaction to stress, trauma, and anxiousness, and sometimes simply not making a connection to the subject.",
+      "link": "https://www.quora.com/Is-slowly-losing-interest-in-everything-a-sign-of-depression-and-can-it-be-treated",
+      "domain": "quora.com"
+     },
+     {
+      "title": "Lost interest and phobic to activities used to enjoy - Signs and Symptoms",
+      "snippet": "Persistent sadness and disappointment. · Loss of interest in activities you once enjoyed. · Changes in sleep patterns (wanting to sleep forever).",
+      "link": "https://letstalk.mindline.sg/t/lost-interest-and-phobic-to-activities-used-to-enjoy/16058",
+      "domain": "letstalk.mindline.sg"
+     },
+     {
+      "title": "Losing interest in life and activities?",
+      "snippet": "Disconnection from Identity; If these activities were central to your sense of self, losing interest might make you feel lost or purposeless.",
+      "link": "https://www.facebook.com/groups/599190759713445/posts/1006353318997185/",
+      "domain": "facebook.com"
+     },
+     {
+      "title": "4 Ways to Describe Lost Interest in Everything",
+      "snippet": "The National Institute of Mental Health (NIMH) identifies loss of interest or pleasure as a core symptom used in diagnosing depression. Its ...",
+      "link": "https://www.pathwellintegratedhealth.com/resources/adult-lost-interest-enjoyment-depression-without-prominent-sadness",
+      "domain": "pathwellintegratedhealth.com"
+     },
+     {
+      "title": "I keep losing interest in things and I'm starting to get concerned. What's ...",
+      "snippet": "On the surface, without any background info, this could point to depression, ADHD, or just being a normal teenager who is still in the process ...",
+      "link": "https://www.7cups.com/qa/general-mental-health-48/i-keep-losing-interest-in-things-and-im-starting-to-get-concerned-whats-happening-to-me-12664/",
+      "domain": "7cups.com"
+     }
+    ]
+   }
+  },
+  "n2": {
+   "element": "weight loss",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C1262477",
+    "name": "Weight Loss",
+    "definition": "Decrease in existing BODY WEIGHT.",
+    "definition_source": "MSH",
+    "related": {
+     "clinically_associated_with": [
+      "CORONARY ARTERY DISEASE",
+      "HEMOPTYSIS",
+      "HEPATOMEGALY",
+      "PCP",
+      "HIV INFECTION",
+      "HIV TEST POSITIVE",
+      "FLANK PAIN",
+      "GAMMOPATHY MONOCLONAL"
+     ],
+     "associated_with": [
+      "parental concerns: child has lost weight",
+      "cachexia",
+      "wasting syndrome"
+     ],
+     "manifestation_of": [
+      "HUNTINGTON DISEASE-LIKE 2",
+      "PARKINSON DISEASE 4, AUTOSOMAL DOMINANT",
+      "CELIAC DISEASE, SUSCEPTIBILITY TO, 1",
+      "HYPERTHYROIDISM, FAMILIAL GESTATIONAL",
+      "PERRY SYNDROME",
+      "SPINOCEREBELLAR ATAXIA 4",
+      "INFLAMMATORY BOWEL DISEASE (CROHN DISEASE) 1",
+      "FATAL FAMILIAL INSOMNIA"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "weight loss causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Unexplained weight loss - Causes and definition",
+      "snippet": "Causes · Cancer · Hormone-related conditions · Economic, social and physical factors · Mental health and substance use · Digestive system ...",
+      "link": "https://www.mayoclinic.org/symptoms/unexplained-weight-loss/basics/causes/sym-20050700",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Unexplained Weight Loss: Causes & Testing",
+      "snippet": "Eating disorders: Unexplained weight loss may be an early symptom of undiagnosed eating disorders like anorexia nervosa or bulimia nervosa.",
+      "link": "https://my.clevelandclinic.org/health/symptoms/unexplained-weight-loss",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Unexplained Weight Loss Causes and When to Worry",
+      "snippet": "Unintentional weight loss is a symptom of many health conditions, ranging from stress and hormone changes to chronic disease and, in some cases, cancer.",
+      "link": "https://www.unitypoint.org/news-and-articles/unexplained-weight-loss-causes-and-when-to-worry",
+      "domain": "unitypoint.org"
+     },
+     {
+      "title": "Unintentional weight loss",
+      "snippet": "Some causes of unintentional weight loss include: mental health conditions, such as depression, anxiety, eating disorders and obsessive compulsive disorder ( ...",
+      "link": "https://www.nhs.uk/symptoms/unintentional-weight-loss/",
+      "domain": "nhs.uk"
+     },
+     {
+      "title": "Unexplained weight loss may be symptom of disease",
+      "snippet": "These include gastrointestinal diseases, hormonal disorders, infections, autoimmune diseases and cancers.",
+      "link": "https://www.uclahealth.org/news/article/unexplained-weight-loss-may-be-symptom-disease",
+      "domain": "uclahealth.org"
+     }
+    ]
+   }
+  },
+  "n3": {
+   "element": "insomnia",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C1950154",
+    "name": "Insomnia homeopathic medication",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "insomnia causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Insomnia - Symptoms and causes",
+      "snippet": "Long-term insomnia is usually due to stress, life events or habits that disrupt sleep. Common causes of long-term insomnia include: Stress. ...",
+      "link": "https://www.mayoclinic.org/diseases-conditions/insomnia/symptoms-causes/syc-20355167",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Insomnia: What It Is, Causes, Symptoms & Treatment",
+      "snippet": "Your habits and routine: Your sleep habits can contribute to insomnia. That includes napping, what time you go to sleep, consuming caffeine and ...",
+      "link": "https://my.clevelandclinic.org/health/diseases/12119-insomnia",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Insomnia",
+      "snippet": "The exact cause of primary insomnia is unknown. It may be lifelong, or it can happen because of changes in your routine during travel or ...",
+      "link": "https://womenshealth.gov/a-z-topics/insomnia",
+      "domain": "womenshealth.gov"
+     },
+     {
+      "title": "Insomnia: Causes, Symptoms, and Proven Treatments for Better Sleep",
+      "snippet": "Sometimes insomnia happens when you are feeling stressed, anxious, or depressed. It can also be genetic, so if you have a family member with ...",
+      "link": "https://www.ncoa.org/article/insomnia-explained-causes-symptoms-and-how-to-overcome-sleep-problems/",
+      "domain": "ncoa.org"
+     },
+     {
+      "title": "Insomnia - Causes and Risk Factors | NHLBI, NIH",
+      "snippet": "Changes in your schedule or environment can cause or raise your risk of insomnia. Some risk factors, such as your job or lifestyle, ...",
+      "link": "https://www.nhlbi.nih.gov/health/insomnia/causes",
+      "domain": "nhlbi.nih.gov"
+     }
+    ]
+   }
+  },
+  "n4": {
+   "element": "suicidal ideation",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C4330429",
+    "name": "IDS-C - Suicidal Ideation",
+    "definition": "Inventory of Depressive Symptomatology Clinician-Rated Version (IDS-C) Please circle one response to each item that best describes the patient for the last seven days: Suicidal ideation.",
+    "definition_source": "NCI",
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "suicidal ideation causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "New Jersey Mental Health Cares",
+      "snippet": "NJMentalHealthCares is New Jersey's behavioral health information and referral service. Our staff of behavioral care specialists use their experience and ...",
+      "link": "https://www.njmentalhealthcares.org/",
+      "domain": "njmentalhealthcares.org"
+     },
+     {
+      "title": "Suicidal Ideation: What It Is, Causes, Treatment & Types",
+      "snippet": "What are the most common causes of suicidal ideation? · Biological factors (genetics, brain development) · Demographics (like age, education, ...",
+      "link": "https://my.clevelandclinic.org/health/symptoms/suicidal-ideation",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Suicide and suicidal thoughts - Symptoms and causes",
+      "snippet": "Suicidal thoughts have many causes. Most often, suicidal thoughts are the result of feeling like you can't cope",
+      "link": "https://www.mayoclinic.org/diseases-conditions/suicide/symptoms-causes/syc-20378048",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Suicidal Ideation Effects, Symptoms & Causes",
+      "snippet": "Learn About the Causes and Risk Factors for Suicidal Ideations · Untreated mental disorders · A substance abuse problem · Prior history of suicide attempt(s) ...",
+      "link": "https://www.reboundbehavioralhealth.com/disorders/suicidal-thoughts/symptoms-signs-effects/",
+      "domain": "reboundbehavioralhealth.com"
+     },
+     {
+      "title": "Suicidal Ideation - StatPearls - NCBI Bookshelf - NIH",
+      "snippet": "by B Harmer · 2024 · Cited by 807 — Risk factors include previous suicide attempts, chronic illness, psychosocial stressors, trauma, and limited social support.",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK565877/",
+      "domain": "ncbi.nlm.nih.gov"
+     }
+    ]
+   }
+  },
+  "n5": {
+   "element": "Major Depressive Disorder",
+   "type": "Diagnosis",
+   "umls": {
+    "cui": "C1269683",
+    "name": "Major Depressive Disorder",
+    "definition": "Disorder in which five (or more) of the following symptoms have been present during the same 2-week period and represent a change from previous functioning; at least one of the symptoms is either (1) depressed mood or (2) loss of interest or pleasure. Symptoms include: depressed mood most of the day, nearly every day; markedly diminished interest or pleasure in activities most of the day, nearly every day; significant weight loss when not dieting or weight gain; Insomnia or hypersomnia nearly every day; psychomotor agitation or retardation nearly every day; fatigue or loss of energy nearly every day; feelings of worthlessness or excessive or inappropriate guilt; diminished ability to think or concentrate, or indecisiveness, nearly every day; or recurrent thoughts of death, recurrent suicidal ideation without a specific plan, or a suicide attempt. (DSM-5)",
+    "definition_source": "MSH",
+    "related": {
+     "may_be_treated_by": [
+      "lurasidone",
+      "gepirone hydrochloride",
+      "desvenlafaxine succinate",
+      "desvenlafaxine",
+      "duloxetine hydrochloride",
+      "vilazodone",
+      "milnacipran",
+      "fluoxetine"
+     ],
+     "associated_with": [
+      "depression",
+      "psychiatric & behavioral"
+     ],
+     "clinically_associated_with": [
+      "PREGNANCY INTRAUTERINE",
+      "SUICIDE ATTEMPT",
+      "PERSONALITY DISORDER"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "Major Depressive Disorder diagnosis and treatment",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Depression (major depressive disorder) - Diagnosis and treatment",
+      "snippet": "Your doctor may determine a diagnosis of depression based on: Physical exam. Treatment Medications and psychotherapy are effective for most ...",
+      "link": "https://www.mayoclinic.org/diseases-conditions/depression/diagnosis-treatment/drc-20356013",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Major Depressive Disorder (Clinical Depression): Symptoms",
+      "snippet": "Treatment options, like therapy, medication or both, may help you feel better. Treatment for clinical depression depends on how severe your ...",
+      "link": "https://my.clevelandclinic.org/health/diseases/24481-clinical-depression-major-depressive-disorder",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Major depressive disorder: Validated treatments and future challenges - PMC - NIH",
+      "snippet": "by R Karrouri · 2021 · Cited by 365 — The three principal methods available to caregivers are antidepressants, specifically structured psychotherapies, and somatic approaches. Research on depression ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8610877/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Major Depressive Disorder",
+      "snippet": "A diagnosis of major depressive disorder requires two weeks of depressed mood or loss of interest in daily activities plus at least 5 of these symptoms",
+      "link": "https://www.nami.org/types-of-conditions/depression/",
+      "domain": "nami.org"
+     },
+     {
+      "title": "Home | SAMHSA - Substance Abuse and Mental Health Services Administration",
+      "snippet": "SAMHSA is committed to promoting the prevention, treatment, and recovery to those who have serious mental illness. Training and Technical Assistance.",
+      "link": "https://www.samhsa.gov/",
+      "domain": "samhsa.gov"
+     }
+    ]
+   }
+  },
+  "n6": {
+   "element": "increased risk of suicide",
+   "type": "Complication",
+   "umls": {
+    "cui": "C5779517",
+    "name": "At increased risk for suicide",
+    "definition": "Increased chance of taking one's life intentionally",
+    "definition_source": "CCC",
+    "related": {
+     "clinically_associated_with": [
+      "OVERDOSE"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "increased risk of suicide",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "New Jersey Mental Health Cares",
+      "snippet": "NJMentalHealthCares is New Jersey's behavioral health information and referral service. Our staff of behavioral care specialists use their experience and ...",
+      "link": "https://www.njmentalhealthcares.org/",
+      "domain": "njmentalhealthcares.org"
+     },
+     {
+      "title": "Risk and Protective Factors for Suicide",
+      "snippet": "Many factors contribute to suicide risk · Bullying · Family/loved one's history of suicide · Loss of relationships · High conflict or violent ...",
+      "link": "https://www.cdc.gov/suicide/risk-factors/index.html",
+      "domain": "cdc.gov"
+     },
+     {
+      "title": "Risk factors, protective factors, and warning signs",
+      "snippet": "Conditions like depression, anxiety, and substance problems, especially when unaddressed, increase risk for suicide.",
+      "link": "https://afsp.org/risk-factors-protective-factors-and-warning-signs/",
+      "domain": "afsp.org"
+     },
+     {
+      "title": "Risk and Protective Factors for Suicide",
+      "snippet": "by S Prevention · 2024 · Cited by 2 — For example, people who have experienced violence, including child abuse, bullying, or sexual violence, have a higher suicide risk. Watch Moving ...",
+      "link": "https://www.cdc.gov/suicide/risk-factors/?utm_campaign=chc&utm_medium=pdf&utm_source=SuicidePreventionToolkit",
+      "domain": "cdc.gov"
+     },
+     {
+      "title": "Risk Factors Associated with Suicide - NYS Office of Mental Health's ...",
+      "snippet": "Problem gambling, and gambling disorder, increases one's risk for suicide. Gambling disorder is unique in that, unlike substance addiction, an individual can ...",
+      "link": "https://www.preventsuicideny.org/risk-factors-associated-with-suicide/",
+      "domain": "preventsuicideny.org"
+     }
+    ]
+   }
+  },
+  "n7": {
+   "element": "worsening mental health",
+   "type": "Complication",
+   "umls": {
+    "cui": "C0025353",
+    "name": "mental health",
+    "definition": "Emotional, psychological, and social well-being of an individual or group.",
+    "definition_source": "MSH",
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "worsening mental health",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Mental illness - Symptoms and causes",
+      "snippet": "Most mental illnesses don't improve on their own, and if untreated, a mental illness may get worse over time and cause serious problems.",
+      "link": "https://www.mayoclinic.org/diseases-conditions/mental-illness/symptoms-causes/syc-20374968",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "10 Warning Signs Your Mental Health May Be Declining - My Doctor Online",
+      "snippet": "10 Warning Signs Your Mental Health May Be Declining · Changes in sleeping patterns. · Changes in appetite. · Social withdrawal. · Declines in ...",
+      "link": "https://mydoctor.kaiserpermanente.org/mas/news/10-warning-signs-your-mental-health-may-be-declining-2411096",
+      "domain": "mydoctor.kaiserpermanente.org"
+     },
+     {
+      "title": "6 Signs you Should be Concerned About Your Mental Health",
+      "snippet": "5. Worsening physical symptoms. Depression and anxiety can bring on physical side effects, including sweating, rapid heart rate, dizziness, ...",
+      "link": "https://www.medstarhealth.org/blog/6-signs-you-should-be-concerned-about-your-mental-health",
+      "domain": "medstarhealth.org"
+     },
+     {
+      "title": "Nervous Breakdown (Mental Health Crisis)",
+      "snippet": "The term “nervous breakdown” isn't a medical diagnosis. But it's sometimes used to describe an intense mental and emotional distress (a ...",
+      "link": "https://my.clevelandclinic.org/health/diseases/22780-nervous-breakdown",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Warning Signs of Mental Illness",
+      "snippet": "Signs and Symptoms · Sleep or appetite changes — Dramatic sleep and appetite changes. · Mood changes — Rapid or dramatic shifts in emotions or depressed feelings, ...",
+      "link": "https://www.psychiatry.org/patients-families/warning-signs-of-mental-illness/",
+      "domain": "psychiatry.org"
+     }
+    ]
+   }
+  },
+  "n8": {
+   "element": "evaluation by a mental health professional",
+   "type": "Treatment-Examination",
+   "umls": {
+    "cui": "C2957971",
+    "name": "RNAx collaborate with mental health professional",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "evaluation by a mental health professional indications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Mental Health Evaluations | NewYork- ...",
+      "snippet": "Mental health evaluations help diagnose whether a person's symptoms are caused by a neurological disorder or disease, potential drug or alcohol abuse, or other ...",
+      "link": "https://www.nyp.org/primary-care/mental-health-evaluations",
+      "domain": "nyp.org"
+     },
+     {
+      "title": "Mental Status Examination - StatPearls - NCBI Bookshelf - NIH",
+      "snippet": "by RM Voss · 2024 · Cited by 72 — The examination is typically elicited when a patient presents with a chief complaint that causes the clinician to suspect a change in mental ...",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK546682/",
+      "domain": "ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "APA Updates Guidelines on Psychiatric Evaluation in Adults | AFP",
+      "snippet": "by C ARMSTRONG · 2016 · Cited by 3 — The APA recommends that the initial psychiatric evaluation include a review of the patient's mood, anxiety level, thought content and process, ...",
+      "link": "https://www.aafp.org/afp/2016/0701/p62",
+      "domain": "aafp.org"
+     },
+     {
+      "title": "Mental Health Evaluation: Process & When to Seek Help",
+      "snippet": "A Mental Health evaluation is a focused clinical review used to identify symptoms, clarify a diagnosis, and create a treatment plan tailored ...",
+      "link": "https://resilience-psychiatry.com/mental-health-evaluation-benefits/",
+      "domain": "resilience-psychiatry.com"
+     },
+     {
+      "title": "When Is a Comprehensive Mental Health Evaluation Recommended?",
+      "snippet": "Learn when a mental health evaluation is recommended and how it helps clarify symptoms, diagnosis, and treatment options.",
+      "link": "https://www.shantioc.org/blog/when-to-get-mental-health-evaluation/",
+      "domain": "shantioc.org"
+     }
+    ]
+   }
+  },
+  "n9": {
+   "element": "antidepressants",
+   "type": "Treatment-Medication",
+   "umls": {
+    "cui": "C0161578",
+    "name": "Poisoning by antidepressant",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [
+    {
+     "condition": "recent heart attack",
+     "level": "contraindicated",
+     "source": "Web (www2.hse.ie)"
+    },
+    {
+     "condition": "heart disease",
+     "level": "caution",
+     "source": "Web (www2.hse.ie)"
+    },
+    {
+     "condition": "liver disease",
+     "level": "caution",
+     "source": "Web (www2.hse.ie)"
+    },
+    {
+     "condition": "porphyria",
+     "level": "contraindicated",
+     "source": "Web (www2.hse.ie)"
+    },
+    {
+     "condition": "bipolar disorder",
+     "level": "caution",
+     "source": "Web (www2.hse.ie)"
+    },
+    {
+     "condition": "schizophrenia",
+     "level": "caution",
+     "source": "Web (www2.hse.ie)"
+    },
+    {
+     "condition": "MAOIs",
+     "level": "contraindicated",
+     "source": "Web (refreshpsychiatry.com)"
+    },
+    {
+     "condition": "seizures",
+     "level": "caution",
+     "source": "Web (ncbi.nlm.nih.gov)"
+    },
+    {
+     "condition": "QRS prolongation",
+     "level": "caution",
+     "source": "Web (ncbi.nlm.nih.gov)"
+    },
+    {
+     "condition": "orthostatic hypotension",
+     "level": "caution",
+     "source": "Web (ncbi.nlm.nih.gov)"
+    }
+   ],
+   "web": {
+    "query": "antidepressants contraindications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Antidepressants - StatPearls - NCBI Bookshelf - NIH",
+      "snippet": "by ZM Sheffler · 2023 · Cited by 188 — Dry mouth · Urinary retention · Constipation · QRS prolongation · Seizures · Orthostatic hypotension [33].",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK538182/",
+      "domain": "ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Who can and cannot take antidepressants",
+      "snippet": "had a heart attack recently · heart disease · liver disease · an inherited blood disorder called porphyria · bipolar disorder · schizophrenia · a growth on your ...",
+      "link": "https://www2.hse.ie/medicines/antidepressants/who-can-and-cannot-take-antidepressants/",
+      "domain": "www2.hse.ie"
+     },
+     {
+      "title": "💊 Antidepressant Drug Interactions: Risks and Safe Steps",
+      "snippet": "It can add serotonergic effects and is contraindicated with MAOIs. Pseudoephedrine and phenylephrine: These decongestants can raise blood ...",
+      "link": "https://www.refreshpsychiatry.com/post/antidepressant-drug-interactions",
+      "domain": "refreshpsychiatry.com"
+     },
+     {
+      "title": "Antidepressants: What They Are, Uses, Side Effects & Types",
+      "snippet": "Blurred vision · Drowsiness · Dizziness · Dry mouth · Headache · Hypomania (bipolar disorder) · Lack of energy · Mood changes (anxious, agitated or ...",
+      "link": "https://my.clevelandclinic.org/health/treatments/9301-antidepressants-depression-medication",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Drug–drug interactions involving antidepressants: focus on desvenlafaxine - PMC - NIH",
+      "snippet": "by Y Low · 2018 · Cited by 90 — Of the newer oral thrombin inhibitors, rivaroxaban and apixaban are contraindicated in combination with drugs that inhibit CYP3A4. These include ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5822840/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     }
+    ]
+   }
+  },
+  "n10": {
+   "element": "psychotherapy",
+   "type": "Treatment-Other",
+   "umls": {
+    "cui": "C0033968",
+    "name": "Psychotherapy",
+    "definition": "A generic term for the treatment of mental illness or emotional disturbances primarily by verbal or nonverbal communication.",
+    "definition_source": "MSH",
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "psychotherapy indications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Clinical Practice Guidelines for Practice of Supportive Psychotherapy - PMC",
+      "snippet": "by S Grover · 2020 · Cited by 63 — The aim of psychotherapy, whether supportive or expressive, is to help the client make a better adjustment to reality. In expressive ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7001359/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Psychotherapy - About",
+      "snippet": "Why it's done ; Resolve conflicts with your partner or someone else in your life. ; Relieve anxiety or stress due to work or other situations.",
+      "link": "https://www.mayoclinic.org/tests-procedures/psychotherapy/about/pac-20384616",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Psychotherapies - National Institute of Mental Health (NIMH) - NIH",
+      "snippet": "In general, the goals of psychotherapy are to gain relief from symptoms, maintain or enhance daily functioning, and improve quality of life. You or someone you ...",
+      "link": "https://www.nimh.nih.gov/health/topics/psychotherapies",
+      "domain": "nimh.nih.gov"
+     },
+     {
+      "title": "What is Psychotherapy?",
+      "snippet": "Conditions that can be helped by psychotherapy include coping with stressful life events, the impact of trauma, medical illness or loss such as the death of a ...",
+      "link": "https://www.psychiatry.org/patients-families/psychotherapy/",
+      "domain": "psychiatry.org"
+     },
+     {
+      "title": "When to Seek Psychotherapy: 5 Signs | PPG, Westchester, NY",
+      "snippet": "When to Seek Psychotherapy: 5 Signs It May Be Time · 1. You Feel Overwhelmed, Stressed, or Anxious · 2. You Are Going Through a Major Life Change · 3. Your ...",
+      "link": "https://psychologypartnersgroup.com/when-to-seek-psychotherapy-signs-you-need-help",
+      "domain": "psychologypartnersgroup.com"
+     }
+    ]
+   }
+  },
+  "n11": {
+   "element": "possible hospitalization",
+   "type": "Treatment-Other",
+   "umls": {
+    "cui": "C0019993",
+    "name": "Hospitalization",
+    "definition": "The confinement of a patient in a hospital.",
+    "definition_source": "MSH",
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "possible hospitalization indications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Possible criteria for inpatient psychiatric admissions: which patients are transferred from emergency services to inpatient psychiatric treatment? - PMC",
+      "snippet": "by M Ziegenbein · 2006 · Cited by 77 — Suicidality was often the reason for admission. Accompanied patients were less likely to be hospitalised, unless a care-order was in force. Restraining measures ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1664560/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "The 25 Most Common Inpatient Conditions",
+      "snippet": "1. Atrial Fibrillation with RVR. · 2. Acute Coronary Syndrome. · 3. Acute Decompensated HFrEF. · 4. Syncope and presyncope. · 5. Stroke(CVA) or TIA. · 6. Venous ...",
+      "link": "https://www.timeofcare.com/the-most-common-inpatient-conditions/",
+      "domain": "timeofcare.com"
+     },
+     {
+      "title": "Most Frequent Principal Diagnoses for Inpatient Stays in U.S. Hospitals, 2018",
+      "snippet": "Identifying the most frequent primary conditions for which patients are admitted to the hospital is important to the implementation.",
+      "link": "https://hcup-us.ahrq.gov/reports/statbriefs/sb277-Top-Reasons-Hospital-Stays-2018.pdf",
+      "domain": "hcup-us.ahrq.gov"
+     },
+     {
+      "title": "Standardised criteria for hospital admission - Emergency and acute medical care in over 16s",
+      "snippet": "Mortality, avoidable adverse events, patient and/or carer satisfaction, quality of life and hospital admission were considered to be critical outcomes. Length ...",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK564899/",
+      "domain": "ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Inpatient Admissions Criteria",
+      "snippet": "Three or more of the following criteria: • Cardiovascular disease - cardiomyopathy, unstable coronary syndromes (i.e., unstable or severe angina ...",
+      "link": "https://www.ospdocs.com/resources/uploads/Inpatient%20Admissions%20Criteria_final.pdf",
+      "domain": "ospdocs.com"
+     }
+    ]
+   }
+  },
+  "n12": {
+   "element": "guilt",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C0018379",
+    "name": "Guilt",
+    "definition": "Subjective feeling of having committed an error, offense or sin; unpleasant feeling of self-criticism. These result from acts, impulses, or thoughts contrary to one's personal conscience.",
+    "definition_source": "MSH",
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "guilt causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Guilt Complex: Definition, Symptoms, Traits, Causes, Treatment",
+      "snippet": "A guilt complex causes distress by. Causes include anxiety, childhood experiences, culture, religion, and social pressure. Talking to a ...",
+      "link": "https://www.verywellmind.com/guilt-complex-definition-symptoms-traits-causes-treatment-5115946",
+      "domain": "verywellmind.com"
+     },
+     {
+      "title": "Guilt",
+      "snippet": "Guilt is an aversive emotion that—like shame and embarrassment—arises from a self-conscious reflection on one's behavior.",
+      "link": "https://www.psychologytoday.com/us/basics/guilt",
+      "domain": "psychologytoday.com"
+     },
+     {
+      "title": "Excessive Guilt and Shame: Causes, Symptoms, and Help",
+      "snippet": "The following are some of the common causes of excessive guilt and shame: Childhood Experiences and Upbringing Guilt and shame often start ...",
+      "link": "https://missionconnectionhealthcare.com/mental-health-symptoms/emotional-behavioral/guilt-shame/",
+      "domain": "missionconnectionhealthcare.com"
+     },
+     {
+      "title": "The psychophysiology of guilt in healthy adults - PMC",
+      "snippet": "by CA Stewart · 2023 · Cited by 36 — Abstract. Guilt is a negative emotion, elicited by realizing one has caused actual or perceived harm to another person.",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10400478/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Understanding guilt: The useless emotion? | BPS",
+      "snippet": "We feel guilty when we sense a shortfall between our own behaviour and these standards or values. Guilt is an energising emotion: it drives us ...",
+      "link": "https://www.bps.org.uk/psychologist/understanding-guilt-useless-emotion",
+      "domain": "bps.org.uk"
+     }
+    ]
+   }
+  },
+  "n13": {
+   "element": "auditory hallucinations",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C0233762",
+    "name": "Hallucinations, Auditory",
+    "definition": "Perception of sound in the absence of a corresponding stimulus.",
+    "definition_source": "NCI",
+    "related": {
+     "manifestation_of": [
+      "MIGRAINE, FAMILIAL HEMIPLEGIC, 1",
+      "AGENESIS OF CORPUS CALLOSUM, CARDIAC, OCULAR, AND GENITAL SYNDROME"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "auditory hallucinations causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Auditory Hallucinations: Causes, Symptoms, Types & Treatment",
+      "snippet": "Other causes of auditory hallucinations · Alcohol and recreational drug use. · Lack of sleep. · Extreme hunger. · Certain prescribed medications ...",
+      "link": "https://my.clevelandclinic.org/health/symptoms/23233-auditory-hallucinations",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Mechanisms Underlying Auditory Hallucinations—Understanding Perception without Stimulus - PMC",
+      "snippet": "by DK Tracy · 2013 · Cited by 81 — Stress and tiredness appear to be common precipitating factors for AVH, whether with background mental illness or not. AVH result from aberrant memory ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4061847/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Heard But Not Seen: Tinnitus and Auditory Hallucinations: When auditory hallucinations plague a patient, audiologists can be the front line for determining the root of the problem.",
+      "snippet": "High fevers and some infections, such as encephalitis and meningitis, cause auditory hallucinations. Intense stress. It's especially common ...",
+      "link": "https://leader.pubs.asha.org/doi/10.1044/leader.AEA.23122018.20",
+      "domain": "leader.pubs.asha.org"
+     },
+     {
+      "title": "Auditory hallucination",
+      "snippet": "Auditory hallucinations have been known to manifest as a result of intense stress, sleep deprivation, and drug use. Auditory hallucinations can also occur in ...",
+      "link": "https://en.wikipedia.org/wiki/Auditory_hallucination",
+      "domain": "en.wikipedia.org"
+     },
+     {
+      "title": "Auditory hallucinations due to central nervous system lesions",
+      "snippet": "Auditory hallucinations associated with lesions of the central nervous system may result from irritative or release processes. Those resulting ...",
+      "link": "https://www.medlink.com/articles/auditory-hallucinations-due-to-central-nervous-system-lesions",
+      "domain": "medlink.com"
+     }
+    ]
+   }
+  },
+  "n14": {
+   "element": "significant impairment in functioning",
+   "type": "Complication",
+   "umls": {
+    "cui": "C4531101",
+    "name": "Impairment in personality functioning",
+    "definition": "A maladaptive personality trait characterized by moderate or greater impairment in personality (self /interpersonal) functioning. [PMID:23902698]",
+    "definition_source": "HPO",
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "significant impairment in functioning",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "What is “functional impairment”? Disentangling disability from clinical significance - PMC",
+      "snippet": "by B ÜSTÜN · 2009 · Cited by 359 — Functional impairment refers to limitations due to the illness, as people with a disease may not carry out certain functions in their daily lives.",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2691163/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Functional Impairment: Definition, Examples & How It's Measured",
+      "snippet": "Significant inability to function in major life roles. May include job loss, academic failure, inability to maintain basic self-care, social ...",
+      "link": "https://www.icanotes.com/2020/09/09/how-to-properly-identify-and-document-impairment/",
+      "domain": "icanotes.com"
+     },
+     {
+      "title": "Functional Impairment - an overview | ScienceDirect Topics",
+      "snippet": "Functional impairment is defined as a noticeable decline in an individual's ability to perform daily activities, often observed by caretakers, relatives, or ...",
+      "link": "https://www.sciencedirect.com/topics/psychology/functional-impairment",
+      "domain": "sciencedirect.com"
+     },
+     {
+      "title": "[Solved] what is significant impairment in psychologynbsp - PSY 405 (Abnormal Psychology)",
+      "snippet": "\"Significant Impairment\" refers to a substantial reduction or hindrance in an individual's ability to function normally in one or more ...",
+      "link": "https://www.studocu.com/en-us/messages/question/3221718/what-is-significant-impairment-in-psychology",
+      "domain": "studocu.com"
+     },
+     {
+      "title": "Functional Impairment",
+      "snippet": "Functional impairment refers to a significant reduction in an individual's ability to perform everyday tasks or activities due to physical, mental, or ...",
+      "link": "https://mentalhealthcommission.ca/mhcc-glossary/functional-impairment/",
+      "domain": "mentalhealthcommission.ca"
+     }
+    ]
+   }
+  },
+  "n15": {
+   "element": "immediate psychiatric evaluation",
+   "type": "Treatment-Examination",
+   "umls": {
+    "cui": "C0846574",
+    "name": "Psychiatric evaluation",
+    "definition": "",
+    "definition_source": null,
+    "related": {
+     "has_method": [
+      "Evaluation - action"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "immediate psychiatric evaluation indications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Immediate Psychiatric Evaluation and Diagnosis",
+      "snippet": "The assessment may examine: Current emotional and behavioral symptoms Changes in mood, anxiety, energy, and concentration Sleep patterns and recent ...",
+      "link": "https://urgentpsych.org/services/immediate-psychiatric-evaluation-and-diagnosis/",
+      "domain": "urgentpsych.org"
+     },
+     {
+      "title": "5 Signs You May Need a Psychiatric Evaluation",
+      "snippet": "5 Signs You May Need a Psychiatric Evaluation · Persistent Feelings of Sadness or Hopelessness · Changes in Sleep Patterns · Increased Anxiety or ...",
+      "link": "https://tricountybehavioral.com/learn/blog/5-signs-you-may-need-a-psychiatric-evaluation",
+      "domain": "tricountybehavioral.com"
+     },
+     {
+      "title": "Initial Psychiatric Assessment - Psychiatry - Merck Manual Professional Edition",
+      "snippet": "Patients with a known psychiatric disorder who have an exacerbation of their typical symptoms and no new physical symptoms, a normal mental status, normal ...",
+      "link": "https://www.merckmanuals.com/professional/psychiatric-disorders/approach-to-the-patient-with-psychiatric-symptoms/initial-psychiatric-assessment",
+      "domain": "merckmanuals.com"
+     },
+     {
+      "title": "Urgent Mental Health Evaluation from an Emergency Psychiatrist - Future Psych Ketamine Clinics",
+      "snippet": "Psychiatric emergencies may occur when a person becomes unable to care for themselves, threatens or attempts self-harm, or experiences worsening symptoms of a ...",
+      "link": "https://mb.futurepsychsolutions.com/urgent-mental-health-evaluation-from-an-emergency-psychiatrist-cip9002/",
+      "domain": "mb.futurepsychsolutions.com"
+     },
+     {
+      "title": "APA Updates Guidelines on Psychiatric Evaluation in Adults | AFP",
+      "snippet": "by C ARMSTRONG · 2016 · Cited by 3 — The initial psychiatric evaluation should include a review of the patient's mood, anxiety level, thought content and process, perception, ...",
+      "link": "https://www.aafp.org/afp/2016/0701/p62",
+      "domain": "aafp.org"
+     }
+    ]
+   }
+  },
+  "n16": {
+   "element": "antipsychotics",
+   "type": "Treatment-Medication",
+   "umls": {
+    "cui": "C0040615",
+    "name": "Antipsychotic Agents",
+    "definition": "Agents that control agitated psychotic behavior, alleviate acute psychotic states, reduce psychotic symptoms, and exert a quieting effect. They are used in SCHIZOPHRENIA; senile dementia; transient psychosis following surgery; or MYOCARDIAL INFARCTION; etc. These drugs are often referred to as neuroleptics alluding to the tendency to produce neurological side effects, but not all antipsychotics are likely to produce such effects. Many of these drugs may also be effective against nausea, emesis, and pruritus.",
+    "definition_source": "MSH",
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [
+    {
+     "condition": "First-generation antipsychotics",
+     "level": "contraindicated",
+     "source": "Web (ncbi.nlm.nih.gov)"
+    },
+    {
+     "condition": "Older adults",
+     "level": "caution",
+     "source": "Web (aafp.org)"
+    }
+   ],
+   "web": {
+    "query": "antipsychotics contraindications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Antipsychotic Medications - StatPearls - NCBI Bookshelf - NIH",
+      "snippet": "by K Chokhawala · 2023 · Cited by 280 — ... adverse effects, contraindications, monitoring, and toxicity of antipsychotic medications ... First-generation antipsychotics are contraindicated ...",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK519503/",
+      "domain": "ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Table: Classification and Adverse Effects of Antipsychotic Medications",
+      "snippet": "Classification and Adverse Effects of Antipsychotic Medications* ; First-generation antipsychotics (dopamine-2 [D2] antagonists) ; Chlorpromazine†‡. +. +++.",
+      "link": "https://www.merckmanuals.com/professional/multimedia/table/classification-and-adverse-effects-of-antipsychotic-medications",
+      "domain": "merckmanuals.com"
+     },
+     {
+      "title": "Adverse Effects of Antipsychotic Medications | AFP",
+      "snippet": "by J MUENCH · 2010 · Cited by 732 — Antipsychotic medications should be used with caution in older adults because of the risk of increased mortality from sudden cardiac death and ...",
+      "link": "https://www.aafp.org/afp/2010/0301/p617",
+      "domain": "aafp.org"
+     },
+     {
+      "title": "Antipsychotics - Psychiatry - Medbullets Step 2/3",
+      "snippet": "Antipsychotics ; Lurasidone · Minimal weight gain · Useful in biploar depression ; Clozapine · Weight gain · Most effective anti-psychotic · Decreased ...",
+      "link": "https://step2.medbullets.com/psychiatry/121636/antipsychotics",
+      "domain": "step2.medbullets.com"
+     },
+     {
+      "title": "Antipsychotic Medications: What They Are, Uses & Side Effects",
+      "snippet": "What are the side effects of antipsychotics? Antipsychotics are useful, but there are possible drawbacks. Antipsychotic medications can have ...",
+      "link": "https://my.clevelandclinic.org/health/treatments/24692-antipsychotic-medications",
+      "domain": "my.clevelandclinic.org"
+     }
+    ]
+   }
+  },
+  "n17": {
+   "element": "severe depression",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C0588008",
+    "name": "Severe depression",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "severe depression causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Depression (major depressive disorder) - Symptoms and causes",
+      "snippet": "Traumatic or stressful events, such as physical or sexual abuse, the death or loss of a loved one, a difficult relationship, or financial ...",
+      "link": "https://www.mayoclinic.org/diseases-conditions/depression/symptoms-causes/syc-20356007",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Depression: What It Is, Symptoms, Types & Treatment",
+      "snippet": "What causes depression? · Brain changes: You may have changes in brain chemicals (like serotonin and dopamine, which help regulate mood).",
+      "link": "https://my.clevelandclinic.org/health/diseases/9290-depression",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Causes - Depression in adults",
+      "snippet": "Causes - Depression in adults · Stressful events · Personality · Family history · Pregnancy and giving birth · Menopause · Loneliness · Alcohol and drugs · Illness.",
+      "link": "https://www.nhs.uk/mental-health/conditions/depression-in-adults/causes/",
+      "domain": "nhs.uk"
+     },
+     {
+      "title": "Causes of Depression | Stanford Neurodevelopment Affect and Psychopathology Laboratory",
+      "snippet": "It is well known that certain chronic illnesses have depression as a frequent consequence: some forms of heart disease, for example, and Parkinsonism. This ...",
+      "link": "https://snaplab.stanford.edu/resources/about-depression/causes-of-depression",
+      "domain": "snaplab.stanford.edu"
+     },
+     {
+      "title": "Mental Health Conditions: Depression and Anxiety | Overviews of Diseases/Conditions | Tips From Former Smokers",
+      "snippet": "Experiencing traumatic or stressful events, such as physical or sexual abuse, the death of a loved one, or financial problems; Going through a major life change ...",
+      "link": "https://www.cdc.gov/tobacco/campaign/tips/diseases/depression-anxiety.html",
+      "domain": "cdc.gov"
+     }
+    ]
+   }
+  },
+  "n18": {
+   "element": "increased risk of suicidal ideation or attempts",
+   "type": "Complication",
+   "umls": {
+    "cui": "C1516084",
+    "name": "Attempt",
+    "definition": "An activity intended to do or accomplish something. Routinely used as in \"number of tries to complete a procedure\".",
+    "definition_source": "NCI",
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "increased risk of suicidal ideation or attempts",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Safe2Help Illinois | Helpline",
+      "snippet": "Safe2Help Illinois is a 24/7 program for students to confidentially get help and to help others for issues like bullying, depression, anxiety, ...",
+      "link": "https://www.safe2helpil.com/",
+      "domain": "safe2helpil.com"
+     },
+     {
+      "title": "Risk and Protective Factors for Suicide",
+      "snippet": "Many factors contribute to suicide risk · Bullying · Family/loved one's history of suicide · Loss of relationships · High conflict or violent ...",
+      "link": "https://www.cdc.gov/suicide/risk-factors/index.html",
+      "domain": "cdc.gov"
+     },
+     {
+      "title": "The critical distinction between suicidal ideation and suicide attempts",
+      "snippet": "by ED Klonsky · 2021 · Cited by 258 — Perhaps the most robust finding is that risk of attempts among ideators is higher when practical capability is higher (practical capability ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8429339/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Risk factors, protective factors, and warning signs",
+      "snippet": "While there is no single cause for suicide, there are risk factors and warning signs which may increase likelihood of an attempt. Learning them can save lives.",
+      "link": "https://afsp.org/risk-factors-protective-factors-and-warning-signs/",
+      "domain": "afsp.org"
+     },
+     {
+      "title": "Risk and Protective Factors for Suicide",
+      "snippet": "by S Prevention · 2024 · Cited by 2 — These personal factors contribute to risk: Previous suicide attempt. History of depression and other mental illnesses. Serious illness such as ...",
+      "link": "https://www.cdc.gov/suicide/risk-factors/?utm_campaign=chc&utm_medium=pdf&utm_source=SuicidePreventionToolkit",
+      "domain": "cdc.gov"
+     }
+    ]
+   }
+  },
+  "n19": {
+   "element": "immediate psychiatric intervention",
+   "type": "Treatment-Examination",
+   "umls": {
+    "cui": "C2065413",
+    "name": "psychiatric therapy environmental intervention",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "immediate psychiatric intervention indications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "What Is Psychiatric Crisis Intervention?",
+      "snippet": "Psychiatric crisis intervention helps people experiencing acute mental health distress receive timely evaluation, immediate support, and ...",
+      "link": "https://urgentpsych.org/what-is-psychiatric-crisis-intervention-when-you-need-help-today-but-not-necessarily-the-er/",
+      "domain": "urgentpsych.org"
+     },
+     {
+      "title": "Psychiatric Emergencies - PMC - NIH",
+      "snippet": "by S Sudarsanan · 2011 · Cited by 57 — Severely suicidal patients who are depressed need to be treated with electro-convulsive therapy (ECT). The procedure has an overall response rate of 75-85% [5] ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4923517/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Signs It's Time to Seek Intensive Mental Health Treatment",
+      "snippet": "Key Signs Intensive Treatment May Be Needed · Suicidal Thoughts or Self-Harm · Inability to Function in Daily Life · Severe Mood Swings or Psychosis · Rapid Decline ...",
+      "link": "https://www.rosebaybh.com/signs-seek-intensive-mental-health-treatment/",
+      "domain": "rosebaybh.com"
+     },
+     {
+      "title": "When To Seek Inpatient Mental Health Treatment At A Hospital",
+      "snippet": "You pose a danger to yourself or others. · You're having suicidal thoughts or behaviors. · You're not taking care of yourself. · You're experiencing psychotic ...",
+      "link": "https://healthcare.utah.edu/hmhi/treatments/hospital-inpatient-program/when-to-seek-help",
+      "domain": "healthcare.utah.edu"
+     },
+     {
+      "title": "When Mental Health Needs Immediate ER Care",
+      "snippet": "When someone experiences a crisis such as suicidal thoughts, a panic attack, or a drug overdose, timely intervention can mean the difference ...",
+      "link": "https://ercaresugarland.com/behavioral-health-immediate-care/",
+      "domain": "ercaresugarland.com"
+     }
+    ]
+   }
+  },
+  "n20": {
+   "element": "close monitoring",
+   "type": "Treatment-Other",
+   "umls": {
+    "cui": "C0150369",
+    "name": "Preventive monitoring",
+    "definition": "The act of observing something (and sometimes keeping a record of it).",
+    "definition_source": "NCI",
+    "related": {
+     "has_method": [
+      "Monitoring - action",
+      "monitoreo - acción"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "close monitoring indications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Aligning cardiac monitoring with American Heart Association Guidelines: Impact on utilization, hemodynamic monitoring, and outcomes - PMC",
+      "snippet": "by B Hilliard · 2026 · Cited by 1 — Overuse of continuous cardiac monitoring can lead to poor patient experience, increased costs, and decreased efficiency.",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12858011/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "One Minute Guide to: Telemetry Inpatient Cardiac Monitoring - Medicine Matters",
+      "snippet": "Cardiac monitoring is indicated for specific patient populations at high risk for life-threatening arrhythmias and should not be used in place ...",
+      "link": "https://medicine-matters.blogs.hopkinsmedicine.org/2015/06/one-minute-guide-to-telemetry-inpatient-cardiac-monitoring/",
+      "domain": "medicine-matters.blogs.hopkinsmedicine.org"
+     },
+     {
+      "title": "When Should Hospitalists Order Continuous Cardiac Monitoring?",
+      "snippet": "by K Davis · 2015 · Cited by 3 — The AHA guidelines address which patients will benefit from CCM; the main indications include an acute cardiac diagnosis or critical illness.1.",
+      "link": "https://www.the-hospitalist.org/hospitalist/article/122074/when-should-hospitalists-order-continuous-cardiac-monitoring",
+      "domain": "the-hospitalist.org"
+     },
+     {
+      "title": "Standards for continuous cardiac monitoring in-hospital (telemetry)",
+      "snippet": "Based on expert guidelines (1-4), patients with primary cardiac diagnoses including acute coronary syndrome, post-cardiac surgery and arrhythmia, are the most ...",
+      "link": "https://bhrs.com/wp-content/uploads/2020/09/BHRS-cardiac-monitoring.pdf",
+      "domain": "bhrs.com"
+     },
+     {
+      "title": "Update to Practice Standards for Electrocardiographic Monitoring in Hospital Settings: A Scientific Statement From the American Heart Association",
+      "snippet": "by KE Sandau · 2017 · Cited by 457 — Continuous ST-segment monitoring is reasonable for: Early-phase ACS (<24 h) for intermediate to high risk NSTE-ACS or STEMI, while receiving ...",
+      "link": "https://www.ahajournals.org/doi/10.1161/cir.0000000000000527",
+      "domain": "ahajournals.org"
+     }
+    ]
+   }
+  },
+  "n21": {
+   "element": "Fluoxetine",
+   "type": "Treatment-Medication",
+   "umls": {
+    "cui": "C0016365",
+    "name": "fluoxetine",
+    "definition": "The first highly specific serotonin uptake inhibitor. It is used as an antidepressant and often has a more acceptable side-effects profile than traditional antidepressants.",
+    "definition_source": "MSH",
+    "related": {
+     "has_physiologic_effect": [
+      "Increased Central Nervous System Serotonin Activity"
+     ],
+     "may_treat": [
+      "Major Depressive Disorder",
+      "Bulimia",
+      "Panic Disorder",
+      "Obsessive-Compulsive Disorder"
+     ],
+     "contraindicated_with_disease": [
+      "Drug Hypersensitivity"
+     ],
+     "has_mechanism_of_action": [
+      "Serotonin Uptake Inhibitors"
+     ]
+    }
+   },
+   "drugbank": {
+    "drugbank_id": "DB00472",
+    "name": "Fluoxetine",
+    "description": "Fluoxetine is a 2nd generation antidepressant categorized as a selective serotonin reuptake inhibitor (SSRI). It gained FDA approval in 1987 and although it was initially intended for the treatment of depression, today it is commonly prescribed to manage depression in addition to various other pathologies.",
+    "indication": "Fluoxetine is indicated for both acute and maintenance treatment of major depressive disorder, obsessive compulsive disorder, and bulimia nervosa; however, it is only indicated for acute treatment of panic disorder independent of whether agoraphobia is present. Fluoxetine may also be used in combination with olanzapine to treat depression related to Bipolar I Disorder, and treatment resistant depression. Fluoxetine is additionally indicated for the treatment of female patients with premenstrual dysphoric disorder (PMDD).",
+    "toxicity": "In a report that included 234 fluoxetine overdose cases, it was concluded that symptoms resulting from fluoxetine overdose were generally minor and short in duration. The most common overdose adverse effects included drowsiness, tremor, tachycardia, nausea and vomiting, and providing the patient with aggressive supportive care was the recommended intervention.\r\n\r\nDespite this evidence, more severe adverse effects have been linked to fluoxetine ingestion although most of these reports involved co-ingestion with other substances or drugs as well as other factors. For example, there is a case report that details a patient who ingested 1400 mg of fluoxetine in a suicide attempt and as a result, experienced a generalized seizure three hours later. In a separate case, a 14 year old patient ingested 1.2 g of fluoxetine and subsequently experienced tonic/clonic seizures, symptoms consistent with serotonin syndrome, and rhabdomyolysis, although the patient did not experience sustained renal injury.",
+    "food_interactions": [
+     "Avoid alcohol.",
+     "Take with or without food."
+    ],
+    "products": [
+     "Accel-fluoxetine",
+     "Ach-fluoxetine",
+     "Act Fluoxetine",
+     "Ag-fluoxetine",
+     "Apo-fluoxetine",
+     "Auro-fluoxetine",
+     "Ava-fluoxetine",
+     "Bci Fluoxetine"
+    ],
+    "n_drug_interactions": 1909,
+    "sample_interactions": [
+     {
+      "drug": "Peginterferon alfa-2b",
+      "description": "The serum concentration of Fluoxetine can be decreased when it is combined with Peginterferon alfa-2b."
+     },
+     {
+      "drug": "Lomitapide",
+      "description": "The metabolism of Lomitapide can be decreased when combined with Fluoxetine."
+     },
+     {
+      "drug": "Cilostazol",
+      "description": "The serum concentration of Cilostazol can be increased when it is combined with Fluoxetine."
+     },
+     {
+      "drug": "Citalopram",
+      "description": "The serum concentration of Citalopram can be increased when it is combined with Fluoxetine."
+     },
+     {
+      "drug": "Deferasirox",
+      "description": "The serum concentration of Fluoxetine can be increased when it is combined with Deferasirox."
+     },
+     {
+      "drug": "Desmopressin",
+      "description": "The risk or severity of hyponatremia can be increased when Fluoxetine is combined with Desmopressin."
+     }
+    ]
+   },
+   "contraindications": [
+    {
+     "condition": "Drug Hypersensitivity",
+     "level": "contraindicated",
+     "source": "UMLS"
+    },
+    {
+     "condition": "Hypersensitivity to fluoxetine or any component in its formulation",
+     "level": "contraindicated",
+     "source": "Web (ncbi.nlm.nih.gov)"
+    },
+    {
+     "condition": "Concomitant use with monoamine oxidase inhibitors (MAOIs)",
+     "level": "contraindicated",
+     "source": "Web (goodrx.com)"
+    },
+    {
+     "condition": "Concomitant use with pimozide",
+     "level": "contraindicated",
+     "source": "Web (pediatriconcall.com)"
+    },
+    {
+     "condition": "Depression",
+     "level": "caution",
+     "source": "Web (drugs.com)"
+    },
+    {
+     "condition": "Diabetes",
+     "level": "caution",
+     "source": "Web (drugs.com)"
+    },
+    {
+     "condition": "Hyponatremia",
+     "level": "caution",
+     "source": "Web (drugs.com)"
+    },
+    {
+     "condition": "Glaucoma",
+     "level": "caution",
+     "source": "Web (drugs.com)"
+    },
+    {
+     "condition": "Liver disease",
+     "level": "caution",
+     "source": "Web (drugs.com)"
+    },
+    {
+     "condition": "Mania",
+     "level": "caution",
+     "source": "Web (drugs.com)"
+    },
+    {
+     "condition": "Platelet function issues",
+     "level": "caution",
+     "source": "Web (drugs.com)"
+    },
+    {
+     "condition": "QT prolongation",
+     "level": "caution",
+     "source": "Web (drugs.com)"
+    }
+   ],
+   "web": {
+    "query": "Fluoxetine contraindications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Fluoxetine - StatPearls - NCBI Bookshelf",
+      "snippet": "by AJ Sohel · 2024 · Cited by 95 — Contraindications to fluoxetine include hypersensitivity to fluoxetine or any component in its formulation. This drug is also contraindicated",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK459223/",
+      "domain": "ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "7 Fluoxetine (Prozac) Interactions to Watch Out for",
+      "snippet": "Fluoxetine (Prozac) interacts with monoamine oxidase inhibitors (MAOIs), nonsteroidal anti-inflammatory drugs (NSAIDs), and blood thinners ...",
+      "link": "https://www.goodrx.com/fluoxetine/interactions?srsltid=AY6E961s9NfdOEiqLRgGOYkVf3Nz5JIAYWOgNUADL-VHyIg6uznbs2eE",
+      "domain": "goodrx.com"
+     },
+     {
+      "title": "Fluoxetine Interactions Checker",
+      "snippet": "There are 12 disease interactions with fluoxetine which include: depression diabetes hyponatremia glaucoma liver disease mania platelet function QT ...",
+      "link": "https://www.drugs.com/drug-interactions/fluoxetine.html",
+      "domain": "drugs.com"
+     },
+     {
+      "title": "Fluoxetine oral capsule interactions: Alcohol, medications, and other factors",
+      "snippet": "Fluoxetine contraindications include: Taking an MAOI Doctors typically will not prescribe fluoxetine in combination with an MAOI (a type of ...",
+      "link": "https://www.medicalnewstoday.com/articles/drugs-fluoxetine-capsule-interactions",
+      "domain": "medicalnewstoday.com"
+     },
+     {
+      "title": "Fluoxetine - Mechanism, Indication, Contraindications, Dosing, Adverse Effect, Interaction, Renal Dose, Hepatic Dose | Drug Index",
+      "snippet": "Contraindications : Concomitant use in patients taking monoamine oxidase inhibitors (MAOIs) and pimozide is contraindicated. Also contraindicated in patients ...",
+      "link": "https://www.pediatriconcall.com/drugs/fluoxetine/590",
+      "domain": "pediatriconcall.com"
+     }
+    ]
+   }
+  },
+  "n22": {
+   "element": "olanzapine",
+   "type": "Treatment-Medication",
+   "umls": {
+    "cui": "C0171023",
+    "name": "olanzapine",
+    "definition": "A benzodiazepine derivative that binds SEROTONIN RECEPTORS; MUSCARINIC RECEPTORS; HISTAMINE H1 RECEPTORS; ADRENERGIC ALPHA-1 RECEPTORS; and DOPAMINE RECEPTORS. It is an antipsychotic agent used in the treatment of SCHIZOPHRENIA; BIPOLAR DISORDER; and MAJOR DEPRESSIVE DISORDER; it may also reduce nausea and vomiting in patients undergoing chemotherapy.",
+    "definition_source": "MSH",
+    "related": {
+     "has_physiologic_effect": [
+      "Decreased Norepinephrine Activity",
+      "Decreased Acetylcholine Activity",
+      "Decreased Dopamine Activity",
+      "Decreased Enteric Nervous System GABA Activity",
+      "Decreased Histamine Activity",
+      "Decreased Serotonin Activity"
+     ],
+     "has_mechanism_of_action": [
+      "GABA A Antagonists",
+      "Cholinergic Muscarinic Antagonists",
+      "Adrenergic alpha-Antagonists",
+      "Dopamine Antagonists",
+      "Histamine H1 Receptor Antagonists",
+      "Adrenergic beta-Antagonists",
+      "Serotonin Antagonists"
+     ],
+     "contraindicated_with_disease": [
+      "Drug Hypersensitivity"
+     ],
+     "may_treat": [
+      "Schizophrenia Spectrum and Other Psychotic Disorders",
+      "Bipolar Disorder",
+      "Schizophrenia",
+      "Psychotic Disorders"
+     ]
+    }
+   },
+   "drugbank": {
+    "drugbank_id": "DB00334",
+    "name": "Olanzapine",
+    "description": "Olanzapine is a thienobenzodiazepine classified as an atypical or second-generation antipsychotic agent. The second-generation antipsychotics were introduced in the 90s and quickly gained traction due to their impressive efficacy, reduced risk for extrapyramidal side effects and reduced susceptibility to drug-drug interactions. Olanzapine very closely resembles [clozapine] and only differs by two additional methyl groups and the absence of a chloride moiety. It was discovered by scientists at Eli Lilly and approved to be marketed in the US in 1996.",
+    "indication": "Olanzapine was initially used orally and intramuscularly for the chronic treatment of schizophrenia in patients over 13 years old and other psychiatric disorders such as bipolar I disorder including mixed or manic episodes. \r\n\r\nOlanzapine is also indicated, in combination with lithium or valproate for the short-term treatment of acute manic or mixed episodes associated with bipolar I disorder in adults.[FDA label]\r\n\r\nAs well, olanzapine is indicated, in combination with fluoxetine for the treatment of episodes of depression associated with bipolar disorder type 1 and treatment-resistant depression in patients over 10 years old.\r\n\r\nOlanzapine is also approved for the management of psychomotor agitation associated with schizophrenia and bipolar I mania.[FDA label]\r\n\r\nSchizophrenia is a complex biochemical brain disorder that affects the person's ability to differentiate reality. It is usually observed as the presence of delusions, hallucinations, social withdrawal and disturbed thinking.\r\n\r\nBipolar disorder is a mental health condition defined by periods of extreme mood disturbances. It is categorized in different types from which type 1 is known to involve episodes of severe mania and often depression while type 2 presents less severe forms of mania.\r\n\r\nOlanzapine is also indicated in combination with [samidorphan] for the treatment of bipolar I disorder, either as an adjunct to lithium or valproate or as monotherapy for the acute treatment of manic or mixed episodes or as maintenance therapy, and for the treatment of schizophrenia in adults.",
+    "toxicity": "The toxicity symptoms of olanzapine are known to include somnolence, mydriasis, blurred vision, respiratory depression, hypotension, extrapyramidal symptoms and anticholinergic effects. The overdosage effects in children are generally associated with more significant side effects.\r\n\r\nThe maximum registered dosage of olanzapine in clinical trials was of 300 mg and it was reported to present drowsiness and slurred speech. However, on post-marketing surveillance, a wide range of symptoms have been presented including agitation, dysarthria, tachycardia, extrapyramidal symptoms, and reduced consciousness. One case of overdosage-driven death was reported after ingestion of 450 mg of olanzapine. In the cases of acute overdosage, the establishment of adequate oxygenation and ventilation, gastric lavage and administration of activated charcoal with a laxative is recommended.[FDA label]\r\n\r\nIn carcinogenesis studies, olanzapine was showed to present an increase in the incidence of liver hemangiomas and hemangiosarcomas as well as mammary gland adenomas, and adenocarcinomas. On fertility studies, there was solely found impairment in male mating performance and delays in ovulation. There is no evidence of mutagenic, genotoxic potential not adverse events on fertility.[FDA label]",
+    "food_interactions": [
+     "Avoid alcohol. Alcohol may potentiate CNS adverse effects and orthostatic hypotension.",
+     "Take with or without food. The absorption of olanzapine is unaffected by food."
+    ],
+    "products": [
+     "Abbott-olanzapine ODT",
+     "Accel-olanzapine",
+     "Act Olanzapine",
+     "Act Olanzapine ODT",
+     "Ag-olanzapine Fc",
+     "Ag-olanzapine ODT",
+     "Apo-olanzapine",
+     "Apo-olanzapine ODT"
+    ],
+    "n_drug_interactions": 1858,
+    "sample_interactions": [
+     {
+      "drug": "Duloxetine",
+      "description": "The risk or severity of orthostatic hypotension and syncope can be increased when Olanzapine is combined with Duloxetine."
+     },
+     {
+      "drug": "Levodopa",
+      "description": "The risk or severity of hypotension and orthostatic hypotension can be increased when Olanzapine is combined with Levodopa."
+     },
+     {
+      "drug": "Risperidone",
+      "description": "Olanzapine may increase the hypotensive activities of Risperidone."
+     },
+     {
+      "drug": "Cilostazol",
+      "description": "The serum concentration of Cilostazol can be increased when it is combined with Olanzapine."
+     },
+     {
+      "drug": "Deferasirox",
+      "description": "The serum concentration of Olanzapine can be increased when it is combined with Deferasirox."
+     },
+     {
+      "drug": "Peginterferon alfa-2b",
+      "description": "The serum concentration of Olanzapine can be increased when it is combined with Peginterferon alfa-2b."
+     }
+    ]
+   },
+   "contraindications": [
+    {
+     "condition": "Drug Hypersensitivity",
+     "level": "contraindicated",
+     "source": "UMLS"
+    },
+    {
+     "condition": "increased mortality risk in elderly populations (including heart failure, sudden cardiac death, and pneumonia)",
+     "level": "contraindicated",
+     "source": "Web (ncbi.nlm.nih.gov)"
+    },
+    {
+     "condition": "known hypersensitivity to the product",
+     "level": "contraindicated",
+     "source": "Web (pediatriconcall.com)"
+    },
+    {
+     "condition": "myeloproliferative disorders",
+     "level": "contraindicated",
+     "source": "Web (download.lww.com)"
+    },
+    {
+     "condition": "severe CNS depression",
+     "level": "contraindicated",
+     "source": "Web (download.lww.com)"
+    },
+    {
+     "condition": "comatose states",
+     "level": "contraindicated",
+     "source": "Web (download.lww.com)"
+    },
+    {
+     "condition": "lactation",
+     "level": "contraindicated",
+     "source": "Web (download.lww.com)"
+    },
+    {
+     "condition": "low blood pressure",
+     "level": "caution",
+     "source": "Web (nhs.uk)"
+    },
+    {
+     "condition": "Parkinson's disease",
+     "level": "caution",
+     "source": "Web (nhs.uk)"
+    },
+    {
+     "condition": "dementia",
+     "level": "caution",
+     "source": "Web (nhs.uk)"
+    },
+    {
+     "condition": "diabetes",
+     "level": "caution",
+     "source": "Web (nhs.uk)"
+    },
+    {
+     "condition": "epilepsy",
+     "level": "caution",
+     "source": "Web (nhs.uk)"
+    },
+    {
+     "condition": "glaucoma",
+     "level": "caution",
+     "source": "Web (nhs.uk)"
+    }
+   ],
+   "web": {
+    "query": "olanzapine contraindications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Olanzapine - StatPearls - NCBI Bookshelf",
+      "snippet": "by K Thomas · 2023 · Cited by 91 — Olanzapine should not be used in this population due to increased mortality risk, including heart failure, sudden cardiac death, and pneumonia. ...",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK532903/",
+      "domain": "ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Olanzapine - Mechanism, Indication, Contraindications, Dosing, Adverse Effect, Interaction, Renal Dose, Hepatic Dose | Drug Index",
+      "snippet": "Contraindicated in patients with a known hypersensitivity to the product. May exacerbate, possibly precipitate, diabetes mellitus, low white blood cell count",
+      "link": "https://www.pediatriconcall.com/drugs/olanzapine/824",
+      "domain": "pediatriconcall.com"
+     },
+     {
+      "title": "Olanzapine: Side Effects, Uses, Dosage, Interactions, Warnings",
+      "snippet": "No specific contraindications are listed in the prescribing information for Zyprexa, Zyprexa Zydis, Zyprexa IntraMuscular, Zyprexa Relprevv, or Weltruza.",
+      "link": "https://www.rxlist.com/olanzapine/generic-drug.htm",
+      "domain": "rxlist.com"
+     },
+     {
+      "title": "olanzapine",
+      "snippet": "Contraindications and cautions. · Contraindicated with allergy to olanzapine, myeloproliferative disorders, severe CNS depression, comatose states, lactation. · ...",
+      "link": "http://download.lww.com/downloads/thePoint/9780781760331_Videbeck/Drug_Monograph/mg/olanzapine.htm",
+      "domain": "download.lww.com"
+     },
+     {
+      "title": "Who can and cannot take olanzapine",
+      "snippet": "Who may not be able to take olanzapine · low blood pressure · Parkinson's disease · dementia · diabetes · epilepsy · glaucoma ...",
+      "link": "https://www.nhs.uk/medicines/olanzapine/who-can-and-cannot-take-olanzapine/",
+      "domain": "nhs.uk"
+     }
+    ]
+   }
+  }
+ },
+ "highlights": {
+  "n0": [
+   {
+    "turn": 0,
+    "role": "user",
+    "start": 162,
+    "end": 169
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 405,
+    "end": 412
+   }
+  ],
+  "n1": [
+   {
+    "turn": 0,
+    "role": "user",
+    "start": 171,
+    "end": 196
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 414,
+    "end": 444
+   }
+  ],
+  "n2": [
+   {
+    "turn": 0,
+    "role": "user",
+    "start": 224,
+    "end": 235
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 470,
+    "end": 481
+   }
+  ],
+  "n3": [
+   {
+    "turn": 0,
+    "role": "user",
+    "start": 241,
+    "end": 249
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 487,
+    "end": 495
+   }
+  ],
+  "n4": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 368,
+    "end": 385
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 1288,
+    "end": 1305
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 727,
+    "end": 744
+   }
+  ],
+  "n5": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 200,
+    "end": 219
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 654,
+    "end": 673
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 806,
+    "end": 825
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 637,
+    "end": 656
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 460,
+    "end": 479
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 50,
+    "end": 69
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 615,
+    "end": 634
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 1047,
+    "end": 1066
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 1219,
+    "end": 1259
+   }
+  ],
+  "n6": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 885,
+    "end": 910
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 902,
+    "end": 933
+   }
+  ],
+  "n7": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 860,
+    "end": 883
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 758,
+    "end": 781
+   }
+  ],
+  "n8": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 1050,
+    "end": 1079
+   }
+  ],
+  "n9": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 1214,
+    "end": 1229
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 1382,
+    "end": 1397
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 1059,
+    "end": 1074
+   }
+  ],
+  "n10": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 1135,
+    "end": 1148
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 1427,
+    "end": 1440
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 1117,
+    "end": 1130
+   }
+  ],
+  "n11": [],
+  "n12": [
+   {
+    "turn": 1,
+    "role": "user",
+    "start": 117,
+    "end": 123
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 242,
+    "end": 247
+   }
+  ],
+  "n13": [
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 326,
+    "end": 349
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 573,
+    "end": 596
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 561,
+    "end": 584
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 336,
+    "end": 359
+   }
+  ],
+  "n14": [
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 1050,
+    "end": 1087
+   }
+  ],
+  "n15": [
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 1141,
+    "end": 1173
+   }
+  ],
+  "n16": [
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 1321,
+    "end": 1334
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 1079,
+    "end": 1093
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 152,
+    "end": 165
+   }
+  ],
+  "n17": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 1265,
+    "end": 1282
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 333,
+    "end": 350
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 530,
+    "end": 547
+   }
+  ],
+  "n18": [
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 697,
+    "end": 756
+   }
+  ],
+  "n19": [
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 908,
+    "end": 942
+   }
+  ],
+  "n20": [
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 1099,
+    "end": 1115
+   }
+  ],
+  "n21": [
+   {
+    "turn": 3,
+    "role": "user",
+    "start": 132,
+    "end": 142
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 480,
+    "end": 490
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 517,
+    "end": 527
+   }
+  ],
+  "n22": [
+   {
+    "turn": 3,
+    "role": "user",
+    "start": 31,
+    "end": 41
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 128,
+    "end": 138
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 265,
+    "end": 275
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 667,
+    "end": 677
+   }
+  ]
+ },
+ "key": 108,
+ "role": "set1",
+ "question": "In addition to olanzapine, which of the following is the best treatment option for this patient?",
+ "options": [
+  "Divalproex",
+  "Fluoxetine",
+  "Lamotrigine",
+  "Lithium carbonate",
+  "No other therapy is necessary"
+ ],
+ "selected_option": "B",
+ "correct_option": "B",
+ "answer_correct": true,
+ "model": "openai/gpt-4o-mini",
+ "temperature": 0.0
+}

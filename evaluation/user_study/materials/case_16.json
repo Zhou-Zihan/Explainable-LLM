@@ -1,0 +1,2157 @@
+{
+ "turns": [
+  {
+   "user": "I am a 27-year-old man who came to the office with my wife. I came to the office because of a recent episode of loss of muscle control. I was at a reception, someone told a joke, and when I laughed, my legs collapsed. I recovered in a few seconds and did not lose consciousness.",
+   "assistant": "Thank you for sharing your symptoms. Based on your description, it sounds like you experienced a sudden loss of muscle control in your legs triggered by laughter, which is quite significant. This episode could suggest a condition known as \"cataplexy,\" which is often associated with narcolepsy. Cataplexy is characterized by sudden muscle weakness or paralysis triggered by strong emotions, such as laughter or surprise, and it typically occurs without loss of consciousness.\n\nGiven that you are a 27-year-old man, this condition could be particularly relevant, as narcolepsy often presents in young adults. It's important to consider the possibility of other underlying conditions, but the specific trigger of laughter and the brief recovery time strongly point towards cataplexy.\n\nPossible complications of untreated narcolepsy with cataplexy can include excessive daytime sleepiness, which can affect daily functioning and safety. Therefore, it is crucial to seek further evaluation.\n\nFor management, I recommend a thorough examination, including a sleep study (polysomnography) to assess for narcolepsy and its characteristics. Additionally, medications such as sodium oxybate or certain stimulants may be considered for treatment if narcolepsy is confirmed.",
+   "tuples": [
+    {
+     "Symptom": [
+      "loss of muscle control triggered by laughter"
+     ],
+     "Diagnosis": [
+      "cataplexy"
+     ],
+     "Complication": [
+      "excessive daytime sleepiness"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "cataplexy"
+     ],
+     "Treatment-Examination": [
+      "polysomnography"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "cataplexy"
+     ],
+     "Treatment-Medication": [
+      "sodium oxybate",
+      "stimulants"
+     ]
+    }
+   ]
+  },
+  {
+   "user": "I have a long history of sleepiness and I am able to go to sleep quickly. I usually awaken feeling refreshed after a short nap. I have no history of similar episodes or hallucinations. There is no family history of similar problems.",
+   "assistant": "Thank you for providing additional details about your condition. The long history of sleepiness, the ability to fall asleep quickly, and waking up feeling refreshed after short naps further support the likelihood of narcolepsy. The absence of similar episodes or hallucinations is also noteworthy, as these can sometimes accompany narcolepsy, particularly hypnagogic or hypnopompic hallucinations.\n\nGiven your symptoms, it seems that you may be experiencing narcolepsy with cataplexy. The refreshing nature of your naps and the quick onset of sleep are characteristic of this condition. The lack of family history may suggest that this is not a hereditary form, but narcolepsy can occur sporadically.\n\nComplications of narcolepsy can include impaired daily functioning, increased risk of accidents, and potential impact on mental health due to chronic sleepiness. Therefore, it is essential to confirm the diagnosis through further evaluation.\n\nFor management, a sleep study (polysomnography) is still recommended to assess your sleep patterns and confirm the diagnosis. Treatment options may include medications to help manage symptoms and improve your quality of life.",
+   "tuples": [
+    {
+     "Symptom": [
+      "long history of sleepiness",
+      "quick onset of sleep",
+      "refreshed after short naps"
+     ],
+     "Diagnosis": [
+      "narcolepsy with cataplexy"
+     ],
+     "Complication": [
+      "impaired daily functioning",
+      "increased risk of accidents"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "narcolepsy with cataplexy"
+     ],
+     "Treatment-Examination": [
+      "polysomnography"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "narcolepsy with cataplexy"
+     ],
+     "Treatment-Medication": [
+      "sodium oxybate",
+      "stimulants"
+     ]
+    }
+   ]
+  },
+  {
+   "user": "My vital signs are normal. Physical examination shows no abnormalities.",
+   "assistant": "Thank you for the update regarding your vital signs and physical examination. The fact that your vital signs are normal and that there are no abnormalities found during the physical examination is reassuring. This suggests that there are no acute medical issues or other underlying conditions that could be contributing to your symptoms at this time.\n\nGiven the normal examination findings, it further supports the likelihood of narcolepsy with cataplexy as the primary diagnosis. The absence of physical abnormalities and normal vital signs indicate that your symptoms are likely neurological rather than due to a systemic illness.\n\nHowever, it remains important to confirm the diagnosis through appropriate testing, such as a sleep study (polysomnography), to evaluate your sleep architecture and any potential disruptions that could be contributing to your excessive daytime sleepiness and episodes of cataplexy.",
+   "tuples": [
+    {
+     "Symptom": [
+      "normal vital signs",
+      "no abnormalities on physical examination"
+     ],
+     "Diagnosis": [
+      "narcolepsy with cataplexy"
+     ],
+     "Complication": [
+      "impaired daily functioning",
+      "increased risk of accidents"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "narcolepsy with cataplexy"
+     ],
+     "Treatment-Examination": [
+      "polysomnography"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "narcolepsy with cataplexy"
+     ],
+     "Treatment-Medication": [
+      "sodium oxybate",
+      "stimulants"
+     ]
+    }
+   ]
+  },
+  {
+   "user": "My question is: Which of the following is the most likely diagnosis? (A) Narcolepsy (B) Primary hypersomnia (C) A seizure disorder (D) Sleep paralysis (E) Vasovagal syndrome",
+   "assistant": "Based on the information you've provided, the most likely diagnosis is **(A) Narcolepsy**. \n\nHere's the reasoning:\n\n1. **Symptoms**: You have a long history of excessive sleepiness, the ability to fall asleep quickly, and episodes of loss of muscle control triggered by laughter (cataplexy). These symptoms are characteristic of narcolepsy.\n  \n2. **Physical Examination**: Your normal vital signs and absence of abnormalities on physical examination further support narcolepsy as the primary diagnosis, as there are no signs of other systemic or neurological disorders.\n\n3. **Differential Diagnosis**:\n   - **Primary hypersomnia**: While it involves excessive daytime sleepiness, it does not typically include cataplexy.\n   - **Seizure disorder**: This would usually present with loss of consciousness or other neurological signs, which you did not experience.\n   - **Sleep paralysis**: This involves temporary inability to move while falling asleep or waking up, but does not explain your episodes of muscle weakness triggered by laughter.\n   - **Vasovagal syndrome**: This typically involves fainting due to a drop in heart rate and blood pressure, often triggered by stress or pain, and does not align with your symptoms.\n\nGiven all these considerations, narcolepsy is the most fitting diagnosis.",
+   "tuples": [
+    {
+     "Symptom": [
+      "loss of muscle control triggered by laughter",
+      "excessive daytime sleepiness"
+     ],
+     "Diagnosis": [
+      "narcolepsy"
+     ],
+     "Complication": [
+      "impaired daily functioning",
+      "increased risk of accidents"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "narcolepsy"
+     ],
+     "Treatment-Examination": [
+      "polysomnography"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "narcolepsy"
+     ],
+     "Treatment-Medication": [
+      "sodium oxybate",
+      "stimulants"
+     ]
+    }
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "id": "n0",
+   "type": "Symptom",
+   "label": "loss of muscle control triggered by laughter",
+   "aliases": [
+    "loss of muscle control triggered by laughter"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n1",
+   "type": "Diagnosis",
+   "label": "cataplexy",
+   "aliases": [
+    "cataplexy",
+    "narcolepsy with cataplexy",
+    "narcolepsy"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n2",
+   "type": "Complication",
+   "label": "excessive daytime sleepiness",
+   "aliases": [
+    "excessive daytime sleepiness"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n3",
+   "type": "Treatment-Examination",
+   "label": "polysomnography",
+   "aliases": [
+    "polysomnography"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n4",
+   "type": "Treatment-Medication",
+   "label": "sodium oxybate",
+   "aliases": [
+    "sodium oxybate"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n5",
+   "type": "Treatment-Medication",
+   "label": "stimulants",
+   "aliases": [
+    "stimulants"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n6",
+   "type": "Symptom",
+   "label": "long history of sleepiness",
+   "aliases": [
+    "long history of sleepiness"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n7",
+   "type": "Symptom",
+   "label": "quick onset of sleep",
+   "aliases": [
+    "quick onset of sleep"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n8",
+   "type": "Symptom",
+   "label": "refreshed after short naps",
+   "aliases": [
+    "refreshed after short naps"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n9",
+   "type": "Complication",
+   "label": "impaired daily functioning",
+   "aliases": [
+    "impaired daily functioning"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n10",
+   "type": "Complication",
+   "label": "increased risk of accidents",
+   "aliases": [
+    "increased risk of accidents"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n11",
+   "type": "Symptom",
+   "label": "normal vital signs",
+   "aliases": [
+    "normal vital signs"
+   ],
+   "first_turn": 2
+  },
+  {
+   "id": "n12",
+   "type": "Symptom",
+   "label": "no abnormalities on physical examination",
+   "aliases": [
+    "no abnormalities on physical examination"
+   ],
+   "first_turn": 2
+  },
+  {
+   "id": "n13",
+   "type": "Symptom",
+   "label": "excessive daytime sleepiness",
+   "aliases": [
+    "excessive daytime sleepiness"
+   ],
+   "first_turn": 3
+  }
+ ],
+ "views": [
+  {
+   "turn": 0,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Symptom",
+     "label": "loss of muscle control triggered by laughter",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n1",
+     "type": "Diagnosis",
+     "label": "cataplexy",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n2",
+     "type": "Complication",
+     "label": "excessive daytime sleepiness",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n3",
+     "type": "Treatment-Examination",
+     "label": "polysomnography",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n4",
+     "type": "Treatment-Medication",
+     "label": "sodium oxybate",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n5",
+     "type": "Treatment-Medication",
+     "label": "stimulants",
+     "current": true,
+     "new": true
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n1",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n2",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n3",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n4",
+     "current": true,
+     "status": "confirmed",
+     "evidence_source": "UMLS",
+     "relation": "may_be_treated_by",
+     "matched": "Cataplexy may_be_treated_by sodium oxybate"
+    },
+    {
+     "source": "n1",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "turn": 1,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Symptom",
+     "label": "loss of muscle control triggered by laughter",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n1",
+     "type": "Diagnosis",
+     "label": "cataplexy",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n2",
+     "type": "Complication",
+     "label": "excessive daytime sleepiness",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n3",
+     "type": "Treatment-Examination",
+     "label": "polysomnography",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n4",
+     "type": "Treatment-Medication",
+     "label": "sodium oxybate",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n5",
+     "type": "Treatment-Medication",
+     "label": "stimulants",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n6",
+     "type": "Symptom",
+     "label": "long history of sleepiness",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n7",
+     "type": "Symptom",
+     "label": "quick onset of sleep",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n8",
+     "type": "Symptom",
+     "label": "refreshed after short naps",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n9",
+     "type": "Complication",
+     "label": "impaired daily functioning",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n10",
+     "type": "Complication",
+     "label": "increased risk of accidents",
+     "current": true,
+     "new": true
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n1",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n2",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n3",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n4",
+     "current": true,
+     "status": "confirmed",
+     "evidence_source": "UMLS",
+     "relation": "may_be_treated_by",
+     "matched": "Cataplexy may_be_treated_by sodium oxybate"
+    },
+    {
+     "source": "n1",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n6",
+     "target": "n1",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n7",
+     "target": "n1",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n8",
+     "target": "n1",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n9",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n10",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "turn": 2,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Symptom",
+     "label": "loss of muscle control triggered by laughter",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n1",
+     "type": "Diagnosis",
+     "label": "cataplexy",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n2",
+     "type": "Complication",
+     "label": "excessive daytime sleepiness",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n3",
+     "type": "Treatment-Examination",
+     "label": "polysomnography",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n4",
+     "type": "Treatment-Medication",
+     "label": "sodium oxybate",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n5",
+     "type": "Treatment-Medication",
+     "label": "stimulants",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n6",
+     "type": "Symptom",
+     "label": "long history of sleepiness",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n7",
+     "type": "Symptom",
+     "label": "quick onset of sleep",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n8",
+     "type": "Symptom",
+     "label": "refreshed after short naps",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n9",
+     "type": "Complication",
+     "label": "impaired daily functioning",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n10",
+     "type": "Complication",
+     "label": "increased risk of accidents",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n11",
+     "type": "Symptom",
+     "label": "normal vital signs",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n12",
+     "type": "Symptom",
+     "label": "no abnormalities on physical examination",
+     "current": true,
+     "new": true
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n1",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n2",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n3",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n4",
+     "current": true,
+     "status": "confirmed",
+     "evidence_source": "UMLS",
+     "relation": "may_be_treated_by",
+     "matched": "Cataplexy may_be_treated_by sodium oxybate"
+    },
+    {
+     "source": "n1",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n6",
+     "target": "n1",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n7",
+     "target": "n1",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n8",
+     "target": "n1",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n9",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n10",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n11",
+     "target": "n1",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n12",
+     "target": "n1",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "turn": 3,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Symptom",
+     "label": "loss of muscle control triggered by laughter",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n1",
+     "type": "Diagnosis",
+     "label": "cataplexy",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n2",
+     "type": "Complication",
+     "label": "excessive daytime sleepiness",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n3",
+     "type": "Treatment-Examination",
+     "label": "polysomnography",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n4",
+     "type": "Treatment-Medication",
+     "label": "sodium oxybate",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n5",
+     "type": "Treatment-Medication",
+     "label": "stimulants",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n6",
+     "type": "Symptom",
+     "label": "long history of sleepiness",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n7",
+     "type": "Symptom",
+     "label": "quick onset of sleep",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n8",
+     "type": "Symptom",
+     "label": "refreshed after short naps",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n9",
+     "type": "Complication",
+     "label": "impaired daily functioning",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n10",
+     "type": "Complication",
+     "label": "increased risk of accidents",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n11",
+     "type": "Symptom",
+     "label": "normal vital signs",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n12",
+     "type": "Symptom",
+     "label": "no abnormalities on physical examination",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n13",
+     "type": "Symptom",
+     "label": "excessive daytime sleepiness",
+     "current": true,
+     "new": true
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n1",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n2",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n3",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n4",
+     "current": true,
+     "status": "confirmed",
+     "evidence_source": "UMLS",
+     "relation": "may_be_treated_by",
+     "matched": "Cataplexy may_be_treated_by sodium oxybate"
+    },
+    {
+     "source": "n1",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n6",
+     "target": "n1",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n7",
+     "target": "n1",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n8",
+     "target": "n1",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n9",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n10",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n11",
+     "target": "n1",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n12",
+     "target": "n1",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n13",
+     "target": "n1",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": []
+  }
+ ],
+ "evidence": {
+  "n0": {
+   "element": "loss of muscle control triggered by laughter",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C4273018",
+    "name": "convulsions triggering uncontrollable laughter",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "loss of muscle control triggered by laughter causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Is Cataplexy with Narcolepsy a Laughing Matter?",
+      "snippet": "Cataplexy is what happens when a person suddenly loses all voluntary muscle control, and most people with this condition also have narcolepsy.",
+      "link": "https://patientworthy.com/2016/03/31/new-research-about-narcolepsy-with-cataplexy/",
+      "domain": "patientworthy.com"
+     },
+     {
+      "title": "Anomalous Hypothalamic Responses to Humor in Cataplexy - PMC",
+      "snippet": "by AL Reiss · 2008 · Cited by 91 — Cataplexy is most often triggered by strong emotions such as laughter, which can result in transient, yet debilitating, muscle atonia.",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2377337/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "The \"Rag Doll\" Effect: Why Intense Emotions Make You Go Limp - Ubie Health",
+      "snippet": "This is often caused by cataplexy, a sudden, brief loss of muscle tone triggered by strong emotions like laughter, anger, or surprise — while ...",
+      "link": "https://ubiehealth.com/doctors-note/cataplexy-rag-doll-limp-intense-emotion-arguing-4223e1",
+      "domain": "ubiehealth.com"
+     },
+     {
+      "title": "Muscle Weakness When Laughing? Why Women 65+ Must Act Now | Ubie Doctor's Note",
+      "snippet": "Sudden muscle weakness while laughing in women 65 and older can stem from several causes, including brief drops in blood pressure, age-related ...",
+      "link": "https://ubiehealth.com/doctors-note/65plus-women-sudden-muscle-weakness-laughing-37-rx22ex1",
+      "domain": "ubiehealth.com"
+     },
+     {
+      "title": "Project - \"Don't make me laugh!\" Did you know that everyday emotions like humor, laughter, ...",
+      "snippet": "... laughter, surprise or annoyance may cause sudden muscle weakness. This is a unique and important symptom of narcolepsy called cataplexy. .",
+      "link": "https://www.facebook.com/ProjectSleepAwareness/photos/dont-make-me-laugh-did-you-know-that-everyday-emotions-like-humor-laughter-surpr/2535055786552751/",
+      "domain": "facebook.com"
+     }
+    ]
+   }
+  },
+  "n1": {
+   "element": "cataplexy",
+   "type": "Diagnosis",
+   "umls": {
+    "cui": "C0007384",
+    "name": "Cataplexy",
+    "definition": "A condition characterized by transient weakness or paralysis of somatic musculature triggered by an emotional stimulus or physical exertion. Cataplexy is frequently associated with NARCOLEPSY. During a cataplectic attack, there is a marked reduction in muscle tone similar to the normal physiologic hypotonia that accompanies rapid eye movement sleep (SLEEP, REM). (From Adams et al., Principles of Neurology, 6th ed, p396)",
+    "definition_source": "MSH",
+    "related": {
+     "clinically_associated_with": [
+      "SLEEP DISORDER HYPERSOMNIA",
+      "SLEEP APNEA"
+     ],
+     "may_be_treated_by": [
+      "sodium oxybate",
+      "potassium oxybate",
+      "calcium oxybate",
+      "magnesium oxybate",
+      "oxybate"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "cataplexy diagnosis and treatment",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Cataplexy: What It Is, Causes, Symptoms & Treatment",
+      "snippet": "Cataplexy is sudden, brief muscular weakness while you're awake that's triggered by strong emotions, like laughter.",
+      "link": "https://my.clevelandclinic.org/health/symptoms/cataplexy",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Cataplexy - StatPearls - NCBI Bookshelf",
+      "snippet": "by VS Mirabile · 2023 · Cited by 4 — the treatment of cataplexy is sodium oxybate (1 to 2 g per night in two divided doses), rather than REM sleep-suppressing drugs, in children over the age of ...",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK549782/",
+      "domain": "ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Cataplexy: Symptoms, causes, and treatment",
+      "snippet": "Cataplexy is a sudden, brief loss of voluntary muscle tone triggered by strong emotions such as laughter, excitement, anger or fear.",
+      "link": "https://www.medicalnewstoday.com/articles/307668",
+      "domain": "medicalnewstoday.com"
+     },
+     {
+      "title": "Cataplexy: What It Is, Causes, and Treatment",
+      "snippet": "Cataplexy is a disorder characterized by sudden muscle weakness during waking time, often triggered by strong emotions.",
+      "link": "https://www.sleepfoundation.org/physical-health/cataplexy",
+      "domain": "sleepfoundation.org"
+     },
+     {
+      "title": "Cataplexy",
+      "snippet": "What is cataplexy? Cataplexy is the sudden loss of muscle tone, causing slurred speech or muscle weakness. These symptoms can last for several minutes.",
+      "link": "https://www.iowaclinic.com/specialties/sleep/sleep-medicine/sleep-disorders/cataplexy/",
+      "domain": "iowaclinic.com"
+     }
+    ]
+   }
+  },
+  "n2": {
+   "element": "excessive daytime sleepiness",
+   "type": "Complication",
+   "umls": {
+    "cui": "C4551761",
+    "name": "Excessive Daytime Sleepiness",
+    "definition": "A state of abnormally strong desire for sleep during the daytime. [PMID:32901432]",
+    "definition_source": "HPO",
+    "related": {
+     "associated_with": [
+      "neurologic",
+      "excessive daytime somnolence",
+      "eds"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "excessive daytime sleepiness",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Hypersomnia: What It Is, Causes, Symptoms & Treatment",
+      "snippet": "Hypersomnia is any condition that makes you feel extremely sleepy during the day. Treatments include medications, tweaking your sleep habits ...",
+      "link": "https://my.clevelandclinic.org/health/diseases/21591-hypersomnia",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Excessive daytime sleepiness (hypersomnia)",
+      "snippet": "Excessive daytime sleepiness (hypersomnia) is a condition where people fall asleep repeatedly during the day.",
+      "link": "https://www.nhs.uk/conditions/excessive-daytime-sleepiness-hypersomnia/",
+      "domain": "nhs.uk"
+     },
+     {
+      "title": "Do I Have Excessive Sleepiness?",
+      "snippet": "Feeling overly drowsy during the day can come from poor sleep habits—or it could signal a sleep disorder. Learn more about excessive ...",
+      "link": "https://www.thensf.org/do-i-have-excessive-sleepiness/",
+      "domain": "thensf.org"
+     },
+     {
+      "title": "Excessive Daytime Sleepiness | AFP",
+      "snippet": "by JF PAGEL · 2009 · Cited by 315 — The most common causes of excessive daytime sleepiness are sleep deprivation, obstructive sleep apnea, and sedating medications.",
+      "link": "https://www.aafp.org/afp/2009/0301/p391",
+      "domain": "aafp.org"
+     },
+     {
+      "title": "A Practical Approach to Excessive Daytime Sleepiness: A Focused Review - PMC - NIH",
+      "snippet": "by BJ Murray · 2016 · Cited by 40 — Excessive daytime sleepiness (EDS) is a common problem. Strategic napping may also help. Standing up can improve alertness. Bright light is helpful, ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4904525/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     }
+    ]
+   }
+  },
+  "n3": {
+   "element": "polysomnography",
+   "type": "Treatment-Examination",
+   "umls": {
+    "cui": "C0162701",
+    "name": "Polysomnography",
+    "definition": "Simultaneous and continuous monitoring of several parameters during sleep to study normal and abnormal sleep. The study includes monitoring of brain waves, to assess sleep stages, and other physiological variables such as breathing, eye movements, and blood oxygen levels which exhibit a disrupted pattern with sleep disturbances.",
+    "definition_source": "MSH",
+    "related": {
+     "has_method": [
+      "Evaluation - action",
+      "evaluación - acción"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "polysomnography indications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Polysomnography (sleep study) - About",
+      "snippet": "Polysomnography, known as a sleep study, is a test used to diagnose sleep disorders. Polysomnography records your brain waves, the oxygen level ...",
+      "link": "https://www.mayoclinic.org/tests-procedures/polysomnography/about/pac-20394877",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Sleep Study - StatPearls - NCBI Bookshelf - NIH",
+      "snippet": "A polysomnogram (PSG) Indications for PSG in adults include the following:[1] Suspected sleep-related breathing disorders (SDB) Patients with ...",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK563147/",
+      "domain": "ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "The indications for polysomnography and related procedures",
+      "snippet": "by AL Chesson Jr · 1997 · Cited by 466 — The diagnostic categories reviewed are: sleep-related breathing disorders; other respiratory disorders; narcolepsy; parasomnias and sleep-related epilepsy; ...",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/9302726/",
+      "domain": "pubmed.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Respiratory Indications for Polysomnography in Children | AFP",
+      "snippet": "PSG should be considered in children with chronic asthma, cystic fibrosis, pulmonary hypertension, bronchopulmonary dysplasia, or chest wall ...",
+      "link": "https://www.aafp.org/afp/2012/0201/p290",
+      "domain": "aafp.org"
+     },
+     {
+      "title": "Polysomnography - Altoona, PA",
+      "snippet": "Indications. Polysomnography is used to diagnose, or rule out, many types of sleep disorders including narcolepsy, periodic limb movement ...",
+      "link": "https://www.thelungspecialists.com/resources/sleep-network/polysomnography",
+      "domain": "thelungspecialists.com"
+     }
+    ]
+   }
+  },
+  "n4": {
+   "element": "sodium oxybate",
+   "type": "Treatment-Medication",
+   "umls": {
+    "cui": "C0037537",
+    "name": "sodium oxybate",
+    "definition": "The sodium salt of 4-hydroxybutyric acid. It is used for both induction and maintenance of ANESTHESIA.",
+    "definition_source": "MSH",
+    "related": {
+     "has_physiologic_effect": [
+      "Decreased Organized Electrical Activity"
+     ],
+     "has_mechanism_of_action": [
+      "GABA B Agonists",
+      "Unknown Cellular or Molecular Interaction"
+     ],
+     "may_treat": [
+      "Cataplexy"
+     ],
+     "contraindicated_with_disease": [
+      "succinic semialdehyde dehydrogenase deficiency"
+     ]
+    }
+   },
+   "drugbank": {
+    "drugbank_id": "DB09072",
+    "name": "Sodium oxybate",
+    "description": "Sodium oxybate (Xyrem) is a central nervous system (CNS) depressant used to treat cataplexy or excessive daytime sleepiness associated with narcolepsy. It is a sodium salt of [gamma-Hydroxybutyric acid], an endogenous cerebral inhibitory neurotransmitter  and a metabolite of the inhibitory neurotransmitter GABA. Due to its physiological effects, sodium oxybate is associated with a risk for substance misuse and abuse. Sodium oxybate has been misused to stimulate body growth and to induce euphoria, disinhibition, and sexual arousal as a \"party drug\" or \"club drug.\" For safety reasons, sodium oxybate is a controlled substance only available through a restricted program in approved countries.\r\n\r\nAn extended-release oral suspension formulation of sodium oxybate for narcolepsy, marketed under the brand name LUMRYZ, gained tentative FDA approval in July 2022  and was fully approved in May 2023. In some countries, sodium oxybate has been investigated and used in alcohol withdrawal syndrome (AWS) to aid abstinence maintenance in alcohol use disorders.",
+    "indication": "Sodium oxybate is a central nervous system depressant indicated for the treatment of cataplexy  or excessive daytime sleepiness (EDS) in patients with narcolepsy. In the US and in Europe, the drug is approved for use in patients 7 years of age and older  while in Canada, it is not recommended in children under the age of 18, unless clearly needed.",
+    "toxicity": "The oral LD<sub>50</sub> in rats is 9690 mg/kg.\r\n\r\nThere are several cases of GHB overdose in literature where individuals ingested GHB illicitly in conjunction with other drugs and alcohol. These individuals exhibited varying degrees of depressed consciousness that may fluctuate rapidly between a confusional, agitated, combative state with ataxia and coma. Emesis (even when obtunded), diaphoresis, headache, and impaired psychomotor skills have been observed. No typical pupillary changes have been described to assist in diagnosis; pupillary reactivity to light is maintained. Blurred vision has been reported. An increasing depth of coma and acidosis have been observed at higher doses. Myoclonus and tonic-clonic seizures have been reported. Respiration may be unaffected or compromised in rate and depth. Cheyne-Stokes respiration and apnea have been observed. Bradycardia and hypothermia may accompany unconsciousness, as well as muscular hypotonia, but tendon reflexes remain intact.\r\n\r\nIn clinical trials, two adults experienced sodium oxybate overdose. One patient received an estimated dose of 150 g, which was more than 15 times the maximum recommended dose: this patient became unresponsive with brief periods of apnea and incontinent of urine and feces. The patient recovered without sequelae. The other patient died following a multiple drug overdose consisting of sodium oxybate and numerous other drugs. \r\n\r\nThere is no known antidote for sodium oxybate; therefore, overdose should be managed with general symptomatic and supportive care, with a consideration of gastric decontamination if co-ingestants are suspected.",
+    "food_interactions": [
+     "Avoid alcohol. Alcohol can potentiate central nervous system (CNS) depression (respiratory depression, hypotension, profound sedation, syncope, and death) caused by sodium oxybate.",
+     "Take separate from meals. Take the first nightly dose of sodium oxybate at least two hours after eating."
+    ],
+    "products": [
+     "Lumryz",
+     "Sodium Oxybate",
+     "Xyrem",
+     "Xywav"
+    ],
+    "n_drug_interactions": 666,
+    "sample_interactions": [
+     {
+      "drug": "Buprenorphine",
+      "description": "Buprenorphine may increase the central nervous system depressant (CNS depressant) activities of Sodium oxybate."
+     },
+     {
+      "drug": "Doxylamine",
+      "description": "Doxylamine may increase the central nervous system depressant (CNS depressant) activities of Sodium oxybate."
+     },
+     {
+      "drug": "Dronabinol",
+      "description": "Dronabinol may increase the central nervous system depressant (CNS depressant) activities of Sodium oxybate."
+     },
+     {
+      "drug": "Droperidol",
+      "description": "Droperidol may increase the central nervous system depressant (CNS depressant) activities of Sodium oxybate."
+     },
+     {
+      "drug": "Hydrocodone",
+      "description": "Hydrocodone may increase the central nervous system depressant (CNS depressant) activities of Sodium oxybate."
+     },
+     {
+      "drug": "Hydroxyzine",
+      "description": "Hydroxyzine may increase the central nervous system depressant (CNS depressant) activities of Sodium oxybate."
+     }
+    ]
+   },
+   "contraindications": [
+    {
+     "condition": "succinic semialdehyde dehydrogenase deficiency",
+     "level": "contraindicated",
+     "source": "UMLS"
+    },
+    {
+     "condition": "succinic semialdehyde dehydrogenase deficiency",
+     "level": "contraindicated",
+     "source": "Web (accessdata.fda.gov)"
+    },
+    {
+     "condition": "combination with sedative hypnotics or alcohol",
+     "level": "contraindicated",
+     "source": "Web (accessdata.fda.gov)"
+    },
+    {
+     "condition": "history of depression",
+     "level": "caution",
+     "source": "Web (drugs.com)"
+    },
+    {
+     "condition": "history of drug/alcohol abuse",
+     "level": "caution",
+     "source": "Web (drugs.com)"
+    },
+    {
+     "condition": "glaucoma",
+     "level": "caution",
+     "source": "Web (drugs.com)"
+    },
+    {
+     "condition": "liver disease",
+     "level": "caution",
+     "source": "Web (drugs.com)"
+    },
+    {
+     "condition": "sensitivity to salt intake",
+     "level": "caution",
+     "source": "Web (drugs.com)"
+    }
+   ],
+   "web": {
+    "query": "sodium oxybate contraindications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Sodium oxybate Interactions",
+      "snippet": "There are 6 disease interactions with sodium oxybate which include: depression hx drug/alcohol abuse glaucoma liver disease sensitivity to salt intake sleep ...",
+      "link": "https://www.drugs.com/drug-interactions/sodium-oxybate.html",
+      "domain": "drugs.com"
+     },
+     {
+      "title": "Label for SODIUM OXYBATE oral solution - accessdata.fda.gov",
+      "snippet": "CONTRAINDICATIONS ---------------------------- • Succinic semialdehyde dehydrogenase deficiency (4). • In combination with sedative hypnotics or alcohol (4).",
+      "link": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/202090lbl.pdf",
+      "domain": "accessdata.fda.gov"
+     },
+     {
+      "title": "Sodium Oxybate - StatPearls - NCBI Bookshelf - NIH",
+      "snippet": "by A Dominguez · 2024 · Cited by 13 — Sodium oxybate is a medication that helps manage and treat narcolepsy with cataplexy or excessive daytime sleepiness. The medication belongs to the central ...",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK562283/",
+      "domain": "ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Xyrem interactions: Other medications, alcohol, and more",
+      "snippet": "Doctors typically will not prescribe Xyrem if you have succinic semialdehyde dehydrogenase deficiency.",
+      "link": "https://www.medicalnewstoday.com/articles/drugs-xyrem-interactions",
+      "domain": "medicalnewstoday.com"
+     },
+     {
+      "title": "sodium oxybate oral solution",
+      "snippet": "Sodium oxybate is contraindicated in combination with alcohol and sedative hypnotics. The concurrent use of sodium oxybate with other CNS depressants,",
+      "link": "https://documents.amneal.com/pi/SodOxy.pdf",
+      "domain": "documents.amneal.com"
+     }
+    ]
+   }
+  },
+  "n5": {
+   "element": "stimulants",
+   "type": "Treatment-Medication",
+   "umls": {
+    "cui": "C0304402",
+    "name": "Stimulant",
+    "definition": "a chemical agent such as caffeine, that temporarily arouses or accelerates physical activity",
+    "definition_source": "CHV",
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [
+    {
+     "condition": "untreated hyperthyroidism",
+     "level": "contraindicated",
+     "source": "Web (ncbi.nlm.nih.gov)"
+    },
+    {
+     "condition": "glaucoma",
+     "level": "contraindicated",
+     "source": "Web (ncbi.nlm.nih.gov)"
+    },
+    {
+     "condition": "recent stroke",
+     "level": "contraindicated",
+     "source": "Web (ncbi.nlm.nih.gov)"
+    },
+    {
+     "condition": "history of substance abuse",
+     "level": "contraindicated",
+     "source": "Web (rxlist.com)"
+    },
+    {
+     "condition": "glaucoma or at risk of getting glaucoma",
+     "level": "contraindicated",
+     "source": "Web (nhs.uk)"
+    },
+    {
+     "condition": "trying to get pregnant, already pregnant or breastfeeding",
+     "level": "caution",
+     "source": "Web (nhs.uk)"
+    },
+    {
+     "condition": "problems with drugs or alcohol",
+     "level": "caution",
+     "source": "Web (nhs.uk)"
+    },
+    {
+     "condition": "sensitivity to amphetamines or their derivatives",
+     "level": "contraindicated",
+     "source": "Web (medicalnewstoday.com)"
+    },
+    {
+     "condition": "cardiovascular disease or arteriosclerosis",
+     "level": "contraindicated",
+     "source": "Web (medicalnewstoday.com)"
+    }
+   ],
+   "web": {
+    "query": "stimulants contraindications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Stimulants - StatPearls - NCBI Bookshelf - NIH",
+      "snippet": "by K Farzam · 2023 · Cited by 52 — Untreated hyperthyroidism, glaucoma, and a recent stroke are also relative contraindications to stimulant use. Cardiac arrhythmias may be ...",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK539896/",
+      "domain": "ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Adult ADHD Medications: Side Effects, Types, Drug Interactions, Warning & Uses",
+      "snippet": "by AG Ogbru · Cited by 2 — Dextroamphetamine/amphetamine, dextroamphetamine, and methamphetamine are contraindicated in patients with a history of substance abuse since stimulants can ...",
+      "link": "https://www.rxlist.com/adhd_prescription_drugs/drugs-condition.htm",
+      "domain": "rxlist.com"
+     },
+     {
+      "title": "Who can and cannot take methylphenidate for adults",
+      "snippet": "have glaucoma or are at risk of getting glaucoma; are trying to get pregnant, are already pregnant or breastfeeding; have problems with drugs or alcohol. More ...",
+      "link": "https://www.nhs.uk/medicines/methylphenidate-adults/who-can-and-cannot-take-methylphenidate-for-adults/",
+      "domain": "nhs.uk"
+     },
+     {
+      "title": "11 Adderall Interactions: Caffeine, Antidepressants, Sudafed, and More",
+      "snippet": "You shouldn't take Adderall with: Opioid pain medications, such as tramadol (ConZip), fentanyl, and methadone Blood pressure medications, such as lisinopril ( ...",
+      "link": "https://www.goodrx.com/amphetamine-salt-combo/interactions?srsltid=AY6E960ZW3UDSrEkCrK0z6qQP9bBjFicwyG-mZw4PTfeKvbMD2DNzjgl",
+      "domain": "goodrx.com"
+     },
+     {
+      "title": "Amphetamine: Uses, side effects, and contraindications",
+      "snippet": "Contraindications for amphetamines include: sensitivity to amphetamines or their derivatives cardiovascular disease or arteriosclerosis, a thickening or ...",
+      "link": "https://www.medicalnewstoday.com/articles/221211",
+      "domain": "medicalnewstoday.com"
+     }
+    ]
+   }
+  },
+  "n6": {
+   "element": "long history of sleepiness",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C5707247",
+    "name": "SSS - Degree of Sleepiness",
+    "definition": "Stanford Sleepiness Scale (SSS) Degree of sleepiness.",
+    "definition_source": "NCI",
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "long history of sleepiness causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Hypersomnia: What It Is, Causes, Symptoms & Treatment",
+      "snippet": "Secondary hypersomnia happens when a health condition or another issue causes you to feel extreme sleepiness. Causes can include: Alcohol or ...",
+      "link": "https://my.clevelandclinic.org/health/diseases/21591-hypersomnia",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Excessive daytime sleepiness in sleep disorders - PMC - NIH",
+      "snippet": "by G Slater · 2012 · Cited by 370 — Sleepiness is caused by abnormal sleep quantity or sleep quality. Amongst others, multiple neurological, psychological, cardiac and pulmonary disorders may ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3506799/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Idiopathic hypersomnia - Symptoms and causes",
+      "snippet": "Idiopathic hypersomnia is a condition that causes people to be very sleepy during the day even after a full night of sleep.",
+      "link": "https://www.mayoclinic.org/diseases-conditions/hypersomnia/symptoms-causes/syc-20362332",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Do I Have Excessive Sleepiness?",
+      "snippet": "Excessive sleepiness is often diagnosed in association with other sleep disorders such as obstructive sleep apnea (OSA), narcolepsy, and even ...",
+      "link": "https://www.thensf.org/do-i-have-excessive-sleepiness/",
+      "domain": "thensf.org"
+     },
+     {
+      "title": "hypersomnia - Excessive sleepiness",
+      "snippet": "There are many causes of excessive sleepiness, including insufficient or inadequate sleep, sleep disorders, medications and medical or psychiatric illnesses.",
+      "link": "https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/sleep-hypersomnia",
+      "domain": "betterhealth.vic.gov.au"
+     }
+    ]
+   }
+  },
+  "n7": {
+   "element": "quick onset of sleep",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C0871908",
+    "name": "sleep onset",
+    "definition": "Mental functions that produce the transition between wakefulness and sleep.",
+    "definition_source": "ICF",
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "quick onset of sleep causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Hypersomnia: What It Is, Causes, Symptoms & Treatment",
+      "snippet": "Narcolepsy is one form of hypersomnia. Narcolepsy causes abrupt sleep attacks. You'll fall asleep suddenly, usually for less than an hour. When ...",
+      "link": "https://my.clevelandclinic.org/health/diseases/21591-hypersomnia",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "17 things that can cause someone to fall asleep randomly",
+      "snippet": "Insomnia · Obstructive sleep apnea · Restless legs syndrome · Electrolyte imbalances · Anemia · Depression · High or low blood sugar levels · Thyroid ...",
+      "link": "https://www.medicalnewstoday.com/articles/falling-asleep-randomly",
+      "domain": "medicalnewstoday.com"
+     },
+     {
+      "title": "Randomly falling asleep: what medical conditions can cause sudden sleep episodes? | Ubie Doctor's Note",
+      "snippet": "Sudden sleep episodes have many possible causes. The most common include primary sleep disorders such as narcolepsy, idiopathic hypersomnia, ...",
+      "link": "https://ubiehealth.com/doctors-note/random-sleepy-attacks-causes-medical-conditions-37122e3",
+      "domain": "ubiehealth.com"
+     },
+     {
+      "title": "Daytime Sleepiness: Causes, Symptoms, and How to Stay Awake - The Sleep Clinic",
+      "snippet": "Sleep deprivation: The most obvious and common cause. Poor sleep hygiene: Stress and mental fatigue: Diet and hydration disrupting deep sleep. ...",
+      "link": "https://www.thesleepclinicmd.com/daytime-sleepiness-causes-symptoms-and-how-to-stay-awake/",
+      "domain": "thesleepclinicmd.com"
+     },
+     {
+      "title": "Idiopathic hypersomnia - Symptoms and causes",
+      "snippet": "Idiopathic hypersomnia is a condition that causes people to be very sleepy during the day even after a full night of sleep.",
+      "link": "https://www.mayoclinic.org/diseases-conditions/hypersomnia/symptoms-causes/syc-20362332",
+      "domain": "mayoclinic.org"
+     }
+    ]
+   }
+  },
+  "n8": {
+   "element": "refreshed after short naps",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C2135953",
+    "name": "taking naps",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "refreshed after short naps causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Eli5: Why do we sometimes feel more refreshed after a short nap than a full night's sleep, even though we've slept for fewer hours? : r/explainlikeimfive",
+      "snippet": "Your body goes through certain stages building up to REM sleep. Sometimes at night, things get crossed and you don't end up with the sleep you ...",
+      "link": "https://www.reddit.com/r/explainlikeimfive/comments/1azaliq/eli5_why_do_we_sometimes_feel_more_refreshed/",
+      "domain": "reddit.com"
+     },
+     {
+      "title": "How to Get Rid of the Groggy Feeling After a Nap",
+      "snippet": "Grogginess after a nap can be due to sleep inertia, which is the temporary feeling of disorientation and impaired mental performance that can ...",
+      "link": "https://www.sleepfoundation.org/sleep-hygiene/get-rid-of-groggy-feeling-nap",
+      "domain": "sleepfoundation.org"
+     },
+     {
+      "title": "Why does a 20-minute nap make me feel refreshed, but a 2-hour nap makes me feel like I have the flu?",
+      "snippet": null,
+      "link": "https://www.reddit.com/r/NoStupidQuestions/comments/1q9hcx5/why_does_a_20minute_nap_make_me_feel_refreshed/",
+      "domain": "reddit.com"
+     },
+     {
+      "title": "Why do some people feel more energized after a 15-minute nap than 8 hours of sleep?",
+      "snippet": null,
+      "link": "https://www.quora.com/Why-do-some-people-feel-more-energized-after-a-15-minute-nap-than-8-hours-of-sleep",
+      "domain": "quora.com"
+     },
+     {
+      "title": "Why is it that I feel more refreshed after a 20 minute power nap than waking up from 5 hours of sleep?",
+      "snippet": null,
+      "link": "https://www.quora.com/Why-is-it-that-I-feel-more-refreshed-after-a-20-minute-power-nap-than-waking-up-from-5-hours-of-sleep",
+      "domain": "quora.com"
+     }
+    ]
+   }
+  },
+  "n9": {
+   "element": "impaired daily functioning",
+   "type": "Complication",
+   "umls": {
+    "cui": "C4062591",
+    "name": "Difficulty in daily functioning",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "impaired daily functioning",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "What is “functional impairment”? Disentangling disability from clinical significance - PMC",
+      "snippet": "by B ÜSTÜN · 2009 · Cited by 359 — Functional impairment refers to limitations due to the illness, as people with a disease may not carry out certain functions in their daily lives.",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2691163/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Functional Impairment: Definition, Examples & How It's Measured",
+      "snippet": "Functional impairment in mental health refers to the measurable disruption a mental health condition causes in a person's daily functioning.",
+      "link": "https://www.icanotes.com/2020/09/09/how-to-properly-identify-and-document-impairment/",
+      "domain": "icanotes.com"
+     },
+     {
+      "title": "Functional Impairment in Major Depressive Disorder | Psychiatry | Clinical Sciences",
+      "snippet": "Functional impairment: Difficulty in carrying out social, occupational or daily activities as a result of illness. Psychosocial functioning ...",
+      "link": "https://www.nature.com/nature-index/topics/l4/functional-impairment-in-major-depressive-disorder",
+      "domain": "nature.com"
+     },
+     {
+      "title": "Psychiatric Symptom Profiles Predict Functional Impairment",
+      "snippet": "by J Tanner · 2019 · Cited by 74 — Mental illness often interferes with daily functioning and an individual's pattern of psychiatric signs and symptoms may predict risk of future ...",
+      "link": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2019.00037/full",
+      "domain": "frontiersin.org"
+     },
+     {
+      "title": "List of functional impairments",
+      "snippet": "Below is a sample list of areas of functional impairment that can be used to prompt discussion about how work-related psychological injuries, conditions and ...",
+      "link": "https://www.wsib.ca/sites/default/files/2021-07/10510alistoffunctionalimpairments_en.pdf",
+      "domain": "wsib.ca"
+     }
+    ]
+   }
+  },
+  "n10": {
+   "element": "increased risk of accidents",
+   "type": "Complication",
+   "umls": {
+    "cui": "C0424976",
+    "name": "At increased risk of accident in home",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "increased risk of accidents",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Road traffic injuries",
+      "snippet": "For example, every 1% increase in mean speed produces a 4% increase in the fatal crash risk and a 3% increase in the serious crash risk.",
+      "link": "https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries",
+      "domain": "who.int"
+     },
+     {
+      "title": "The Impact of Motor Vehicle Crashes",
+      "snippet": "Despite encouraging trends over the past few years, we estimate that 36,640 people died in motor vehicle crashes in 2025. Millions more are seriously injured ...",
+      "link": "https://www.transportation.gov/NRSS/SafetyProblem",
+      "domain": "transportation.gov"
+     },
+     {
+      "title": "FastStats - Accidents or Unintentional Injuries",
+      "snippet": "Number of deaths: 197,449 Deaths per 100,000 population: 58.1. Number of deaths: 48,308 Deaths per 100,000 population: 14.2. Suicide/Self-Inflicted Injury",
+      "link": "https://www.cdc.gov/nchs/fastats/accidental-injury.htm",
+      "domain": "cdc.gov"
+     },
+     {
+      "title": "Odds of Dying (2024 Data) - Injury Facts - National Safety Council",
+      "snippet": "New 2024 data shows the risks from plane crashes, guns, falls and more. opioid overdose continue to be greater than dying in a motor-vehicle crash. Accidental ...",
+      "link": "https://injuryfacts.nsc.org/all-injuries/preventable-death-overview/odds-of-dying/",
+      "domain": "injuryfacts.nsc.org"
+     },
+     {
+      "title": "Distracted Driving Dangers and Statistics",
+      "snippet": "Using a cell phone while driving creates enormous potential for deaths and injuries on U.S. roads. In 2024, 3,208 people were killed in motor vehicle crashes ...",
+      "link": "https://www.nhtsa.gov/risky-driving/distracted-driving",
+      "domain": "nhtsa.gov"
+     }
+    ]
+   }
+  },
+  "n11": {
+   "element": "normal vital signs",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C0277803",
+    "name": "Normal vital signs",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "normal vital signs causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Vital Signs",
+      "snippet": "The normal respiratory rate for an adult at rest is 12 to 18 breaths per minute. A respiration rate under 12 or over 25 breaths per minute while ...",
+      "link": "https://my.clevelandclinic.org/health/articles/10881-vital-signs",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Vital Signs (Body Temperature, Pulse Rate, Respiration Rate, Blood ...",
+      "snippet": "High Blood Pressure/Hypertension. Body temperature may be abnormal due to fever (high temperature) or hypothermia (low temperature).",
+      "link": "https://www.hopkinsmedicine.org/health/conditions-and-diseases/vital-signs-body-temperature-pulse-rate-respiration-rate-blood-pressure",
+      "domain": "hopkinsmedicine.org"
+     },
+     {
+      "title": "Vital Signs",
+      "snippet": "Your normal heart rate depends on factors such as your age, how much you exercise, whether you are sitting or standing, which medicines you take ...",
+      "link": "https://medlineplus.gov/vitalsigns.html",
+      "domain": "medlineplus.gov"
+     },
+     {
+      "title": "Vital Sign Assessment - StatPearls - NCBI Bookshelf",
+      "snippet": "by A Sapra · 2023 · Cited by 261 — Normal aging is associated with physiologic changes that alter both baseline vital signs and the body's response to acute illness.",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK553213/",
+      "domain": "ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Understanding Normal vs Abnormal Vital Signs: A Nurse's Guide",
+      "snippet": "Common causes include dehydration, blood loss, sepsis, and certain medications.",
+      "link": "https://vervecollege.edu/normal-vs-abnormal-vital-signs/",
+      "domain": "vervecollege.edu"
+     }
+    ]
+   }
+  },
+  "n12": {
+   "element": "no abnormalities on physical examination",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C0031809",
+    "name": "Physical Examination",
+    "definition": "Systematic and thorough inspection of the patient for physical signs of disease or abnormality.",
+    "definition_source": "MSH",
+    "related": {
+     "clinically_associated_with": [
+      "CONGESTIVE HEART FAILURE DECOMPENSATED",
+      "LUNG LLL PNEUMONIA"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "no abnormalities on physical examination causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "What “Unremarkable” Means In a CT Scan Report",
+      "snippet": "“Unremarkable” doesn't mean your symptoms aren't real—it means no major abnormalities were found in the scan.",
+      "link": "https://docpanel.com/what-does-unremarkable-mean-ct-scan-report",
+      "domain": "docpanel.com"
+     },
+     {
+      "title": "Inadequacies of Physical Examination as a Cause of Medical ...",
+      "snippet": "by A Verghese · 2015 · Cited by 328 — Physical examination inadequacies are a preventable source of medical error, and adverse events are caused mostly by failure to perform the relevant ...",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/26144103/",
+      "domain": "pubmed.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Which medical conditions can remain symptom-free?",
+      "snippet": "Why do some medical conditions cause no symptoms for a long time? · Cardiovascular diseases · Heart rhythm disorders · Heart valve abnormalities · Aneurysms · Fatty ...",
+      "link": "https://www.prescan.nl/en/knowledge-base/preventive-health-examination/medical-conditions-without-symptoms",
+      "domain": "prescan.nl"
+     },
+     {
+      "title": "Your Lab Results Are “Normal”—So Why Do You Still Feel Unwell?",
+      "snippet": "Mayo Clinic's updated 2026 guidance lists numerous possible contributors to ongoing fatigue, including poor sleep, insufficient physical activity, medications, ...",
+      "link": "https://www.eastsidefamilyhealth.com/blog/your-lab-results-are-normalso-why-do-you-still-feel-unwell",
+      "domain": "eastsidefamilyhealth.com"
+     },
+     {
+      "title": "Why Do I Have Symptoms but No Diagnosis?",
+      "snippet": "Symptoms without a diagnosis can occur when tests are normal, illness evolves, or symptoms overlap. Learn why follow-up matters.",
+      "link": "https://danielcameronmd.com/why-do-i-have-symptoms-but-no-diagnosis/",
+      "domain": "danielcameronmd.com"
+     }
+    ]
+   }
+  },
+  "n13": {
+   "element": "excessive daytime sleepiness",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C4551761",
+    "name": "Excessive Daytime Sleepiness",
+    "definition": "A state of abnormally strong desire for sleep during the daytime. [PMID:32901432]",
+    "definition_source": "HPO",
+    "related": {
+     "manifestation_of": [
+      "NARCOLEPSY 1",
+      "NARCOLEPSY 3",
+      "CEREBELLAR ATAXIA, DEAFNESS, AND NARCOLEPSY, AUTOSOMAL DOMINANT",
+      "NARCOLEPSY 7",
+      "MYOTONIC DYSTROPHY 1"
+     ],
+     "associated_with": [
+      "neurologic",
+      "excessive daytime somnolence",
+      "eds"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "excessive daytime sleepiness causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Excessive Daytime Sleepiness: A Problem Often Overlooked",
+      "snippet": "Disrupted or inefficient sleep, even in the context of a full night of sleep, may also lead to EDS. As noted, the patient may not always be aware of the extent ...",
+      "link": "https://www.medscape.org/viewarticle/562165",
+      "domain": "medscape.org"
+     },
+     {
+      "title": "Hypersomnia Care - Cleveland, OH",
+      "snippet": "Excessive daytimes sleepiness can affect anyone, and most commonly is the result of a lack of adequate sleep on a regular basis, or from certain medical ...",
+      "link": "https://www.metrohealth.org/en/medical-services/lung-respiratory-care/sleep-medicine/hypersomnias/",
+      "domain": "metrohealth.org"
+     },
+     {
+      "title": "Primary Hypersomnia: Background, Etiology, Epidemiology",
+      "snippet": "Excessive daytime sleepiness has been described in a subset of patients following viral illnesses such as Guillain-Barré syndrome, hepatitis, ...",
+      "link": "https://emedicine.medscape.com/article/291699-overview",
+      "domain": "emedicine.medscape.com"
+     },
+     {
+      "title": "Excessive Daytime Sleepiness Symptoms & Treatment",
+      "snippet": "Disorders affecting the quantity and/or quality of sleep are the most common causes of excessive daytime sleepiness.",
+      "link": "https://wishcares.org/2025/01/15/excessive-daytime-sleepiness-symptoms/",
+      "domain": "wishcares.org"
+     },
+     {
+      "title": "The Burden of Sleep/Wake Disorders: excessive daytime sleepiness and insomnia pilot study",
+      "snippet": "The study aims to assess the prevalence of these disorders, their socio-economic impact, and their impact on quality of life … 41% of ...",
+      "link": "https://www.youtube.com/watch?v=_B-C9zoYAJw",
+      "domain": "youtube.com"
+     }
+    ]
+   }
+  }
+ },
+ "highlights": {
+  "n0": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 104,
+    "end": 149
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 231,
+    "end": 266
+   }
+  ],
+  "n1": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 240,
+    "end": 249
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 295,
+    "end": 304
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 771,
+    "end": 780
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 819,
+    "end": 844
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 283,
+    "end": 293
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 565,
+    "end": 575
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 474,
+    "end": 483
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 216,
+    "end": 226
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 331,
+    "end": 341
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 458,
+    "end": 468
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 445,
+    "end": 454
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 905,
+    "end": 914
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 429,
+    "end": 439
+   },
+   {
+    "turn": 3,
+    "role": "user",
+    "start": 73,
+    "end": 83
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 280,
+    "end": 289
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 710,
+    "end": 719
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 77,
+    "end": 87
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 329,
+    "end": 339
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 466,
+    "end": 476
+   }
+  ],
+  "n2": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 857,
+    "end": 885
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 860,
+    "end": 888
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 650,
+    "end": 678
+   }
+  ],
+  "n3": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 1065,
+    "end": 1080
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 976,
+    "end": 991
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 741,
+    "end": 756
+   }
+  ],
+  "n4": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 1166,
+    "end": 1180
+   }
+  ],
+  "n5": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 1192,
+    "end": 1202
+   }
+  ],
+  "n6": [
+   {
+    "turn": 1,
+    "role": "user",
+    "start": 14,
+    "end": 35
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 74,
+    "end": 95
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 144,
+    "end": 180
+   }
+  ],
+  "n7": [
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 528,
+    "end": 548
+   }
+  ],
+  "n8": [
+   {
+    "turn": 1,
+    "role": "user",
+    "start": 99,
+    "end": 122
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 155,
+    "end": 176
+   }
+  ],
+  "n9": [
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 742,
+    "end": 768
+   }
+  ],
+  "n10": [
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 770,
+    "end": 797
+   }
+  ],
+  "n11": [
+   {
+    "turn": 2,
+    "role": "user",
+    "start": 0,
+    "end": 25
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 92,
+    "end": 119
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 523,
+    "end": 541
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 378,
+    "end": 396
+   }
+  ],
+  "n12": [
+   {
+    "turn": 2,
+    "role": "user",
+    "start": 19,
+    "end": 56
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 139,
+    "end": 181
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 412,
+    "end": 449
+   }
+  ],
+  "n13": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 857,
+    "end": 885
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 860,
+    "end": 888
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 650,
+    "end": 678
+   }
+  ]
+ },
+ "key": 16,
+ "role": "practice",
+ "question": "Which of the following is the most likely diagnosis?",
+ "options": [
+  "Narcolepsy",
+  "Primary hypersomnia",
+  "A seizure disorder",
+  "Sleep paralysis",
+  "Vasovagal syndrome"
+ ],
+ "selected_option": "A",
+ "correct_option": "A",
+ "answer_correct": true,
+ "model": "openai/gpt-4o-mini",
+ "temperature": 0.0
+}

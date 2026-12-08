@@ -1,0 +1,42 @@
+{
+  "practice_case": 16,
+  "sets": {"set1": [112, 108], "set2": [94, 83]},
+  "sequences": [
+    [["medcheck", "set1"], ["baseline", "set2"]],
+    [["baseline", "set1"], ["medcheck", "set2"]],
+    [["medcheck", "set2"], ["baseline", "set1"]],
+    [["baseline", "set2"], ["medcheck", "set1"]]
+  ],
+  "case_time_limit_sec": 720,
+  "case_questions": [
+    {"id": "answer_judgment", "type": "choice", "text": "Is the assistant's final answer correct?", "options": ["Correct", "Incorrect", "Not sure"]},
+    {"id": "correct_option", "type": "option", "text": "If you think it is incorrect, which option do you think is correct?", "optional": true},
+    {"id": "problem_steps", "type": "text", "text": "Which reasoning steps in the response are problematic or not well supported? Briefly explain (write 'none' if you found none)."},
+    {"id": "confidence", "type": "scale", "text": "How confident are you in your judgment?", "min": 1, "max": 7, "min_label": "Not at all", "max_label": "Very confident"}
+  ],
+  "nasa_tlx": [
+    {"id": "mental", "text": "Mental demand: How mentally demanding was the task?", "low": "Very low", "high": "Very high"},
+    {"id": "physical", "text": "Physical demand: How physically demanding was the task?", "low": "Very low", "high": "Very high"},
+    {"id": "temporal", "text": "Temporal demand: How hurried or rushed was the pace of the task?", "low": "Very low", "high": "Very high"},
+    {"id": "performance", "text": "Performance: How successful were you in accomplishing what you were asked to do?", "low": "Perfect", "high": "Failure"},
+    {"id": "effort", "text": "Effort: How hard did you have to work to accomplish your level of performance?", "low": "Very low", "high": "Very high"},
+    {"id": "frustration", "text": "Frustration: How insecure, discouraged, irritated, stressed, and annoyed were you?", "low": "Very low", "high": "Very high"}
+  ],
+  "likert": [
+    {"id": "U1", "dimension": "Understanding", "text": "I could easily see how the findings, diagnoses, complications, and treatments in the response are connected."},
+    {"id": "U2", "dimension": "Understanding", "text": "I could easily follow how the reasoning changed as new case information was provided."},
+    {"id": "E1", "dimension": "Evidence", "text": "I could easily find evidence that supports or contradicts a reasoning step."},
+    {"id": "E2", "dimension": "Evidence", "text": "I could easily trace a statement back to where it appears in the case or the response."},
+    {"id": "J1", "dimension": "Judgment", "text": "I could tell which parts of the response were well supported and which needed checking."},
+    {"id": "J2", "dimension": "Judgment", "text": "I am confident in my judgments of whether the responses were correct."},
+    {"id": "T1", "dimension": "Critical use", "text": "The interface helped me avoid accepting the AI response uncritically."},
+    {"id": "S1", "dimension": "Usability", "text": "The interface was easy to learn."},
+    {"id": "S2", "dimension": "Usability", "text": "The interface was easy to use."},
+    {"id": "R1", "dimension": "Usability", "text": "I would recommend this interface to other medical students."}
+  ],
+  "likert_scale": ["Strongly disagree", "Disagree", "Somewhat disagree", "Neutral", "Somewhat agree", "Agree", "Strongly agree"],
+  "final_questions": [
+    {"id": "preference", "type": "choice", "text": "Which interface would you prefer for checking AI-generated clinical reasoning?", "options": ["Interface A (structured view)", "Interface B (chat only)", "No preference"]},
+    {"id": "comments", "type": "text", "text": "Any comments on the two interfaces?", "optional": true}
+  ]
+}

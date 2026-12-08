@@ -1,0 +1,2376 @@
+{
+ "turns": [
+  {
+   "user": "I am a 48-year-old man. I come to the clinic because of a 10-year history of recurrent, intrusive thoughts that my house will be broken into and damaged by criminals or accidentally destroyed by a fire when I am not home. These thoughts have worsened during the past 2 months. I now spend 4 hours daily checking that the doors and windows are closed and locked and that the stove and oven are turned off; I previously spent 2 hours daily doing these tasks.",
+   "assistant": "Thank you for sharing your symptoms. Based on your description, it appears that you are experiencing obsessive thoughts and compulsive behaviors, which are characteristic of Obsessive-Compulsive Disorder (OCD). \n\n### Clinical Reasoning:\n\n1. **Findings**: You have a long-standing history of intrusive thoughts related to potential harm to your home, which has escalated in frequency and intensity over the past two months. The significant amount of time (4 hours daily) spent on checking behaviors indicates a marked impairment in your daily functioning.\n\n2. **Likely Diagnosis**: The symptoms you describe align with OCD, where individuals experience obsessions (intrusive thoughts about potential harm) and compulsions (repetitive behaviors aimed at reducing anxiety related to those thoughts).\n\n3. **Possible Complications**: If left untreated, OCD can lead to increased anxiety, social isolation, and a significant decline in quality of life. It may also contribute to other mental health issues, such as depression or generalized anxiety disorder.\n\n4. **Recommended Management**: Treatment typically involves a combination of cognitive-behavioral therapy (CBT), specifically exposure and response prevention (ERP), and possibly medication such as selective serotonin reuptake inhibitors (SSRIs) to help manage symptoms.",
+   "tuples": [
+    {
+     "Symptom": [
+      "recurrent intrusive thoughts about home safety",
+      "compulsive checking behaviors"
+     ],
+     "Diagnosis": [
+      "Obsessive-Compulsive Disorder (OCD)"
+     ],
+     "Complication": [
+      "increased anxiety",
+      "social isolation",
+      "potential depression"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "Obsessive-Compulsive Disorder (OCD)"
+     ],
+     "Treatment-Medication": [
+      "SSRIs"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "Obsessive-Compulsive Disorder (OCD)"
+     ],
+     "Treatment-Other": [
+      "cognitive-behavioral therapy (CBT)",
+      "exposure and response prevention (ERP)"
+     ]
+    }
+   ]
+  },
+  {
+   "user": "I say I cannot keep a job or leave the house very much because of the amount of time I spend checking these things. I have no other history of serious illness and take no medications.",
+   "assistant": "Thank you for providing additional information about your situation. The impact of your symptoms on your ability to maintain employment and engage in daily activities further emphasizes the severity of your condition. \n\n### Clinical Reasoning:\n\n1. **Findings**: Your compulsive checking behaviors are significantly impairing your ability to work and leave the house, indicating that your OCD symptoms are not only distressing but also debilitating. This level of impairment is crucial in understanding the urgency of treatment.\n\n2. **Likely Diagnosis**: The diagnosis of Obsessive-Compulsive Disorder (OCD) remains appropriate, as your symptoms are consistent with the disorder's criteria, particularly the functional impairment caused by the obsessions and compulsions.\n\n3. **Possible Complications**: The inability to maintain a job and engage in social activities can lead to further complications, including financial stress, social withdrawal, and exacerbation of anxiety or depressive symptoms.\n\n4. **Recommended Management**: Given the significant impact on your life, it is essential to pursue treatment promptly. Cognitive-behavioral therapy (CBT) with a focus on exposure and response prevention (ERP) is highly effective for OCD. Additionally, medication such as SSRIs may be beneficial to help reduce the severity of your symptoms.",
+   "tuples": [
+    {
+     "Symptom": [
+      "impairment in job performance and social activities due to compulsive checking"
+     ],
+     "Diagnosis": [
+      "Obsessive-Compulsive Disorder (OCD)"
+     ],
+     "Complication": [
+      "financial stress",
+      "social withdrawal",
+      "exacerbation of anxiety or depression"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "Obsessive-Compulsive Disorder (OCD)"
+     ],
+     "Treatment-Medication": [
+      "SSRIs"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "Obsessive-Compulsive Disorder (OCD)"
+     ],
+     "Treatment-Other": [
+      "cognitive-behavioral therapy (CBT)",
+      "exposure and response prevention (ERP)"
+     ]
+    }
+   ]
+  },
+  {
+   "user": "Physical examination shows no abnormalities. On mental status examination, I have an anxious mood and a sad affect. I am fully oriented. I am not having hallucinations or delusions.",
+   "assistant": "Thank you for providing the results of your examination. The findings from your mental status examination offer valuable insights into your current mental health condition.\n\n### Clinical Reasoning:\n\n1. **Findings**: The physical examination being normal is reassuring, as it suggests that there are no underlying medical conditions contributing to your symptoms. The mental status examination reveals an anxious mood and a sad affect, which may indicate the presence of comorbid anxiety or depressive symptoms alongside your OCD.\n\n2. **Likely Diagnosis**: The diagnosis of Obsessive-Compulsive Disorder (OCD) remains valid. The anxious mood and sad affect could suggest that you may also be experiencing secondary anxiety or depression due to the distress and impairment caused by your OCD symptoms.\n\n3. **Possible Complications**: The presence of anxiety and sadness may lead to further complications, such as major depressive disorder or generalized anxiety disorder, particularly if your OCD symptoms continue to interfere with your daily life and functioning.\n\n4. **Recommended Management**: It is crucial to address both the OCD and any associated mood or anxiety symptoms. In addition to cognitive-behavioral therapy (CBT) and SSRIs, you may benefit from psychotherapy focused on managing anxiety and depressive symptoms. Regular follow-up is essential to monitor your progress and adjust treatment as needed.",
+   "tuples": [
+    {
+     "Symptom": [
+      "anxious mood",
+      "sad affect"
+     ],
+     "Diagnosis": [
+      "Obsessive-Compulsive Disorder (OCD)"
+     ],
+     "Complication": [
+      "secondary anxiety or depression"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "Obsessive-Compulsive Disorder (OCD)"
+     ],
+     "Treatment-Medication": [
+      "SSRIs"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "Obsessive-Compulsive Disorder (OCD)"
+     ],
+     "Treatment-Other": [
+      "cognitive-behavioral therapy (CBT)",
+      "psychotherapy for anxiety and depression"
+     ]
+    }
+   ]
+  },
+  {
+   "user": "My question is: The most effective pharmacotherapy for this patient is an agent that targets which of the following neurotransmitters? (A) γ-Aminobutyric acid (B) Dopamine (C) Glutamate (D) Norepinephrine (E) Serotonin",
+   "assistant": "Thank you for your question regarding the most effective pharmacotherapy for your condition. In the context of Obsessive-Compulsive Disorder (OCD), the most effective pharmacotherapy typically targets serotonin.\n\n### Clinical Reasoning:\n\n1. **Serotonin's Role**: Selective serotonin reuptake inhibitors (SSRIs) are the first-line pharmacological treatment for OCD. These medications work by increasing the levels of serotonin in the brain, which is believed to help alleviate the symptoms of OCD.\n\n2. **Other Neurotransmitters**: While other neurotransmitters like dopamine, norepinephrine, and glutamate play roles in various psychiatric conditions, they are not the primary targets for OCD treatment. γ-Aminobutyric acid (GABA) is primarily involved in inhibitory neurotransmission and is not the main focus for OCD pharmacotherapy.\n\nBased on this reasoning, the answer to your question is:\n\n**(E) Serotonin**",
+   "tuples": [
+    {
+     "Symptom": [
+      "OCD"
+     ],
+     "Diagnosis": [
+      "Obsessive-Compulsive Disorder (OCD)"
+     ],
+     "Treatment-Medication": [
+      "SSRIs targeting serotonin"
+     ]
+    }
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "id": "n0",
+   "type": "Symptom",
+   "label": "recurrent intrusive thoughts about home safety",
+   "aliases": [
+    "recurrent intrusive thoughts about home safety"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n1",
+   "type": "Symptom",
+   "label": "compulsive checking behaviors",
+   "aliases": [
+    "compulsive checking behaviors"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n2",
+   "type": "Diagnosis",
+   "label": "Obsessive-Compulsive Disorder (OCD)",
+   "aliases": [
+    "Obsessive-Compulsive Disorder (OCD)"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n3",
+   "type": "Complication",
+   "label": "increased anxiety",
+   "aliases": [
+    "increased anxiety"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n4",
+   "type": "Complication",
+   "label": "social isolation",
+   "aliases": [
+    "social isolation"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n5",
+   "type": "Complication",
+   "label": "potential depression",
+   "aliases": [
+    "potential depression"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n6",
+   "type": "Treatment-Medication",
+   "label": "SSRIs",
+   "aliases": [
+    "SSRIs",
+    "SSRIs targeting serotonin"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n7",
+   "type": "Treatment-Other",
+   "label": "cognitive-behavioral therapy (CBT)",
+   "aliases": [
+    "cognitive-behavioral therapy (CBT)"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n8",
+   "type": "Treatment-Other",
+   "label": "exposure and response prevention (ERP)",
+   "aliases": [
+    "exposure and response prevention (ERP)"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n9",
+   "type": "Symptom",
+   "label": "impairment in job performance and social activities due to compulsive checking",
+   "aliases": [
+    "impairment in job performance and social activities due to compulsive checking"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n10",
+   "type": "Complication",
+   "label": "financial stress",
+   "aliases": [
+    "financial stress"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n11",
+   "type": "Complication",
+   "label": "social withdrawal",
+   "aliases": [
+    "social withdrawal"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n12",
+   "type": "Complication",
+   "label": "exacerbation of anxiety or depression",
+   "aliases": [
+    "exacerbation of anxiety or depression"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n13",
+   "type": "Symptom",
+   "label": "anxious mood",
+   "aliases": [
+    "anxious mood"
+   ],
+   "first_turn": 2
+  },
+  {
+   "id": "n14",
+   "type": "Symptom",
+   "label": "sad affect",
+   "aliases": [
+    "sad affect"
+   ],
+   "first_turn": 2
+  },
+  {
+   "id": "n15",
+   "type": "Complication",
+   "label": "secondary anxiety or depression",
+   "aliases": [
+    "secondary anxiety or depression"
+   ],
+   "first_turn": 2
+  },
+  {
+   "id": "n16",
+   "type": "Treatment-Other",
+   "label": "psychotherapy for anxiety and depression",
+   "aliases": [
+    "psychotherapy for anxiety and depression"
+   ],
+   "first_turn": 2
+  },
+  {
+   "id": "n17",
+   "type": "Symptom",
+   "label": "OCD",
+   "aliases": [
+    "OCD"
+   ],
+   "first_turn": 3
+  }
+ ],
+ "views": [
+  {
+   "turn": 0,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Symptom",
+     "label": "recurrent intrusive thoughts about home safety",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n2",
+     "type": "Diagnosis",
+     "label": "Obsessive-Compulsive Disorder (OCD)",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n1",
+     "type": "Symptom",
+     "label": "compulsive checking behaviors",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n3",
+     "type": "Complication",
+     "label": "increased anxiety",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n4",
+     "type": "Complication",
+     "label": "social isolation",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n5",
+     "type": "Complication",
+     "label": "potential depression",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n6",
+     "type": "Treatment-Medication",
+     "label": "SSRIs",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n7",
+     "type": "Treatment-Other",
+     "label": "cognitive-behavioral therapy (CBT)",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n8",
+     "type": "Treatment-Other",
+     "label": "exposure and response prevention (ERP)",
+     "current": true,
+     "new": true
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n2",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n2",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n3",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n6",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n7",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n8",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "turn": 1,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Symptom",
+     "label": "recurrent intrusive thoughts about home safety",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n2",
+     "type": "Diagnosis",
+     "label": "Obsessive-Compulsive Disorder (OCD)",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n1",
+     "type": "Symptom",
+     "label": "compulsive checking behaviors",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n3",
+     "type": "Complication",
+     "label": "increased anxiety",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n4",
+     "type": "Complication",
+     "label": "social isolation",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n5",
+     "type": "Complication",
+     "label": "potential depression",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n6",
+     "type": "Treatment-Medication",
+     "label": "SSRIs",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n7",
+     "type": "Treatment-Other",
+     "label": "cognitive-behavioral therapy (CBT)",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n8",
+     "type": "Treatment-Other",
+     "label": "exposure and response prevention (ERP)",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n9",
+     "type": "Symptom",
+     "label": "impairment in job performance and social activities due to compulsive checking",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n10",
+     "type": "Complication",
+     "label": "financial stress",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n11",
+     "type": "Complication",
+     "label": "social withdrawal",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n12",
+     "type": "Complication",
+     "label": "exacerbation of anxiety or depression",
+     "current": true,
+     "new": true
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n2",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n2",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n3",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n4",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n5",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n6",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n7",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n8",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n9",
+     "target": "n2",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n10",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n11",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n12",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "turn": 2,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Symptom",
+     "label": "recurrent intrusive thoughts about home safety",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n2",
+     "type": "Diagnosis",
+     "label": "Obsessive-Compulsive Disorder (OCD)",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n1",
+     "type": "Symptom",
+     "label": "compulsive checking behaviors",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n3",
+     "type": "Complication",
+     "label": "increased anxiety",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n4",
+     "type": "Complication",
+     "label": "social isolation",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n5",
+     "type": "Complication",
+     "label": "potential depression",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n6",
+     "type": "Treatment-Medication",
+     "label": "SSRIs",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n7",
+     "type": "Treatment-Other",
+     "label": "cognitive-behavioral therapy (CBT)",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n8",
+     "type": "Treatment-Other",
+     "label": "exposure and response prevention (ERP)",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n9",
+     "type": "Symptom",
+     "label": "impairment in job performance and social activities due to compulsive checking",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n10",
+     "type": "Complication",
+     "label": "financial stress",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n11",
+     "type": "Complication",
+     "label": "social withdrawal",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n12",
+     "type": "Complication",
+     "label": "exacerbation of anxiety or depression",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n13",
+     "type": "Symptom",
+     "label": "anxious mood",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n14",
+     "type": "Symptom",
+     "label": "sad affect",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n15",
+     "type": "Complication",
+     "label": "secondary anxiety or depression",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n16",
+     "type": "Treatment-Other",
+     "label": "psychotherapy for anxiety and depression",
+     "current": true,
+     "new": true
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n2",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n2",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n3",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n4",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n5",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n6",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n7",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n8",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n9",
+     "target": "n2",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n10",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n11",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n12",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n13",
+     "target": "n2",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n14",
+     "target": "n2",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n15",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n16",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "turn": 3,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Symptom",
+     "label": "recurrent intrusive thoughts about home safety",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n2",
+     "type": "Diagnosis",
+     "label": "Obsessive-Compulsive Disorder (OCD)",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n1",
+     "type": "Symptom",
+     "label": "compulsive checking behaviors",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n3",
+     "type": "Complication",
+     "label": "increased anxiety",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n4",
+     "type": "Complication",
+     "label": "social isolation",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n5",
+     "type": "Complication",
+     "label": "potential depression",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n6",
+     "type": "Treatment-Medication",
+     "label": "SSRIs",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n7",
+     "type": "Treatment-Other",
+     "label": "cognitive-behavioral therapy (CBT)",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n8",
+     "type": "Treatment-Other",
+     "label": "exposure and response prevention (ERP)",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n9",
+     "type": "Symptom",
+     "label": "impairment in job performance and social activities due to compulsive checking",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n10",
+     "type": "Complication",
+     "label": "financial stress",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n11",
+     "type": "Complication",
+     "label": "social withdrawal",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n12",
+     "type": "Complication",
+     "label": "exacerbation of anxiety or depression",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n13",
+     "type": "Symptom",
+     "label": "anxious mood",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n14",
+     "type": "Symptom",
+     "label": "sad affect",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n15",
+     "type": "Complication",
+     "label": "secondary anxiety or depression",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n16",
+     "type": "Treatment-Other",
+     "label": "psychotherapy for anxiety and depression",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n17",
+     "type": "Symptom",
+     "label": "OCD",
+     "current": true,
+     "new": true
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n2",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n2",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n3",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n4",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n5",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n6",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n7",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n8",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n9",
+     "target": "n2",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n10",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n11",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n12",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n13",
+     "target": "n2",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n14",
+     "target": "n2",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n15",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n16",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n17",
+     "target": "n2",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": []
+  }
+ ],
+ "evidence": {
+  "n0": {
+   "element": "recurrent intrusive thoughts about home safety",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C1821627",
+    "name": "Recognizes safety needs in the home",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "recurrent intrusive thoughts about home safety causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "When OCD makes you afraid to leave your home",
+      "snippet": "Most often, these triggers and obsessions revolve around harm coming to themselves or others, self-control (urges), contamination, and other ...",
+      "link": "https://www.treatmyocd.com/blog/when-ocd-makes-you-afraid-to-leave-your-home",
+      "domain": "treatmyocd.com"
+     },
+     {
+      "title": "Obsessive-Compulsive Disorder: When Unwanted Thoughts or Repetitive Behaviors Take Over - National Institute of Mental Health (NIMH)",
+      "snippet": "Obsessive-compulsive disorder (OCD) is a long-lasting disorder in which a person experiences uncontrollable and recurring thoughts (obsessions), engages in ...",
+      "link": "https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over",
+      "domain": "nimh.nih.gov"
+     },
+     {
+      "title": "How do I get over home invasion obsession?",
+      "snippet": null,
+      "link": "https://www.reddit.com/r/OCDRecovery/comments/1qyzwga/how_do_i_get_over_home_invasion_obsession/",
+      "domain": "reddit.com"
+     },
+     {
+      "title": "Compulsion reinforced and now intrusive thoughts are severe- any advice",
+      "snippet": null,
+      "link": "https://www.reddit.com/r/OCD/comments/10q3b11/compulsion_reinforced_and_now_intrusive_thoughts/",
+      "domain": "reddit.com"
+     },
+     {
+      "title": "Overcoming Harm OCD",
+      "snippet": "Having unwanted thoughts with violent content is a totally normal part of how the brain works and people with and without OCD have these ...",
+      "link": "https://adaa.org/learn-from-us/from-the-experts/blog-posts/consumer/overcoming-harm-ocd",
+      "domain": "adaa.org"
+     }
+    ]
+   }
+  },
+  "n1": {
+   "element": "compulsive checking behaviors",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C0475504",
+    "name": "Preschool behavior check list",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "compulsive checking behaviors causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Identifying Obsessive Behaviors | Signs of OCD",
+      "snippet": "Seeking Constant checking, seeking reassurance, or repeatedly asking for validation are common compulsions seen in individuals with OCD. ...",
+      "link": "https://lightheartassociates.com/psychology-blog/identifying-obsessive-behaviors/",
+      "domain": "lightheartassociates.com"
+     },
+     {
+      "title": "Checking compulsions in OCD #BABCP2022",
+      "snippet": "People with OCD do not have a general deficit that produces checking, but rather checking emerges when important context factors are present ...",
+      "link": "https://www.nationalelfservice.net/mental-health/ocd/checking-compulsions-ocd/",
+      "domain": "nationalelfservice.net"
+     },
+     {
+      "title": "Obsessive compulsive disorder (OCD)",
+      "snippet": "What causes OCD? · family history – if a relative has OCD, you may be more at risk of developing it. · stressful life events such as being bullied ...",
+      "link": "https://www.mentalhealth.org.uk/explore-mental-health/a-z-topics/obsessive-compulsive-disorder-ocd",
+      "domain": "mentalhealth.org.uk"
+     },
+     {
+      "title": "How to Stop Checking OCD? Obsessive-Compulsive Disorder ...",
+      "snippet": "Much of the symptoms of checking OCD stem from fear and anxiety. Usually, the symptoms appear when a particular event occurs or a thought that triggers this ...",
+      "link": "https://accesscbt.co.uk/how-to-stop-checking-ocd/",
+      "domain": "accesscbt.co.uk"
+     },
+     {
+      "title": "Overcoming Compulsive Checking (Part 2)",
+      "snippet": "In part two of this series Drs. Sally Winston and Martin Seif discuss intrusive thoughts, compulsive thoughts, and compulsive checking. anxiety ...",
+      "link": "https://www.youtube.com/watch?v=j4rA1V3Jz3I",
+      "domain": "youtube.com"
+     }
+    ]
+   }
+  },
+  "n2": {
+   "element": "Obsessive-Compulsive Disorder (OCD)",
+   "type": "Diagnosis",
+   "umls": {
+    "cui": "C0028768",
+    "name": "Obsessive-Compulsive Disorder",
+    "definition": "A mental disorder characterized by recurrent, persistent obsessions or compulsions. Obsessions are the intrusive ideas, thoughts, or images that are experienced as senseless or repugnant. Compulsions are repetitive and seemingly purposeful behavior which the individual generally recognizes as senseless and from which the individual does not derive pleasure although it may provide a release from tension.",
+    "definition_source": "MSH",
+    "related": {
+     "may_be_treated_by": [
+      "fluoxetine",
+      "paroxetine mesylate",
+      "paroxetine hydrochloride, hemihydrate",
+      "paroxetine hydrochloride",
+      "venlafaxine hydrochloride",
+      "sertraline hydrochloride",
+      "fluvoxamine maleate",
+      "fluoxetine hydrochloride"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "Obsessive-Compulsive Disorder (OCD) diagnosis and treatment",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Obsessive-compulsive disorder (OCD) - Diagnosis and treatment",
+      "snippet": "The two main treatments for OCD are psychotherapy and medicines. Psychotherapy also is known as talk therapy. Often, a mix of both treatments ...",
+      "link": "https://www.mayoclinic.org/diseases-conditions/obsessive-compulsive-disorder/diagnosis-treatment/drc-20354438",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Obsessive-Compulsive Disorder: Diagnosis and Management | AFP",
+      "snippet": "by JN FENSKE · 2015 · Cited by 147 — Recommended first-line therapies are cognitive behavior therapy, specifically exposure and response prevention, and/or a selective role in ...",
+      "link": "https://www.aafp.org/afp/2015/1115/p896",
+      "domain": "aafp.org"
+     },
+     {
+      "title": "Obsessive-Compulsive Disorder (OCD)",
+      "snippet": "Obsessive-compulsive disorder (OCD) involves ongoing intrusive thoughts and urges to repeat certain behaviors to relieve anxiety.",
+      "link": "https://my.clevelandclinic.org/health/diseases/9490-ocd-obsessive-compulsive-disorder",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Obsessive-compulsive disorder: diagnosis and treatment",
+      "snippet": "by WK Goodman · 1999 · Cited by 165 — The backbone of pharmacologic treatment for OCD is a 10- to 12-week trial with a selective serotonin reuptake inhibitor (SSRI) in adequate doses.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/10487253/",
+      "domain": "pubmed.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "OCD Treatment Guide: Best Evidence-Based Therapies, Medications, and New Advances",
+      "snippet": "Start with first-line treatments like ERP therapy and SRI medications, as these have the strongest evidence for success. If additional support is needed, second ...",
+      "link": "https://iocdf.org/about-ocd/ocd-treatment-guide/",
+      "domain": "iocdf.org"
+     }
+    ]
+   }
+  },
+  "n3": {
+   "element": "increased anxiety",
+   "type": "Complication",
+   "umls": {
+    "cui": "C5915274",
+    "name": "Monitor for increased anxiety and depression",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "increased anxiety",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Anxiety disorders - Symptoms and causes",
+      "snippet": "Generalized anxiety disorder includes persistent and excessive anxiety and worry about activities or events — even ordinary, routine issues. The ...",
+      "link": "https://www.mayoclinic.org/diseases-conditions/anxiety/symptoms-causes/syc-20350961",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Change in my anxiety's physical symptoms. anyone else?",
+      "snippet": null,
+      "link": "https://connect.mayoclinic.org/discussion/change-in-anxiety-symptoms/",
+      "domain": "connect.mayoclinic.org"
+     },
+     {
+      "title": "Why does EVERYTHING make me anxious and panic?",
+      "snippet": null,
+      "link": "https://www.reddit.com/r/Anxiety/comments/1e1yuxz/why_does_everything_make_me_anxious_and_panic/",
+      "domain": "reddit.com"
+     },
+     {
+      "title": "Random spikes of anxiety/panic that I can't explain",
+      "snippet": null,
+      "link": "https://www.reddit.com/r/MentalHealthUK/comments/14p4cj6/random_spikes_of_anxietypanic_that_i_cant_explain/",
+      "domain": "reddit.com"
+     },
+     {
+      "title": "Generalized Anxiety Disorder: What You Need to Know - National Institute of Mental Health",
+      "snippet": "What are the signs and symptoms of generalized anxiety disorder? · Worry excessively about everyday things · Have trouble controlling their worries or feelings of ...",
+      "link": "https://www.nimh.nih.gov/health/publications/generalized-anxiety-disorder-gad",
+      "domain": "nimh.nih.gov"
+     }
+    ]
+   }
+  },
+  "n4": {
+   "element": "social isolation",
+   "type": "Complication",
+   "umls": {
+    "cui": "C0037421",
+    "name": "Social isolation",
+    "definition": "The separation of individuals or groups resulting in the lack of or minimizing of social contact and/or communication. This separation may be accomplished by physical separation, by social barriers and by psychological mechanisms. In the latter, there may be interaction but no real communication.",
+    "definition_source": "MSH",
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "social isolation",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Health Effects of Social Isolation and Loneliness",
+      "snippet": "Social isolation is not having relationships, contact with, or support from others. Loneliness is the feeling of being alone, disconnected, ...",
+      "link": "https://www.cdc.gov/social-connectedness/risk-factors/index.html",
+      "domain": "cdc.gov"
+     },
+     {
+      "title": "Social isolation",
+      "snippet": "Social isolation is a state of complete or near-complete lack of contact between an individual and society. It differs from loneliness, which reflects temporary ...",
+      "link": "https://en.wikipedia.org/wiki/Social_isolation",
+      "domain": "en.wikipedia.org"
+     },
+     {
+      "title": "Loneliness and Social Isolation — Tips for Staying Connected",
+      "snippet": "Learn about loneliness and social isolation in older adults and get tips on how to stay connected.",
+      "link": "https://www.nia.nih.gov/health/loneliness-and-social-isolation/loneliness-and-social-isolation-tips-staying-connected",
+      "domain": "nia.nih.gov"
+     },
+     {
+      "title": "Social Isolation and Loneliness",
+      "snippet": "Social isolation and loneliness are widespread, with around 16% of people worldwide – one in six – experiencing loneliness. While the latest estimates suggest ...",
+      "link": "https://www.who.int/teams/social-determinants-of-health/demographic-change-and-healthy-ageing/social-isolation-and-loneliness",
+      "domain": "who.int"
+     },
+     {
+      "title": "CE corner: The risks of social isolation",
+      "snippet": "Social isolation and chronic loneliness place individuals at much greater risk for a variety of diseases, as well as for premature mortality. Loneliness is ...",
+      "link": "https://www.apa.org/monitor/2019/05/ce-corner-isolation",
+      "domain": "apa.org"
+     }
+    ]
+   }
+  },
+  "n5": {
+   "element": "potential depression",
+   "type": "Complication",
+   "umls": {
+    "cui": "C4085311",
+    "name": "Depression - recess",
+    "definition": "An area that is sunken; lower than the surrounding surface.",
+    "definition_source": "NCI",
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "potential depression",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Depression: What It Is, Symptoms, Types & Treatment",
+      "snippet": "Depression is a common mental health condition that causes ongoing sadness, low energy and loss of interest. It affects daily life but is ...",
+      "link": "https://my.clevelandclinic.org/health/diseases/9290-depression",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Depression (major depressive disorder) - Symptoms and causes",
+      "snippet": "Depression is a mood disorder that causes a persistent feeling of sadness and loss of interest. Also called major depressive disorder or ...",
+      "link": "https://www.mayoclinic.org/diseases-conditions/depression/symptoms-causes/syc-20356007",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "What makes people depressed when there's no reason to be sad?",
+      "snippet": null,
+      "link": "https://www.reddit.com/r/mentalhealth/comments/17kckvj/what_makes_people_depressed_when_theres_no_reason/",
+      "domain": "reddit.com"
+     },
+     {
+      "title": "i feel like i may have depression, but i'm not sure. what do i do?",
+      "snippet": null,
+      "link": "https://www.reddit.com/r/depression_help/comments/17vvba7/i_feel_like_i_may_have_depression_but_im_not_sure/",
+      "domain": "reddit.com"
+     },
+     {
+      "title": "What are the signs and symptoms of depression that may indicate the need for psychiatric help?",
+      "snippet": null,
+      "link": "https://www.quora.com/What-are-the-signs-and-symptoms-of-depression-that-may-indicate-the-need-for-psychiatric-help",
+      "domain": "quora.com"
+     }
+    ]
+   }
+  },
+  "n6": {
+   "element": "SSRIs",
+   "type": "Treatment-Medication",
+   "umls": {
+    "cui": "C0143526",
+    "name": "SsrI endonuclease",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [
+    {
+     "condition": "concurrent use of MAOIs",
+     "level": "contraindicated",
+     "source": "Web (ncbi.nlm.nih.gov)"
+    },
+    {
+     "condition": "concurrent use of linezolid",
+     "level": "contraindicated",
+     "source": "Web (ncbi.nlm.nih.gov)"
+    },
+    {
+     "condition": "other medications that increase serotonin levels",
+     "level": "contraindicated",
+     "source": "Web (ncbi.nlm.nih.gov)"
+    },
+    {
+     "condition": "bipolar disorder in a manic phase",
+     "level": "caution",
+     "source": "Web (www2.hse.ie)"
+    },
+    {
+     "condition": "bleeding disorder",
+     "level": "caution",
+     "source": "Web (www2.hse.ie)"
+    },
+    {
+     "condition": "known hypersensitivities",
+     "level": "caution",
+     "source": "Web (ncbi.nlm.nih.gov)"
+    },
+    {
+     "condition": "taking other psychotropic medications",
+     "level": "caution",
+     "source": "Web (ncbi.nlm.nih.gov)"
+    },
+    {
+     "condition": "children, teenagers and young adults under 25",
+     "level": "caution",
+     "source": "Web (mayoclinic.org)"
+    }
+   ],
+   "web": {
+    "query": "SSRIs contraindications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Selective Serotonin Reuptake Inhibitors - StatPearls - NCBI Bookshelf - NIH",
+      "snippet": "by A Chu · 2023 · Cited by 303 — SSRIs are contraindicated with the concurrent use of MAOIs, linezolid, and other medications that increase serotonin levels and could put ...",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK554406/",
+      "domain": "ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Selective serotonin reuptake inhibitors (SSRIs)",
+      "snippet": "In some cases, children, teenagers and young adults under 25 may have an increase in suicidal thoughts or behavior when taking antidepressants. This may be more ...",
+      "link": "https://www.mayoclinic.org/diseases-conditions/depression/in-depth/ssris/art-20044825",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Who can and cannot take antidepressants",
+      "snippet": "SSRIs may not be suitable if you have: bipolar disorder and you're in a manic phase (a period where you're extremely excitable) a bleeding disorder,",
+      "link": "https://www2.hse.ie/medicines/antidepressants/who-can-and-cannot-take-antidepressants/",
+      "domain": "www2.hse.ie"
+     },
+     {
+      "title": "Antidepressants - StatPearls - NCBI Bookshelf - NIH",
+      "snippet": "by ZM Sheffler · 2023 · Cited by 188 — Antidepressants should be used cautiously in patients with known hypersensitivities and in those taking other psychotropic medications. SSRIs ...",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK538182/",
+      "domain": "ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "9 SSRI Interactions Your Should Know About",
+      "snippet": "9 SSRI Interactions: Blood Thinners, Ibuprofen, and More · 1. Blood thinners · 2. NSAIDs like ibuprofen · 3. Other antidepressants · 4. Triptan ...",
+      "link": "https://www.goodrx.com/classes/ssris/interactions?srsltid=AY6E961vD-HFJQsZVPLWOKlJe0MzTaHVeQgYQ0LXzOoAma-ig8d-SNLF",
+      "domain": "goodrx.com"
+     }
+    ]
+   }
+  },
+  "n7": {
+   "element": "cognitive-behavioral therapy (CBT)",
+   "type": "Treatment-Other",
+   "umls": {
+    "cui": "C3714357",
+    "name": "Cognitive behavioral theory",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "cognitive-behavioral therapy (CBT) indications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "What Is Cognitive Behavioral Therapy?",
+      "snippet": "CBT can be used to treat include schizophrenia, bipolar disorders, substance abuse, eating disorders, PTSD, depression, phobias, and anxiety ...",
+      "link": "https://www.nycpsychiatricassociates.com/post/what-is-cognitive-behavioral-therapy",
+      "domain": "nycpsychiatricassociates.com"
+     },
+     {
+      "title": "Cognitive Behavioral Therapy 101: What It Is and Who It Helps",
+      "snippet": "It's been proven effective for a range of mental health conditions, including: Anxiety and depression Obsessive-compulsive disorder (OCD) Post-traumatic stress ...",
+      "link": "https://www.manhattanpsychologygroup.com/blog/cognitive-behavioral-therapy-101/",
+      "domain": "manhattanpsychologygroup.com"
+     },
+     {
+      "title": "Uses and Benefits of Cognitive Behavioral Therapy (CBT)",
+      "snippet": "CBT effectively treats depression, anxiety disorders, eating disorders, substance abuse, and personality disorders in people of all ages.",
+      "link": "https://newenglandmedicalgroup.com/benefits-of-cbt-therapy/",
+      "domain": "newenglandmedicalgroup.com"
+     },
+     {
+      "title": "6 Conditions CBT Is Effective For Treating - Dean Aman LPCMH, LLC",
+      "snippet": "CBT has also shown to be effective for treating borderline personality disorder, phobias, even chronic pain and sleep problems.",
+      "link": "https://www.deanaman.com/6-conditions-cbt-effective-treating/",
+      "domain": "deanaman.com"
+     },
+     {
+      "title": "What is CBT?",
+      "snippet": "CBT is a structured, applied to a wide range of mental health conditions including anxiety, depression, obsessive-compulsive disorder",
+      "link": "https://ibhps.com/cbt-overview/",
+      "domain": "ibhps.com"
+     }
+    ]
+   }
+  },
+  "n8": {
+   "element": "exposure and response prevention (ERP)",
+   "type": "Treatment-Other",
+   "umls": {
+    "cui": "C2700409",
+    "name": "prevention aspects",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "exposure and response prevention (ERP) indications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "International OCD Foundation | Exposure and Response Prevention (ERP)",
+      "snippet": "Exposure and Response Prevention refers to practicing confronting the thoughts, images, objects, and situations that make you anxious & provoke obsessions.",
+      "link": "https://iocdf.org/about-ocd/treatment/erp/",
+      "domain": "iocdf.org"
+     },
+     {
+      "title": "Exposure & Response Prevention (ERP) Therapy: What It Is",
+      "snippet": "ERP therapy helps you face fears and resist rituals in a gradual, supportive way. It's helpful for OCD and other anxiety disorders.",
+      "link": "https://my.clevelandclinic.org/health/treatments/erp-therapy",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Exposure and response prevention for obsessive-compulsive disorder: A review and new directions - PMC - NIH",
+      "snippet": "by DM Hezel · 2019 · Cited by 311 — ERP can be conducted at varying levels of intensity, including outpatient, partial hospitalization, and residential treatment settings, depending on the ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6343408/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Exposure and Response Prevention (ERP)",
+      "snippet": "Exposure and response prevention (ERP) is a form of cognitive behavioral therapy (CBT) that is widely used in the treatment of OCD.",
+      "link": "https://iocdf.org/about-ocd/ocd-treatment-guide/erp/",
+      "domain": "iocdf.org"
+     },
+     {
+      "title": "Exposure and Response Prevention",
+      "snippet": "by M Chellingsworth · 2010 · Cited by 2 — Exposure and response prevention (ERP) is an evidence-based, treatment for people experiencing OCD and it is",
+      "link": "https://www.elft.nhs.uk/sites/default/files/2022-05/exposure-and-response-prevention.pdf",
+      "domain": "elft.nhs.uk"
+     }
+    ]
+   }
+  },
+  "n9": {
+   "element": "impairment in job performance and social activities due to compulsive checking",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C0424285",
+    "name": "Compulsive checking",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "impairment in job performance and social activities due to compulsive checking causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "The effects of OCD on work, school, and social functioning",
+      "snippet": "Not only can the effects of living with obsessive-compulsive disorder impact work performance, there may be specific obsessions, compulsions ...",
+      "link": "https://papsychotherapy.org/blogs/the-effects-of-ocd-on-work-school-and-social-functioning",
+      "domain": "papsychotherapy.org"
+     },
+     {
+      "title": "The Etiology, Assessment and Treatment of Compulsive Checking: A Review - PMC",
+      "snippet": "by S Guo · 2025 · Cited by 7 — In terms of etiology, research shows that anxiety, uncertainty and inflated responsibility elicit checking, which in turn negatively impact ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12126976/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Obsessive Compulsive Disorder (OCD)",
+      "snippet": "Obsessive compulsive disorder (OCD) is a mental health disorder comprising persistent, upsetting thoughts (obsessions) and the use of rituals or repetitive ...",
+      "link": "https://askjan.org/disabilities/Obsessive-Compulsive-Disorder-OCD.cfm",
+      "domain": "askjan.org"
+     },
+     {
+      "title": "The social impact of OCD",
+      "snippet": "Obsessive-compulsive disorder (OCD) can have far-reaching social consequences, significantly disrupting relationships, work performance, and ...",
+      "link": "https://www.medicalnewstoday.com/articles/social-impact-of-ocd",
+      "domain": "medicalnewstoday.com"
+     },
+     {
+      "title": "To Assess Functional Disability in Terms of Work, Social, Family Responsibilities and Quality of Life in Patients with OCD, A Cross - Impactfactor",
+      "snippet": "Individuals with OCD frequently miss work due. Job-related impairment is particularly severe for individuals in high-stress or detail-oriented ...",
+      "link": "https://impactfactor.org/PDF/IJDDT/16/IJDDT,Vol16,Issue5s,Article22.pdf",
+      "domain": "impactfactor.org"
+     }
+    ]
+   }
+  },
+  "n10": {
+   "element": "financial stress",
+   "type": "Complication",
+   "umls": {
+    "cui": "C5392146",
+    "name": "Financial Stress",
+    "definition": "Stress arising from personal financial concerns. (www.cancer.gov/publications/dictionaries/cancer-terms/def/financial-stress).",
+    "definition_source": "MSH",
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "financial stress",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Financial stress is making us mentally and physically ill. Here's how to cope",
+      "snippet": "Financial stress is making us mentally and physically ill. Here's how to cope. Years ago, I received a surprise in the mail: a $500 bill for a ...",
+      "link": "https://finhealthnetwork.org/financial-stress-is-making-us-mentally-and-physically-ill-heres-how-to-cope/",
+      "domain": "finhealthnetwork.org"
+     },
+     {
+      "title": "Financial Stress | Symptoms & Treatment Options",
+      "snippet": "Financial stress describes any negative emotions that result from the topic of money management. Therapists who specialize in financial stress can help ...",
+      "link": "https://zencare.co/mental-health/financial-stress",
+      "domain": "zencare.co"
+     },
+     {
+      "title": "How to tackle financial stress - NH Business Review",
+      "snippet": "Write down your three biggest money challenges so you know what you're up against. Whether it's making your monthly bill payments.",
+      "link": "https://read.nhbr.com/nh-business-review/2020/07/17/?article=3503883",
+      "domain": "read.nhbr.com"
+     },
+     {
+      "title": "Personal Financial Stress and Well-Being",
+      "snippet": "8 Steps to Improve Your Financial Wellness · 1. Take Control · 2. Organize Your Accounts · 3. Create a Budget · 4. Manage Your Debts · 5. Deal ...",
+      "link": "https://www.mindtools.com/azslcap/personal-financial-stress-and-well-being/",
+      "domain": "mindtools.com"
+     },
+     {
+      "title": "How to Reduce Money Stress This Fall",
+      "snippet": "Top money stressors include: Not having enough in emergency savings or retirement accounts. Asking about a 401(k) loan. Requesting a cash ...",
+      "link": "https://go.hfcu.org/blog/money-and-finances-are-top-reasons-for-stress",
+      "domain": "go.hfcu.org"
+     }
+    ]
+   }
+  },
+  "n11": {
+   "element": "social withdrawal",
+   "type": "Complication",
+   "umls": {
+    "cui": "C0424095",
+    "name": "Social withdrawal",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "social withdrawal",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "What Causes Social Withdrawal?",
+      "snippet": "Social withdrawal involves a retreat from social engagement and activities. It can be a sign of a mental health problem, but other factors ...",
+      "link": "https://www.verywellmind.com/what-causes-social-withdrawal-7095469",
+      "domain": "verywellmind.com"
+     },
+     {
+      "title": "What Causes Social Withdrawal?",
+      "snippet": "What Causes People to Withdraw? · Low self-esteem · Shame · Sadness · Feeling vulnerable · Anger · Feeling isolated · Previous relationship ...",
+      "link": "https://www.verywellhealth.com/social-withdrawal-5220449",
+      "domain": "verywellhealth.com"
+     },
+     {
+      "title": "Former shut-ins or socially withdrawn individuals, what was the turning point that made you decide to make a change?",
+      "snippet": null,
+      "link": "https://www.reddit.com/r/ask/comments/1hxmu4f/former_shutins_or_socially_withdrawn_individuals/",
+      "domain": "reddit.com"
+     },
+     {
+      "title": "Anyone else reclusive? I think my severe social withdrawal basically boils down to not having a stable sense of self",
+      "snippet": null,
+      "link": "https://www.reddit.com/r/emotionalneglect/comments/1t4j3vg/anyone_else_reclusive_i_think_my_severe_social/",
+      "domain": "reddit.com"
+     },
+     {
+      "title": "Is there a cure for being socially withdrawn?",
+      "snippet": null,
+      "link": "https://www.quora.com/Is-there-a-cure-for-being-socially-withdrawn",
+      "domain": "quora.com"
+     }
+    ]
+   }
+  },
+  "n12": {
+   "element": "exacerbation of anxiety or depression",
+   "type": "Complication",
+   "umls": {
+    "cui": "C5890180",
+    "name": "Anxiety or depression score",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "exacerbation of anxiety or depression",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Mental Health Conditions: Depression and Anxiety",
+      "snippet": "Anxiety disorders often go hand in hand with depression. People who have anxiety disorders struggle with intense and uncontrollable feelings of anxiety, fear, ...",
+      "link": "https://www.cdc.gov/tobacco/campaign/tips/diseases/depression-anxiety.html",
+      "domain": "cdc.gov"
+     },
+     {
+      "title": "Impact of exacerbation of COPD on anxiety and depression symptoms ...",
+      "snippet": "by J Gianjoppe-Santos · Cited by 9 — Stable and post-exacerbated patients present psychosocial symptoms, such as anxiety and depression, which intensifies the inactivity cycle.",
+      "link": "https://publications.ersnet.org/content/erj/46/suppl59/PA3306",
+      "domain": "publications.ersnet.org"
+     },
+     {
+      "title": "In COPD With Depression/Anxiety, Worse Exacerbation Rates, ...",
+      "snippet": "Patients with COPD and depression/anxiety have significantly increased respiratory symptoms and exacerbation rates.",
+      "link": "https://www.pulmonologyadvisor.com/news/more-exacerbations-worse-symptoms-in-copd-with-depression-anxiety/",
+      "domain": "pulmonologyadvisor.com"
+     },
+     {
+      "title": "Impact of anxiety and depression on chronic obstructive pulmonary ...",
+      "snippet": "by C Laurin · 2012 · Cited by 295 — This article reviews the current literature and quantifies the prospective impact of anxiety and depression on exacerbation risk in patients with COPD. The ...",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/22246177/",
+      "domain": "pubmed.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Anxiety and Depression Association of America, ADAA | Anxiety and ...",
+      "snippet": "ADAA is an international nonprofit membership organization dedicated to the prevention, treatment, and cure of anxiety, depression, OCD, PTSD, ...",
+      "link": "https://adaa.org/",
+      "domain": "adaa.org"
+     }
+    ]
+   }
+  },
+  "n13": {
+   "element": "anxious mood",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C2239195",
+    "name": "Anxious mood",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "anxious mood causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Anxiety disorders - Symptoms and causes",
+      "snippet": "Life experiences such as traumatic events appear to trigger anxiety disorders. Inherited traits also can be a factor. Examples of medical ...",
+      "link": "https://www.mayoclinic.org/diseases-conditions/anxiety/symptoms-causes/syc-20350961",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Anxiety Disorders: Causes, Symptoms, Treatment & Types",
+      "snippet": "Experiencing a lot of stress over a long period can contribute to an anxiety disorder. Experiencing a traumatic event can also trigger anxiety ...",
+      "link": "https://my.clevelandclinic.org/health/diseases/9536-anxiety-disorders",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "What causes anxiety?",
+      "snippet": "What causes anxiety? · Social isolation · Childhood trauma · Negative life events · Societal pressures · Lack of access to mental health resources and support.",
+      "link": "https://www.mentalhealth.org.uk/our-work/public-engagement/mental-health-awareness-week/anxiety-report/what-causes-anxiety",
+      "domain": "mentalhealth.org.uk"
+     },
+     {
+      "title": "Mental Health Conditions: Depression and Anxiety | Overviews of Diseases/Conditions | Tips From Former Smokers",
+      "snippet": "Experiencing traumatic or stressful events, such as physical or sexual abuse, the death of a loved one, or financial problems; Going through a major life change ...",
+      "link": "https://www.cdc.gov/tobacco/campaign/tips/diseases/depression-anxiety.html",
+      "domain": "cdc.gov"
+     },
+     {
+      "title": "Anxiety disorders",
+      "snippet": "Anxiety disorders, like other mental health conditions, result from a complex interaction of social, psychological and biological factors.",
+      "link": "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders",
+      "domain": "who.int"
+     }
+    ]
+   }
+  },
+  "n14": {
+   "element": "sad affect",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C2219477",
+    "name": "sad affect",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "sad affect causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "What Causes Emotional Numbness? Symptoms & Help",
+      "snippet": "Can Other Mental Health Conditions Cause Emotional Numbness? · Depression · Depersonalization-Derealization Disorder · Anxiety · Schizophrenia.",
+      "link": "https://missionconnectionhealthcare.com/mental-health-symptoms/emotional-behavioral/emotional-numbness/",
+      "domain": "missionconnectionhealthcare.com"
+     },
+     {
+      "title": "Emotional Numbness: Causes, Signs and How to Cope",
+      "snippet": "When your brain is exposed to overwhelming stress, trauma, or prolonged pressure, it may reduce emotional intensity to protect you. This ...",
+      "link": "https://www.annabellepsychology.com/articles-and-guides/emotional-numbness-causes-and-support",
+      "domain": "annabellepsychology.com"
+     },
+     {
+      "title": "5 Reasons Why People May Feel Nothing",
+      "snippet": "Here are five common causes of dissociation: Trauma. an accident, injury, or illness. Crippling anxiety. Drug and alcohol abuse. Post Traumatic ...",
+      "link": "https://www.psychologytoday.com/us/blog/when-kids-call-the-shots/202012/5-reasons-why-people-may-feel-nothing",
+      "domain": "psychologytoday.com"
+     },
+     {
+      "title": "We need to make progress on blunted affect: A commentary - PMC",
+      "snippet": "by T Cowan · 2024 · Cited by 4 — Three factors impede advancement in understanding and treating blunted affect: collapsing across all negative symptoms, unknown mechanisms, and ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11285721/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Situational Depression: What You Should Know",
+      "snippet": "What Causes Situational Depression · Car accident · Divorce · Experiencing a crime · Family problems · Global pandemic like COVID-19 · Having a baby · Illness or ...",
+      "link": "https://www.webmd.com/depression/situational-depression",
+      "domain": "webmd.com"
+     }
+    ]
+   }
+  },
+  "n15": {
+   "element": "secondary anxiety or depression",
+   "type": "Complication",
+   "umls": {
+    "cui": "C5890180",
+    "name": "Anxiety or depression score",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "secondary anxiety or depression",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Secondary depression in severe anxiety disorders - PMC - NIH",
+      "snippet": "by SM Meier · 2015 · Cited by 133 — Our study confirms that patients with severe anxiety disorders are at an increased risk of depression. An increased risk of depression and ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5087327/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "VA Secondary Conditions to Depression and Disability Benefits",
+      "snippet": "Depression can result in a number of secondary conditions for which veterans can receive a VA rating. Learn more here or call 800-544-9144.",
+      "link": "https://cck-law.com/blog/secondary-conditions-to-depression-va-disability/",
+      "domain": "cck-law.com"
+     },
+     {
+      "title": "Mental Health Conditions: Depression and Anxiety",
+      "snippet": "Anxiety disorders often go hand in hand with depression. People who have anxiety disorders struggle with intense and uncontrollable feelings of anxiety, fear, ...",
+      "link": "https://www.cdc.gov/tobacco/campaign/tips/diseases/depression-anxiety.html",
+      "domain": "cdc.gov"
+     },
+     {
+      "title": "Top 10 VA Secondary Conditions to Anxiety and Depression (The ...",
+      "snippet": "10 Most Likely Conditions Secondary to Anxiety and Depression · #1: Headaches Secondary to Anxiety and Depression · #2: Sleep Apnea Secondary to ...",
+      "link": "https://vaclaimsinsider.com/va-secondary-conditions-to-anxiety-and-depression/",
+      "domain": "vaclaimsinsider.com"
+     },
+     {
+      "title": "Secondary depression in severe anxiety disorders: a population ...",
+      "snippet": "by SM Meier · 2015 · Cited by 133 — Severe anxiety constitutes a significant risk factor for depression. Focusing on specific anxiety disorders might help to identify individuals at risk of ...",
+      "link": "https://www.sciencedirect.com/science/article/abs/pii/S2215036615000929",
+      "domain": "sciencedirect.com"
+     }
+    ]
+   }
+  },
+  "n16": {
+   "element": "psychotherapy for anxiety and depression",
+   "type": "Treatment-Other",
+   "umls": {
+    "cui": "C5915274",
+    "name": "Monitor for increased anxiety and depression",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "psychotherapy for anxiety and depression indications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Psychotherapy for Major Depressive Disorder and Generalized Anxiety Disorder: A Health Technology Assessment - PMC - NIH",
+      "snippet": "by Health Quality Ontario · 2017 · Cited by 157 — Conclusions. Compared with usual care, treatment with CBT, interpersonal therapy, or supportive therapy significantly reduces depression symptoms posttreatment.",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5709536/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Mental Health Therapy Types: Find the Right Treatment for You",
+      "snippet": "Discover proven treatments for anxiety and depression, including CBT, DBT, ACT, and more. Learn how therapy can improve your quality of life ...",
+      "link": "https://adaa.org/find-help/treatment-help/types-of-therapy",
+      "domain": "adaa.org"
+     },
+     {
+      "title": "Treatment of Depression with Anxiety: What Works",
+      "snippet": "Cognitive Behavioral Therapy (CBT) is widely recognized as an effective psychotherapy method for treating both depression and anxiety, helping ...",
+      "link": "https://www.therapistsinprovidence.com/therapy-insights-blog/treatment-of-depression-with-anxiety-what-works-providence-therapy",
+      "domain": "therapistsinprovidence.com"
+     },
+     {
+      "title": "Anxiety disorders - Diagnosis and treatment",
+      "snippet": "Cognitive behavioral therapy (CBT) is the most effective form of psychotherapy for anxiety disorders. Generally a short-term treatment, CBT ...",
+      "link": "https://www.mayoclinic.org/diseases-conditions/anxiety/diagnosis-treatment/drc-20350967",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Different Types of Therapy for Anxiety and Depression",
+      "snippet": "CBT is one of the most widely used therapies for anxiety and depression. It focuses on identifying and changing negative thought patterns and behaviors that ...",
+      "link": "https://www.astermentalhealth.com/different-types-of-therapy/",
+      "domain": "astermentalhealth.com"
+     }
+    ]
+   }
+  },
+  "n17": {
+   "element": "OCD",
+   "type": "Symptom",
+   "umls": null,
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "OCD causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Obsessive-compulsive disorder (OCD) - Symptoms and causes",
+      "snippet": "OCD often centers around certain themes, such as being overly fearful of getting contaminated by germs.",
+      "link": "https://www.mayoclinic.org/diseases-conditions/obsessive-compulsive-disorder/symptoms-causes/syc-20354432",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "What Causes OCD?",
+      "snippet": "OCD is caused solely by a dysfunction serotonin levels, or of other neurotransmitters (chemicals found in the brain and other systems of the body).",
+      "link": "https://iocdf.org/about-ocd/what-causes-ocd/",
+      "domain": "iocdf.org"
+     },
+     {
+      "title": "What do you think caused your ocd",
+      "snippet": null,
+      "link": "https://www.reddit.com/r/OCD/comments/1epjgw6/what_do_you_think_caused_your_ocd/",
+      "domain": "reddit.com"
+     },
+     {
+      "title": "Why does OCD exist?",
+      "snippet": null,
+      "link": "https://www.reddit.com/r/OCD/comments/1rypxlk/why_does_ocd_exist/",
+      "domain": "reddit.com"
+     },
+     {
+      "title": "What are the factors that contribute to OCD?",
+      "snippet": null,
+      "link": "https://www.quora.com/What-are-the-factors-that-contribute-to-OCD",
+      "domain": "quora.com"
+     }
+    ]
+   }
+  }
+ },
+ "highlights": {
+  "n0": [],
+  "n1": [
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 267,
+    "end": 296
+   }
+  ],
+  "n2": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 174,
+    "end": 203
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 571,
+    "end": 600
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 573,
+    "end": 602
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 111,
+    "end": 140
+   }
+  ],
+  "n3": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 864,
+    "end": 881
+   }
+  ],
+  "n4": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 883,
+    "end": 899
+   }
+  ],
+  "n5": [],
+  "n6": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 1293,
+    "end": 1298
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 1274,
+    "end": 1279
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 1233,
+    "end": 1238
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 304,
+    "end": 309
+   }
+  ],
+  "n7": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 1131,
+    "end": 1159
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 1122,
+    "end": 1150
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 1194,
+    "end": 1222
+   }
+  ],
+  "n8": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 1180,
+    "end": 1212
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 1173,
+    "end": 1205
+   }
+  ],
+  "n9": [],
+  "n10": [
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 912,
+    "end": 928
+   }
+  ],
+  "n11": [
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 930,
+    "end": 947
+   }
+  ],
+  "n12": [
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 953,
+    "end": 990
+   }
+  ],
+  "n13": [
+   {
+    "turn": 2,
+    "role": "user",
+    "start": 85,
+    "end": 97
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 404,
+    "end": 416
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 628,
+    "end": 640
+   }
+  ],
+  "n14": [
+   {
+    "turn": 2,
+    "role": "user",
+    "start": 104,
+    "end": 114
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 423,
+    "end": 433
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 645,
+    "end": 655
+   }
+  ],
+  "n15": [
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 704,
+    "end": 735
+   }
+  ],
+  "n16": [],
+  "n17": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 205,
+    "end": 208
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 618,
+    "end": 621
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 848,
+    "end": 851
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 388,
+    "end": 391
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 602,
+    "end": 605
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 1236,
+    "end": 1239
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 525,
+    "end": 528
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 604,
+    "end": 607
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 786,
+    "end": 789
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 142,
+    "end": 145
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 360,
+    "end": 363
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 492,
+    "end": 495
+   }
+  ]
+ },
+ "key": 4,
+ "role": "backup",
+ "question": "The most effective pharmacotherapy for this patient is an agent that targets which of the following neurotransmitters?",
+ "options": [
+  "γ-Aminobutyric acid",
+  "Dopamine",
+  "Glutamate",
+  "Norepinephrine",
+  "Serotonin"
+ ],
+ "selected_option": "E",
+ "correct_option": "E",
+ "answer_correct": true,
+ "model": "openai/gpt-4o-mini",
+ "temperature": 0.0
+}

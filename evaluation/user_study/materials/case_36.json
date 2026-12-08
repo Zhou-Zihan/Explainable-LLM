@@ -1,0 +1,2344 @@
+{
+ "turns": [
+  {
+   "user": "I am a 70-year-old woman who is here for an annual health maintenance examination. I have been experiencing slowly progressive fatigue, diffuse muscle aches, and generalized pain for the past year.",
+   "assistant": "Thank you for sharing your symptoms. Based on your description, it seems you are experiencing a combination of fatigue, muscle aches, and generalized pain that has been progressively worsening over the past year. \n\n1. **Findings**: The symptoms you describe—fatigue, diffuse muscle aches, and generalized pain—are quite broad and can be associated with various conditions. Given your age and the chronic nature of these symptoms, it is important to consider both systemic and musculoskeletal causes.\n\n2. **Likely Diagnosis**: One possible diagnosis is **fibromyalgia**, which is characterized by widespread musculoskeletal pain accompanied by fatigue, sleep disturbances, and cognitive difficulties. This condition is more common in older adults and can often present with the symptoms you described.\n\n3. **Possible Complications**: If fibromyalgia is confirmed, complications may include chronic pain, depression, and anxiety, which can significantly affect quality of life.\n\n4. **Recommended Management**: For fibromyalgia, treatment typically includes a combination of medications (such as antidepressants or anticonvulsants), physical therapy, and lifestyle modifications (like exercise and stress management techniques). A thorough examination and possibly some laboratory tests may be warranted to rule out other conditions, such as thyroid disorders or autoimmune diseases.",
+   "tuples": [
+    {
+     "Symptom": [
+      "fatigue",
+      "diffuse muscle aches",
+      "generalized pain"
+     ],
+     "Diagnosis": [
+      "fibromyalgia"
+     ],
+     "Complication": [
+      "chronic pain",
+      "depression",
+      "anxiety"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "fibromyalgia"
+     ],
+     "Treatment-Medication": [
+      "antidepressants",
+      "anticonvulsants"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "fibromyalgia"
+     ],
+     "Treatment-Examination": [
+      "laboratory tests to rule out other conditions"
+     ]
+    }
+   ]
+  },
+  {
+   "user": "I have a history of osteoporosis diagnosed 5 years ago. I am currently taking alendronate and calcium supplementation. Screening mammography and colonoscopy done 1 year ago disclosed no abnormalities.",
+   "assistant": "Thank you for providing additional information about your medical history. Your history of osteoporosis and current treatment with alendronate and calcium supplementation is important in understanding your overall health status.\n\n1. **Findings**: The presence of osteoporosis increases the risk of fractures, which can contribute to pain and fatigue, especially if there have been any undiagnosed fractures or vertebral compression fractures. Additionally, the chronic pain and muscle aches you are experiencing could be related to the effects of osteoporosis on your musculoskeletal system.\n\n2. **Likely Diagnosis**: Given your history of osteoporosis, it is possible that your symptoms could be related to osteoporotic changes, such as vertebral fractures, which may not always be apparent without imaging studies. However, fibromyalgia remains a consideration as well.\n\n3. **Possible Complications**: If osteoporosis is contributing to your symptoms, complications could include an increased risk of fractures, which can lead to chronic pain and decreased mobility.\n\n4. **Recommended Management**: It would be prudent to conduct imaging studies, such as a bone density scan or X-rays, to assess for any vertebral fractures or other osteoporotic changes. Additionally, continuing your current osteoporosis management and possibly discussing further treatment options with your healthcare provider would be beneficial.",
+   "tuples": [
+    {
+     "Symptom": [
+      "fatigue",
+      "diffuse muscle aches",
+      "generalized pain"
+     ],
+     "Diagnosis": [
+      "fibromyalgia"
+     ],
+     "Complication": [
+      "chronic pain",
+      "depression",
+      "anxiety"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "osteoporosis"
+     ],
+     "Complication": [
+      "increased risk of fractures",
+      "chronic pain"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "osteoporosis"
+     ],
+     "Treatment-Examination": [
+      "imaging studies (bone density scan",
+      "X-rays)"
+     ]
+    }
+   ]
+  },
+  {
+   "user": "My vital signs are normal. My physical examination is unremarkable for my age, with no point tenderness on palpation. Results of complete blood count, serum electrolyte and thyroid-stimulating hormone concentrations, liver function tests, and erythrocyte sedimentation rate are all within the reference ranges.",
+   "assistant": "Thank you for providing the results of your vital signs and laboratory tests. The normal findings from your physical examination and laboratory tests are significant in narrowing down potential diagnoses.\n\n1. **Findings**: Your vital signs being normal and an unremarkable physical examination suggest that there are no acute issues or significant inflammatory processes at play. The normal laboratory results, including complete blood count, thyroid function tests, liver function tests, and erythrocyte sedimentation rate, indicate that there are no signs of anemia, thyroid dysfunction, liver disease, or systemic inflammation.\n\n2. **Likely Diagnosis**: Given these findings, fibromyalgia remains a strong consideration, as it is often a diagnosis of exclusion, particularly when other potential causes of your symptoms have been ruled out. The absence of point tenderness and normal lab results support this diagnosis.\n\n3. **Possible Complications**: As previously mentioned, complications from fibromyalgia can include chronic pain, depression, and anxiety, which can significantly impact your quality of life.\n\n4. **Recommended Management**: Continuing with a multidisciplinary approach to manage fibromyalgia is advisable. This may include medications, physical therapy, and lifestyle modifications. Additionally, considering cognitive behavioral therapy or support groups may help address any psychological aspects of chronic pain.",
+   "tuples": [
+    {
+     "Symptom": [
+      "fatigue",
+      "diffuse muscle aches",
+      "generalized pain"
+     ],
+     "Diagnosis": [
+      "fibromyalgia"
+     ],
+     "Complication": [
+      "chronic pain",
+      "depression",
+      "anxiety"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "fibromyalgia"
+     ],
+     "Treatment-Medication": [
+      "antidepressants",
+      "anticonvulsants"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "fibromyalgia"
+     ],
+     "Treatment-Examination": [
+      "imaging studies (if indicated)"
+     ]
+    }
+   ]
+  },
+  {
+   "user": "My question is: Which of the following is the most appropriate next step in evaluation? (A) DEXA scan (B) Electromyography and nerve conduction studies (C) MRI of the cervical spine (D) Serum antinuclear antibody assay (E) Serum 25-hydroxyvitamin D assay (F) No additional evaluation is indicated",
+   "assistant": "Based on your symptoms, history of osteoporosis, and the results of your physical examination and laboratory tests, the most appropriate next step in evaluation would be to consider the potential impact of osteoporosis on your current symptoms. \n\n1. **Findings**: You have a history of osteoporosis, and while your current symptoms may suggest fibromyalgia, it is essential to rule out any osteoporotic changes that could be contributing to your generalized pain and fatigue.\n\n2. **Likely Diagnosis**: Given your age and history, a DEXA scan (dual-energy X-ray absorptiometry) would be useful to assess your bone density and determine if there are any significant changes since your last evaluation. This could help identify any new fractures or worsening osteoporosis that may be contributing to your symptoms.\n\n3. **Recommended Management**: While other tests like electromyography or MRI may be useful in specific contexts, they are less relevant given your normal physical examination and lab results. A serum 25-hydroxyvitamin D assay could be considered, but it is less critical than assessing bone density in the context of your osteoporosis.\n\nTherefore, the most appropriate next step in evaluation is:",
+   "tuples": [
+    {
+     "Diagnosis": [
+      "osteoporosis"
+     ],
+     "Treatment-Examination": [
+      "DEXA scan"
+     ]
+    }
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "id": "n0",
+   "type": "Symptom",
+   "label": "fatigue",
+   "aliases": [
+    "fatigue"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n1",
+   "type": "Symptom",
+   "label": "diffuse muscle aches",
+   "aliases": [
+    "diffuse muscle aches"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n2",
+   "type": "Symptom",
+   "label": "generalized pain",
+   "aliases": [
+    "generalized pain"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n3",
+   "type": "Diagnosis",
+   "label": "fibromyalgia",
+   "aliases": [
+    "fibromyalgia"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n4",
+   "type": "Complication",
+   "label": "chronic pain",
+   "aliases": [
+    "chronic pain"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n5",
+   "type": "Complication",
+   "label": "depression",
+   "aliases": [
+    "depression"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n6",
+   "type": "Complication",
+   "label": "anxiety",
+   "aliases": [
+    "anxiety"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n7",
+   "type": "Treatment-Medication",
+   "label": "antidepressants",
+   "aliases": [
+    "antidepressants"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n8",
+   "type": "Treatment-Medication",
+   "label": "anticonvulsants",
+   "aliases": [
+    "anticonvulsants"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n9",
+   "type": "Treatment-Examination",
+   "label": "laboratory tests to rule out other conditions",
+   "aliases": [
+    "laboratory tests to rule out other conditions"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n10",
+   "type": "Diagnosis",
+   "label": "osteoporosis",
+   "aliases": [
+    "osteoporosis"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n11",
+   "type": "Complication",
+   "label": "increased risk of fractures",
+   "aliases": [
+    "increased risk of fractures"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n12",
+   "type": "Treatment-Examination",
+   "label": "imaging studies (bone density scan",
+   "aliases": [
+    "imaging studies (bone density scan",
+    "imaging studies (if indicated)"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n13",
+   "type": "Treatment-Examination",
+   "label": "X-rays)",
+   "aliases": [
+    "X-rays)"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n14",
+   "type": "Treatment-Examination",
+   "label": "DEXA scan",
+   "aliases": [
+    "DEXA scan"
+   ],
+   "first_turn": 3
+  }
+ ],
+ "views": [
+  {
+   "turn": 0,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Symptom",
+     "label": "fatigue",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n3",
+     "type": "Diagnosis",
+     "label": "fibromyalgia",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n1",
+     "type": "Symptom",
+     "label": "diffuse muscle aches",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n2",
+     "type": "Symptom",
+     "label": "generalized pain",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n4",
+     "type": "Complication",
+     "label": "chronic pain",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n5",
+     "type": "Complication",
+     "label": "depression",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n6",
+     "type": "Complication",
+     "label": "anxiety",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n7",
+     "type": "Treatment-Medication",
+     "label": "antidepressants",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n8",
+     "type": "Treatment-Medication",
+     "label": "anticonvulsants",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n9",
+     "type": "Treatment-Examination",
+     "label": "laboratory tests to rule out other conditions",
+     "current": true,
+     "new": true
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n3",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n3",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n3",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n6",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n7",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n8",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n9",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "turn": 1,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Symptom",
+     "label": "fatigue",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n3",
+     "type": "Diagnosis",
+     "label": "fibromyalgia",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n1",
+     "type": "Symptom",
+     "label": "diffuse muscle aches",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n2",
+     "type": "Symptom",
+     "label": "generalized pain",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n4",
+     "type": "Complication",
+     "label": "chronic pain",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n5",
+     "type": "Complication",
+     "label": "depression",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n6",
+     "type": "Complication",
+     "label": "anxiety",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n7",
+     "type": "Treatment-Medication",
+     "label": "antidepressants",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n8",
+     "type": "Treatment-Medication",
+     "label": "anticonvulsants",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n9",
+     "type": "Treatment-Examination",
+     "label": "laboratory tests to rule out other conditions",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n10",
+     "type": "Diagnosis",
+     "label": "osteoporosis",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n11",
+     "type": "Complication",
+     "label": "increased risk of fractures",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n12",
+     "type": "Treatment-Examination",
+     "label": "imaging studies (bone density scan",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n13",
+     "type": "Treatment-Examination",
+     "label": "X-rays)",
+     "current": true,
+     "new": true
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n3",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n3",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n3",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n6",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n7",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n8",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n9",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n10",
+     "target": "n11",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n10",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n10",
+     "target": "n12",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n10",
+     "target": "n13",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "turn": 2,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Symptom",
+     "label": "fatigue",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n3",
+     "type": "Diagnosis",
+     "label": "fibromyalgia",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n1",
+     "type": "Symptom",
+     "label": "diffuse muscle aches",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n2",
+     "type": "Symptom",
+     "label": "generalized pain",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n4",
+     "type": "Complication",
+     "label": "chronic pain",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n5",
+     "type": "Complication",
+     "label": "depression",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n6",
+     "type": "Complication",
+     "label": "anxiety",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n7",
+     "type": "Treatment-Medication",
+     "label": "antidepressants",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n8",
+     "type": "Treatment-Medication",
+     "label": "anticonvulsants",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n9",
+     "type": "Treatment-Examination",
+     "label": "laboratory tests to rule out other conditions",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n10",
+     "type": "Diagnosis",
+     "label": "osteoporosis",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n11",
+     "type": "Complication",
+     "label": "increased risk of fractures",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n12",
+     "type": "Treatment-Examination",
+     "label": "imaging studies (bone density scan",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n13",
+     "type": "Treatment-Examination",
+     "label": "X-rays)",
+     "current": false,
+     "new": false
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n3",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n3",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n3",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n6",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n7",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n8",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n9",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n10",
+     "target": "n11",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n10",
+     "target": "n4",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n10",
+     "target": "n12",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n10",
+     "target": "n13",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n12",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "turn": 3,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Symptom",
+     "label": "fatigue",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n3",
+     "type": "Diagnosis",
+     "label": "fibromyalgia",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n1",
+     "type": "Symptom",
+     "label": "diffuse muscle aches",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n2",
+     "type": "Symptom",
+     "label": "generalized pain",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n4",
+     "type": "Complication",
+     "label": "chronic pain",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n5",
+     "type": "Complication",
+     "label": "depression",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n6",
+     "type": "Complication",
+     "label": "anxiety",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n7",
+     "type": "Treatment-Medication",
+     "label": "antidepressants",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n8",
+     "type": "Treatment-Medication",
+     "label": "anticonvulsants",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n9",
+     "type": "Treatment-Examination",
+     "label": "laboratory tests to rule out other conditions",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n10",
+     "type": "Diagnosis",
+     "label": "osteoporosis",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n11",
+     "type": "Complication",
+     "label": "increased risk of fractures",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n12",
+     "type": "Treatment-Examination",
+     "label": "imaging studies (bone density scan",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n13",
+     "type": "Treatment-Examination",
+     "label": "X-rays)",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n14",
+     "type": "Treatment-Examination",
+     "label": "DEXA scan",
+     "current": true,
+     "new": true
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n3",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n3",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n3",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n4",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n5",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n6",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n7",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n8",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n9",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n10",
+     "target": "n11",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n10",
+     "target": "n4",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n10",
+     "target": "n12",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n10",
+     "target": "n13",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n12",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n10",
+     "target": "n14",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": []
+  }
+ ],
+ "evidence": {
+  "n0": {
+   "element": "fatigue",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C0015672",
+    "name": "Fatigue",
+    "definition": "The state of weariness following a period of exertion, mental or physical, characterized by a decreased capacity for work and reduced efficiency to respond to stimuli.",
+    "definition_source": "MSH",
+    "related": {
+     "manifestation_of": [
+      "HYPOCALCIURIC HYPERCALCEMIA, FAMILIAL, TYPE III",
+      "PROGRESSIVE EXTERNAL OPHTHALMOPLEGIA WITH MITOCHONDRIAL DNA DELETIONS, AUTOSOMAL DOMINANT 3",
+      "GLUCOCORTICOID RESISTANCE, GENERALIZED",
+      "HEMOCHROMATOSIS, TYPE 4",
+      "HEMOCHROMATOSIS, TYPE 3",
+      "SENGERS SYNDROME",
+      "HYPOTHYROIDISM, CONGENITAL, NONGOITROUS, 7",
+      "ANALBUMINEMIA"
+     ],
+     "clinically_associated_with": [
+      "HEADACHE",
+      "HEPATOMEGALY",
+      "PCP",
+      "HIV TEST POSITIVE",
+      "RESPIRATORY ABNORMALITY",
+      "FEVER",
+      "DIZZINESS",
+      "PNEUMONIA ACUTE"
+     ],
+     "associated_with": [
+      "chronic fatigue syndrome",
+      "chronic fatigue",
+      "Rapid fatigue of gait",
+      "fatiga rápida de la marcha",
+      "weakness",
+      "lethargy",
+      "caregiver effectiveness limited by fatigue"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "fatigue causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Fatigue - Causes and definition",
+      "snippet": "Most of the time fatigue can be traced to one or more lifestyle issues, such as poor sleep habits or lack of exercise. Fatigue can be caused by a medicine or ...",
+      "link": "https://www.mayoclinic.org/symptoms/fatigue/basics/causes/sym-20050894",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Fatigue: Causes & Treatment",
+      "snippet": "Lifestyle habits · Poor diet. · Excessive alcohol use. · Illegal drug use. · Stress. · Burnout. · Inactive (sedentary) lifestyle. · Jet lag.",
+      "link": "https://my.clevelandclinic.org/health/symptoms/21206-fatigue",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Fatigue as the Chief Complaint: Epidemiology, Causes, Diagnosis, and Treatment - PMC",
+      "snippet": "by P Maisel · 2021 · Cited by 171 — Fatigue and sleep disturbances often have a common cause, such as depression, psychosocial stress, a painful condition, or a somatic disease. Chronic allergic ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8579431/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Fatigue",
+      "snippet": "What causes fatigue? · Not getting enough sleep · Staying up too late · Drinking too much alcohol · Substance use · Having too much caffeine (which ...",
+      "link": "https://medlineplus.gov/fatigue.html",
+      "domain": "medlineplus.gov"
+     },
+     {
+      "title": "Why Am I So Tired All The Time? Understanding Different Causes Of Fatigue",
+      "snippet": "10 Unexpected Reasons For Your Fatigue · 1. You have an undiagnosed thyroid problem. · 2. You have a sleep disorder. · 3. You have a urinary ...",
+      "link": "https://www.henryford.com/blog/2025/07/10-unexpected-reasons-fatigue",
+      "domain": "henryford.com"
+     }
+    ]
+   }
+  },
+  "n1": {
+   "element": "diffuse muscle aches",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C5935210",
+    "name": "Disruptive muscle aches",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "diffuse muscle aches causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Chronic Upper Body Pain Relief, Management, and Treatment",
+      "snippet": "Many factors can cause pain to the joints and muscles in your upper body, including: Injury; Arthritis; Over-activity; Disease. While some ...",
+      "link": "https://www.upmc.com/conditions/u/upper-body-pain",
+      "domain": "upmc.com"
+     },
+     {
+      "title": "What Your Body Aches Could Be Trying to Tell You",
+      "snippet": "Physical Strain or Injury Overexertion, heavy lifting, or maintaining poor posture for long periods can lead to muscle aches and joint pain.",
+      "link": "https://www.828urgentcare.com/blog/what-your-body-aches-could-be-trying-to-tell-you",
+      "domain": "828urgentcare.com"
+     },
+     {
+      "title": "When to Seek Treatment for Workout Pain",
+      "snippet": "With DOMS comes extremely painful muscles that feel very different from normal, aching muscle soreness. The pain, stiffness, and limited ...",
+      "link": "https://www.massgeneralbrigham.org/en/health-wellness/when-to-seek-treatment-for-workout-pain",
+      "domain": "massgeneralbrigham.org"
+     },
+     {
+      "title": "Achy Muscles? Take Steps to Treat the Pain, Prevent Future Aches",
+      "snippet": "Delayed soreness can be felt the day after a workout, and stems from microscopic tears in muscle fibers and connective tissues. The ache usually happens when ...",
+      "link": "https://greatlakesbayhealthcenters.org/achy-muscles-take-steps-to-treat-the-pain-prevent-future-aches/",
+      "domain": "greatlakesbayhealthcenters.org"
+     },
+     {
+      "title": "Muscle Pain",
+      "snippet": "Muscle pain can be caused by a wide range of things, including injuries, infections, medications, neuromuscular disorders and diseases.",
+      "link": "https://www.orlandohealth.com/services/neuroscience-institute/centers-and-programs/interventional-spine-and-pain-management/muscle-pain",
+      "domain": "orlandohealth.com"
+     }
+    ]
+   }
+  },
+  "n2": {
+   "element": "generalized pain",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C0281856",
+    "name": "Generalized aches and pains",
+    "definition": "Sensation of unpleasant feeling indicating potential or actual damage to some body structure felt all over, or throughout the body.",
+    "definition_source": "ICF",
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "generalized pain causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Generalized Pain | UCI Health | Orange County, CA",
+      "snippet": "Common generalized pain disorders include: Reflex sympathetic dystrophy (complex regional pain syndrome) It often occurs in conjunction with injury or surgery.",
+      "link": "https://www.ucihealth.org/medical-services/conditions/generalized-pain",
+      "domain": "ucihealth.org"
+     },
+     {
+      "title": "Chronic Pain: What It Is, Symptoms, Treatment & Management",
+      "snippet": "Chronic conditions or short-term illnesses may cause this type of pain. For example, you may have an autoimmune condition like rheumatoid ...",
+      "link": "https://my.clevelandclinic.org/health/diseases/4798-chronic-pain",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "General Pain Disorders",
+      "snippet": "These disorders can arise from nerve dysfunction, musculoskeletal issues, inflammation, or underlying health conditions, making daily activities and mobility ...",
+      "link": "https://clearwaypain.com/condition-category/general-pain-disorders/",
+      "domain": "clearwaypain.com"
+     },
+     {
+      "title": "Wondering if my chronic pain is actually a musculoskeletal disorder",
+      "snippet": null,
+      "link": "https://connect.mayoclinic.org/discussion/wondering-if-my-chronic-pain-is-actually-a-musculoskeletal-disorder/",
+      "domain": "connect.mayoclinic.org"
+     },
+     {
+      "title": "What are some of the most common causes of chronic pain?",
+      "snippet": null,
+      "link": "https://www.quora.com/What-are-some-of-the-most-common-causes-of-chronic-pain",
+      "domain": "quora.com"
+     }
+    ]
+   }
+  },
+  "n3": {
+   "element": "fibromyalgia",
+   "type": "Diagnosis",
+   "umls": {
+    "cui": "C0016053",
+    "name": "Fibromyalgia",
+    "definition": "A common nonarticular rheumatic syndrome characterized by myalgia and multiple points of focal muscle tenderness to palpation (trigger points). Muscle pain is typically aggravated by inactivity or exposure to cold. This condition is often associated with general symptoms, such as sleep disturbances, fatigue, stiffness, HEADACHES, and occasionally DEPRESSION. There is significant overlap between fibromyalgia and the chronic fatigue syndrome (FATIGUE SYNDROME, CHRONIC). Fibromyalgia may arise as a primary or secondary disease process. It is most frequent in females aged 20 to 50 years. (From Adams et al., Principles of Neurology, 6th ed, p1494-95)",
+    "definition_source": "MSH",
+    "related": {
+     "may_be_treated_by": [
+      "pregabalin"
+     ],
+     "associated_with": [
+      "musculoskeletal"
+     ],
+     "clinically_associated_with": [
+      "ANEMIA NORMOCYTIC",
+      "BACK PAIN",
+      "LEUKOPENIA"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "fibromyalgia diagnosis and treatment",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Fibromyalgia - Diagnosis and treatment",
+      "snippet": "To find out if you have fibromyalgia, your healthcare professional starts by asking you about your symptoms and health history.",
+      "link": "https://www.mayoclinic.org/diseases-conditions/fibromyalgia/diagnosis-treatment/drc-20354785",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Fibromyalgia: Diagnosis, Treatment, and Steps to Take",
+      "snippet": "Your treatment plan will likely include a combination of psychological and behavioral therapy, medications, and self-management approaches,",
+      "link": "https://www.niams.nih.gov/health-topics/fibromyalgia/diagnosis-treatment-and-steps-to-take",
+      "domain": "niams.nih.gov"
+     },
+     {
+      "title": "Fibromyalgia: What It Is, Symptoms & Treatment",
+      "snippet": "How is fibromyalgia diagnosed? ... A healthcare provider diagnoses fibromyalgia based on your symptoms, medical history and a physical exam.",
+      "link": "https://my.clevelandclinic.org/health/diseases/4832-fibromyalgia",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Fibromyalgia: Diagnosis and Management | AFP",
+      "snippet": "by BT Winslow · 2023 · Cited by 137 — Patients with fibromyalgia should be offered a multidisciplinary treatment approach that includes education, exercise, and nonpharmacologic and pharmacologic ...",
+      "link": "https://www.aafp.org/afp/2023/0200/fibromyalgia",
+      "domain": "aafp.org"
+     },
+     {
+      "title": "Fibromyalgia",
+      "snippet": "Exercise is the most effective treatment: yoga, tai chi, or other low-impact aerobic activity. Acupuncture, chiropractic and massage can help. Psychotherapy may ...",
+      "link": "https://rheumatology.org/patients/fibromyalgia",
+      "domain": "rheumatology.org"
+     }
+    ]
+   }
+  },
+  "n4": {
+   "element": "chronic pain",
+   "type": "Complication",
+   "umls": {
+    "cui": "C5700083",
+    "name": "chronic pain (diagnosis)",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "chronic pain",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Chronic Pain: What It Is, Symptoms, Treatment & Management",
+      "snippet": "Chronic pain is pain that lasts for over three months. Common types of chronic pain include: Arthritis or joint pain, like knee pain. Back pain,",
+      "link": "https://my.clevelandclinic.org/health/diseases/4798-chronic-pain",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Chronic Pain",
+      "snippet": "Chronic pain is longstanding pain that persists beyond the usual recovery period or occurs along with a chronic health condition, such as arthritis.",
+      "link": "https://www.hopkinsmedicine.org/health/conditions-and-diseases/chronic-pain",
+      "domain": "hopkinsmedicine.org"
+     },
+     {
+      "title": "Living in chronic pain",
+      "snippet": null,
+      "link": "https://connect.mayoclinic.org/discussion/living-in-chronic-pain/",
+      "domain": "connect.mayoclinic.org"
+     },
+     {
+      "title": "I can survive chronic pain, but how do I live with it forever?",
+      "snippet": null,
+      "link": "https://connect.mayoclinic.org/discussion/i-can-survive-chronic-pain-but-how-do-i-live-with-it-forever/",
+      "domain": "connect.mayoclinic.org"
+     },
+     {
+      "title": "What is Chronic Pain? – General Discussions",
+      "snippet": null,
+      "link": "https://chronicpainaustralia.org.au/community/main-forum-2-general-discussions/what-is-chronic-pain/",
+      "domain": "chronicpainaustralia.org.au"
+     }
+    ]
+   }
+  },
+  "n5": {
+   "element": "depression",
+   "type": "Complication",
+   "umls": {
+    "cui": "C4085311",
+    "name": "Depression - recess",
+    "definition": "An area that is sunken; lower than the surrounding surface.",
+    "definition_source": "NCI",
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "depression",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Depression (major depressive disorder) - Symptoms and causes",
+      "snippet": "Depression is a mood disorder that causes a persistent feeling of sadness and loss of interest. Depression is a common, serious, and treatable ...",
+      "link": "https://www.mayoclinic.org/diseases-conditions/depression/symptoms-causes/syc-20356007",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Home | SAMHSA - Substance Abuse and Mental Health Services Administration",
+      "snippet": "SAMHSA leads efforts to advance behavioral health across the U.S., offering resources for mental health, substance use, and community well-being.",
+      "link": "https://www.samhsa.gov/",
+      "domain": "samhsa.gov"
+     },
+     {
+      "title": "Depressive disorder (depression)",
+      "snippet": "Depression is a common mental disorder. Globally, an estimated 5.2% of adults suffer from depression. More women are affected by depression ...",
+      "link": "https://www.who.int/news-room/fact-sheets/detail/depression",
+      "domain": "who.int"
+     },
+     {
+      "title": "Depression: What It Is, Symptoms, Types & Treatment",
+      "snippet": "Depression is a common and serious mood disorder that causes ongoing sadness and a loss of interest in things you once enjoyed. It can affect ...",
+      "link": "https://my.clevelandclinic.org/health/diseases/9290-depression",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Depression - National Institute of Mental Health (NIMH)",
+      "snippet": "It can cause severe symptoms that affect how you feel, think, and handle daily activities, such as sleeping, eating, or working.",
+      "link": "https://www.nimh.nih.gov/health/topics/depression",
+      "domain": "nimh.nih.gov"
+     }
+    ]
+   }
+  },
+  "n6": {
+   "element": "anxiety",
+   "type": "Complication",
+   "umls": {
+    "cui": "C0003467",
+    "name": "Anxiety",
+    "definition": "Feelings or emotions of dread, apprehension, and impending disaster but not disabling as with ANXIETY DISORDERS.",
+    "definition_source": "MSH",
+    "related": {
+     "associated_with": [
+      "taking medication for anxiety",
+      "alcohol-induced anxiety disorder during withdrawal",
+      "noncompliance with therapy due to non-comprehension because of anxiety",
+      "psychiatric & behavioral",
+      "dementia in other diseases classified elsewhere, mild, with anxiety",
+      "dementia in other diseases classified elsewhere, moderate, with anxiety",
+      "dementia in other diseases classified elsewhere, severe, with anxiety",
+      "mild dementia with anxiety"
+     ],
+     "clinically_associated_with": [
+      "CONGESTIVE HEART FAILURE",
+      "DIABETES MELLITUS NON INSULIN DEPENDENT",
+      "SIGN SYMPTOM COMPLEX",
+      "SUBSTANCE ABUSE PREGNANCY TOBACCO",
+      "DEPRESSIVE DISORDER NOS",
+      "CHEST PAIN",
+      "CHEST PAIN ATYPICAL",
+      "PSYCHIATRIC"
+     ],
+     "may_be_treated_by": [
+      "zolazepam hydrochloride",
+      "cannabidiol",
+      "zolazepam",
+      "tibolone"
+     ],
+     "cause_of": [
+      "Abnormal anxiety related behavior",
+      "comportamiento relacionado con ansiedad anormal"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "anxiety",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Anxiety disorders - Symptoms and causes",
+      "snippet": "Symptoms · Feeling nervous, restless or tense. · Having a sense of impending danger, panic or doom. · Having an increased heart rate.",
+      "link": "https://www.mayoclinic.org/diseases-conditions/anxiety/symptoms-causes/syc-20350961",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Anxiety Disorders: Causes, Symptoms, Treatment & Types",
+      "snippet": "Anxiety disorders are a group of mental health conditions that cause fear, dread and other symptoms that are out of proportion to the situation.",
+      "link": "https://my.clevelandclinic.org/health/diseases/9536-anxiety-disorders",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Anxiety Disorders - National Institute of Mental Health (NIMH) - NIH",
+      "snippet": "Learn about NIMH research on anxiety disorders. Find resources on the signs and symptoms of anxiety disorders and potential treatments and therapies.",
+      "link": "https://www.nimh.nih.gov/health/topics/anxiety-disorders",
+      "domain": "nimh.nih.gov"
+     },
+     {
+      "title": "Anxiety",
+      "snippet": "Anxiety is both a mental and physical state of negative expectation. Mentally it is characterized by increased arousal and apprehension tortured into ...",
+      "link": "https://www.psychologytoday.com/us/basics/anxiety",
+      "domain": "psychologytoday.com"
+     },
+     {
+      "title": "Anxiety: Symptoms, types, causes, prevention, and treatment",
+      "snippet": "Anxiety is a common emotion involving fear, tension, or worry in response to real or perceived threats. It triggers the body's stress response, causing ...",
+      "link": "https://www.medicalnewstoday.com/articles/323454",
+      "domain": "medicalnewstoday.com"
+     }
+    ]
+   }
+  },
+  "n7": {
+   "element": "antidepressants",
+   "type": "Treatment-Medication",
+   "umls": {
+    "cui": "C0161578",
+    "name": "Poisoning by antidepressant",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [
+    {
+     "condition": "recent heart attack",
+     "level": "contraindicated",
+     "source": "Web (www2.hse.ie)"
+    },
+    {
+     "condition": "heart disease",
+     "level": "caution",
+     "source": "Web (www2.hse.ie)"
+    },
+    {
+     "condition": "liver disease",
+     "level": "caution",
+     "source": "Web (www2.hse.ie)"
+    },
+    {
+     "condition": "porphyria",
+     "level": "contraindicated",
+     "source": "Web (www2.hse.ie)"
+    },
+    {
+     "condition": "bipolar disorder",
+     "level": "caution",
+     "source": "Web (www2.hse.ie)"
+    },
+    {
+     "condition": "schizophrenia",
+     "level": "caution",
+     "source": "Web (www2.hse.ie)"
+    },
+    {
+     "condition": "MAOIs",
+     "level": "contraindicated",
+     "source": "Web (refreshpsychiatry.com)"
+    },
+    {
+     "condition": "seizures",
+     "level": "caution",
+     "source": "Web (ncbi.nlm.nih.gov)"
+    },
+    {
+     "condition": "QRS prolongation",
+     "level": "caution",
+     "source": "Web (ncbi.nlm.nih.gov)"
+    },
+    {
+     "condition": "orthostatic hypotension",
+     "level": "caution",
+     "source": "Web (ncbi.nlm.nih.gov)"
+    }
+   ],
+   "web": {
+    "query": "antidepressants contraindications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Antidepressants - StatPearls - NCBI Bookshelf - NIH",
+      "snippet": "by ZM Sheffler · 2023 · Cited by 188 — Dry mouth · Urinary retention · Constipation · QRS prolongation · Seizures · Orthostatic hypotension [33].",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK538182/",
+      "domain": "ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Who can and cannot take antidepressants",
+      "snippet": "had a heart attack recently · heart disease · liver disease · an inherited blood disorder called porphyria · bipolar disorder · schizophrenia · a growth on your ...",
+      "link": "https://www2.hse.ie/medicines/antidepressants/who-can-and-cannot-take-antidepressants/",
+      "domain": "www2.hse.ie"
+     },
+     {
+      "title": "💊 Antidepressant Drug Interactions: Risks and Safe Steps",
+      "snippet": "It can add serotonergic effects and is contraindicated with MAOIs. Pseudoephedrine and phenylephrine: These decongestants can raise blood ...",
+      "link": "https://www.refreshpsychiatry.com/post/antidepressant-drug-interactions",
+      "domain": "refreshpsychiatry.com"
+     },
+     {
+      "title": "Antidepressants: What They Are, Uses, Side Effects & Types",
+      "snippet": "Blurred vision · Drowsiness · Dizziness · Dry mouth · Headache · Hypomania (bipolar disorder) · Lack of energy · Mood changes (anxious, agitated or ...",
+      "link": "https://my.clevelandclinic.org/health/treatments/9301-antidepressants-depression-medication",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Drug–drug interactions involving antidepressants: focus on desvenlafaxine - PMC - NIH",
+      "snippet": "by Y Low · 2018 · Cited by 90 — Of the newer oral thrombin inhibitors, rivaroxaban and apixaban are contraindicated in combination with drugs that inhibit CYP3A4. These include ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5822840/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     }
+    ]
+   }
+  },
+  "n8": {
+   "element": "anticonvulsants",
+   "type": "Treatment-Medication",
+   "umls": {
+    "cui": "C0003286",
+    "name": "Anticonvulsants",
+    "definition": "Drugs used to prevent SEIZURES or reduce their severity.",
+    "definition_source": "MSH",
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "anticonvulsants contraindications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Antiepileptic Drug Interactions - Principles and Clinical Implications",
+      "snippet": "by SI Johannessen · 2010 · Cited by 484 — Clinically important drug interactions in epilepsy: interactions between antiepileptic drugs and other drugs. ... Anticonvulsants - antidepressants ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3001218/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Drug Interactions",
+      "snippet": "Most seizure medicines (also known as antiepileptic drugs or AEDs) interact with each other and with other medicines. Such interactions are common and can be ...",
+      "link": "https://www.epilepsy.com/treatment/medicines/drug-interactions",
+      "domain": "epilepsy.com"
+     },
+     {
+      "title": "AEDs and Drug Interactions",
+      "snippet": "Definitions: • AEDs: Antiepileptic Drugs are used for the treatment of Epilepsy and Seizures. • Pharmacokinetics: Study of the movement.",
+      "link": "https://www.epilepsy.va.gov/library/druginteractions.pdf",
+      "domain": "epilepsy.va.gov"
+     },
+     {
+      "title": "Seizure Medications - StatPearls - NCBI Bookshelf - NIH",
+      "snippet": "by BS Subbarao · 2023 · Cited by 40 — Describe the contraindications and adverse effects of the various ... One large randomized trial, the Standard and New Antiepileptic Drugs (SANAD) ...",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK482269/",
+      "domain": "ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Should people with epilepsy avoid certain medications? - Ochsner Blog",
+      "snippet": "Anti-seizure medications, also known as anticonvulsants, are the most common way to treat epilepsy. These medications help control seizures by calming irregular ...",
+      "link": "https://blog.ochsner.org/articles/medications-to-avoid-if-you-have-epilepsy/",
+      "domain": "blog.ochsner.org"
+     }
+    ]
+   }
+  },
+  "n9": {
+   "element": "laboratory tests to rule out other conditions",
+   "type": "Treatment-Examination",
+   "umls": {
+    "cui": "C3841612",
+    "name": "Other related conditions",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "laboratory tests to rule out other conditions indications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "MedlinePlus: Medical Tests",
+      "snippet": "Medical tests can help detect a condition, determine a diagnosis, plan treatment, check to see if treatment is working, or monitor the condition over time.",
+      "link": "https://medlineplus.gov/lab-tests/",
+      "domain": "medlineplus.gov"
+     },
+     {
+      "title": "Screening Tests for Common Diseases",
+      "snippet": "Some common screening tests · Cholesterol measurements · Fecal occult blood test · Pap test (also called Pap smears) · Prostate specific antigen (PSA) · Mammography.",
+      "link": "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/screening-tests-for-common-diseases",
+      "domain": "hopkinsmedicine.org"
+     },
+     {
+      "title": "Testing for diseases and conditions | Treatment Areas",
+      "snippet": "Portfolio to rule out other conditions, while providing diagnostic, prognostic and monitoring solutions that can improve health and outcomes for MS patients ...",
+      "link": "https://www.labcorp.com/treatment-areas",
+      "domain": "labcorp.com"
+     },
+     {
+      "title": "Blood Tests: Types, Results & How They Work",
+      "snippet": "A blood test is one of the most common tests healthcare providers use to monitor your overall health or help diagnose medical conditions. You ...",
+      "link": "https://my.clevelandclinic.org/health/diagnostics/24508-blood-tests",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Tests Used In Clinical Care",
+      "snippet": "Information about lab tests that doctors use to screen for certain diseases and conditions.",
+      "link": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/tests-used-clinical-care",
+      "domain": "fda.gov"
+     }
+    ]
+   }
+  },
+  "n10": {
+   "element": "osteoporosis",
+   "type": "Diagnosis",
+   "umls": {
+    "cui": "C0029456",
+    "name": "Osteoporosis",
+    "definition": "Reduction of bone mass without alteration in the composition of bone, leading to fractures. Primary osteoporosis can be of two major types: postmenopausal osteoporosis (OSTEOPOROSIS, POSTMENOPAUSAL) and age-related or senile osteoporosis.",
+    "definition_source": "MSH",
+    "related": {
+     "may_be_prevented_by": [
+      "calcium gluconate monohydrate",
+      "medronate disodium",
+      "ergocalciferol",
+      "calcium dihydrogen phosphate",
+      "calcium acetate",
+      "calcium phosphate, dihydrate",
+      "calcium citrate",
+      "calcium gluceptate"
+     ],
+     "may_be_treated_by": [
+      "fluorine",
+      "medronate disodium",
+      "ethylestrenol",
+      "medium chain triglycerides",
+      "sodium fluoride f-18",
+      "cholecalciferol",
+      "sodium fluoride",
+      "calcifediol anhydrous"
+     ],
+     "clinically_associated_with": [
+      "VERTEBRA FRACTURE COMPRESSION",
+      "COAGULOPATHY",
+      "ALKALINE PHOSPHATASE ELEVATED",
+      "UPPER EXTREMITY FRACTURE",
+      "ARTHRITIS OSTEOARTHRITIS",
+      "PNEUMOTHORAX",
+      "MENOPAUSAL DISORDER",
+      "HYPERTENSION"
+     ],
+     "associated_with": [
+      "musculoskeletal",
+      "demineralization of bone",
+      "Brittle bone syndrome",
+      "Osteogenesis imperfecta, NOS",
+      "Fragilitas ossium",
+      "Osteopsathyrosis",
+      "osteoporosis with current pathological pelvic fracture",
+      "osteoporosis with current pathological fracture of left pelvis"
+     ],
+     "has_contraindicated_drug": [
+      "elagolix sodium",
+      "corticotropin, human",
+      "elagolix",
+      "corticotropin"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "osteoporosis diagnosis and treatment",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Osteoporosis - Diagnosis and treatment",
+      "snippet": "Learn more about the diagnosis and treatment of Osteoporosis. Find tips to get ready for any appointments you need.",
+      "link": "https://www.mayoclinic.org/diseases-conditions/osteoporosis/diagnosis-treatment/drc-20351974",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Osteoporosis: Diagnosis, Treatment, and Steps to Take",
+      "snippet": "Bone density measurement by DXA at the hip and spine is generally considered the most reliable way to diagnose osteoporosis and predict ...",
+      "link": "https://www.niams.nih.gov/health-topics/osteoporosis/diagnosis-treatment-and-steps-to-take",
+      "domain": "niams.nih.gov"
+     },
+     {
+      "title": "Diagnosis and Management of Osteoporosis | AFP",
+      "snippet": "by MP JEREMIAH · 2015 · Cited by 250 — First-line treatment to prevent fractures consists of fall prevention, smoking cessation, moderation of alcohol intake, and bisphosphonate ...",
+      "link": "https://www.aafp.org/afp/2015/0815/p261",
+      "domain": "aafp.org"
+     },
+     {
+      "title": "Diagnosis | International Osteoporosis Foundation",
+      "snippet": "BMD testing is a safe, fast and painless method to measure whether you have osteoporosis or how likely you are to develop it in the future.",
+      "link": "https://www.osteoporosis.foundation/patients/diagnosis",
+      "domain": "osteoporosis.foundation"
+     },
+     {
+      "title": "Osteoporosis: Symptoms, Causes & Treatment",
+      "snippet": "The most common osteoporosis treatments include: Exercise Staying active can strengthen your bones.",
+      "link": "https://my.clevelandclinic.org/health/diseases/4443-osteoporosis",
+      "domain": "my.clevelandclinic.org"
+     }
+    ]
+   }
+  },
+  "n11": {
+   "element": "increased risk of fractures",
+   "type": "Complication",
+   "umls": {
+    "cui": "C4231402",
+    "name": "Increased risk of fractures",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "increased risk of fractures",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Overview: Osteoporosis and bone fractures - InformedHealth.org - NCBI Bookshelf",
+      "snippet": "In osteoporosis, bone tissue is broken down more than usual. The resulting low bone density increases the risk of bone fractures. But this risk ...",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK279529/",
+      "domain": "ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Patients at high risk of fracture",
+      "snippet": "Other factors including low BMD, susceptibility to falls and previous fragility fractures all also contribute to a higher fracture risk [3]Hernlund, E., et al., ...",
+      "link": "https://www.osteoporosis.foundation/health-professionals/prevention/patients-high-risk-fracture",
+      "domain": "osteoporosis.foundation"
+     },
+     {
+      "title": "Risk Factors for Osteoporosis and Associated Fractures",
+      "snippet": "by JL Kelsey · 1989 · Cited by 214 — Established risk factors for osteoporosis and associated fractures are increasing age, female sex, white race, removal of the ovaries at an early age, ...",
+      "link": "https://stacks.cdc.gov/view/cdc/63406",
+      "domain": "stacks.cdc.gov"
+     },
+     {
+      "title": "Osteoporosis Causes, Risk Factors, & Symptoms | NIAMS",
+      "snippet": "Beginning in childhood and into old age, a diet low in calcium and vitamin D can increase your risk for osteoporosis and fractures. Excessive ...",
+      "link": "https://www.niams.nih.gov/health-topics/osteoporosis",
+      "domain": "niams.nih.gov"
+     },
+     {
+      "title": "Bone Health Break Down: How to Prevent Fractures",
+      "snippet": "More than half of women and a quarter of men over age 50 are at an elevated risk of a fracture due to poor bone health.",
+      "link": "https://www.cedars-sinai.org/stories-and-insights/healthy-living/bone-health-break-down--how-to-prevent-fractures",
+      "domain": "cedars-sinai.org"
+     }
+    ]
+   }
+  },
+  "n12": {
+   "element": "imaging studies (bone density scan",
+   "type": "Treatment-Examination",
+   "umls": {
+    "cui": "C0730031",
+    "name": "Bone density scan",
+    "definition": "",
+    "definition_source": null,
+    "related": {
+     "has_method": [
+      "Imaging - action",
+      "estudio por imágenes - acción",
+      "Measurement - action",
+      "medición (acción)"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "imaging studies (bone density scan indications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Bone Densitometry for Bone Loss Diagnosis",
+      "snippet": "Bone densitometry is an enhanced X-ray technology that uses low doses of radiation to measure bone loss and to predict your risk of bone fractures.",
+      "link": "https://www.wellstar.org/medical-services/diagnostics/bone-densitometry",
+      "domain": "wellstar.org"
+     },
+     {
+      "title": "Bone Density DXA Scan - MU Health Care",
+      "snippet": "DEXA scans to measure bone density and assess your risk for bone diseases like osteoporosis. We may use this test to: Diagnose osteoporosis or osteopenia Track ...",
+      "link": "https://www.muhealth.org/conditions-treatments/orthopaedics/bone-health-program/dxa",
+      "domain": "muhealth.org"
+     },
+     {
+      "title": "Bone Density Testing",
+      "snippet": "A specialized test, called a bone mineral density (BMD) test, measures the density of bone in various parts of the body.",
+      "link": "https://www.youtube.com/watch?v=68odYBQfKgQ",
+      "domain": "youtube.com"
+     },
+     {
+      "title": "Nuclear Medicine Procedures",
+      "snippet": "For bone density measurements, scans are typically performed of the lumbar (lower) spine, the hip, and the wrist. For body composition measurements, a scan of ...",
+      "link": "https://www.cc.nih.gov/radis/nucmed/patient-info",
+      "domain": "cc.nih.gov"
+     },
+     {
+      "title": "About Bone Density",
+      "snippet": "A bone density test should be considered: If you're postmenopausal and at risk of osteoporosis; To assess your response to osteoporosis medications; If you have ...",
+      "link": "https://rayusradiology.com/services/bone-density/",
+      "domain": "rayusradiology.com"
+     }
+    ]
+   }
+  },
+  "n13": {
+   "element": "X-rays)",
+   "type": "Treatment-Examination",
+   "umls": {
+    "cui": "C0885876",
+    "name": "X-rays, Homeopathic Preparations",
+    "definition": "X-rays.",
+    "definition_source": "ALT",
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "X-rays) indications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Specific Indications for requesting Radiological imaging by Physiotherapists employed by General Practice or PCN in BNSSG.",
+      "snippet": "X-Ray MAY be indicated: • Trauma • ? Crush fracture – osteoporosis with sudden increase in pain • Previous surgery – instrumentation, fusion • ? Fracture – ...",
+      "link": "https://avonlmc.co.uk/wp-content/uploads/2022/03/Specific-indications-for-referral-of-Radiological-Imaging-by-Physiotherapists-employed-in-General-Practice-or-PCN-in-BNSSG-1.pdf",
+      "domain": "avonlmc.co.uk"
+     },
+     {
+      "title": "What is a radiology (X-ray) ? | Biron | Imagix",
+      "snippet": "X-ray imaging is quick, easy, and useful for diagnosing injuries, bone diseases, fractures, infections, degenerative diseases, cancer or any other condition.",
+      "link": "https://www.biron.com/en/medical-imaging/radiography/",
+      "domain": "biron.com"
+     },
+     {
+      "title": "Radiation Dose from X-Ray and CT Exams",
+      "snippet": "Your doctor may use x-rays to help place tubes or other devices in your body or to treat disease. Dental X-ray",
+      "link": "https://www.radiologyinfo.org/en/info/safety-xray",
+      "domain": "radiologyinfo.org"
+     },
+     {
+      "title": "The Reason We Use X-Rays: The Importance of this Diagnostic Tool",
+      "snippet": "Detect other medical conditions, such as tumors, internal bleeding, or cancer detection (such as breast cancer). On their own, x-rays can also ...",
+      "link": "https://lincolnurgentcare.com/the-reason-we-use-x-rays-the-importance-of-this-diagnostic-tool/",
+      "domain": "lincolnurgentcare.com"
+     },
+     {
+      "title": "Diagnostic X-Ray",
+      "snippet": "Radiography, also known as x-ray, is the fastest and easiest way for a health care provider to diagnose broken bones. It can also be used to evaluate some ...",
+      "link": "https://www.vrads.com/services/diagnostic-x-ray/",
+      "domain": "vrads.com"
+     }
+    ]
+   }
+  },
+  "n14": {
+   "element": "DEXA scan",
+   "type": "Treatment-Examination",
+   "umls": {
+    "cui": "C1272029",
+    "name": "Hip DEXA scan",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "DEXA scan indications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Osteoporosis Screening",
+      "snippet": "A DEXA scan uses a special x-ray unit to image for BMD and requires an extremely small dose of radiation, less than 1/20 the amount in a chest x-ray. How should ...",
+      "link": "https://www.rochesterregional.org/services/imaging-radiology/osteoporosis-screening",
+      "domain": "rochesterregional.org"
+     },
+     {
+      "title": "Bone Densitometry (DEXA) | Diagnostic Imaging | Hickory, NC",
+      "snippet": "A physician's order is required to have a DEXA scan. It is a simple, quick and non-invasive way to diagnose osteopenia, osteoporosis, or risk for developing ...",
+      "link": "https://www.fryemedctr.com/imaging/bone-density-dexa",
+      "domain": "fryemedctr.com"
+     },
+     {
+      "title": "About Bone Density (DXA)",
+      "snippet": "A DXA test measures your bone mineral density at your hip and spine which shows your doctor if you have osteoporosis or osteopenia.",
+      "link": "https://rayusradiology.com/services/bone-density/bone-density-dxa/",
+      "domain": "rayusradiology.com"
+     },
+     {
+      "title": "Bone Density Scan (DXA or DEXA)",
+      "snippet": "A DEXA scan is an imaging technique that uses X-rays (two beams) differing in their energies aimed at bones to measure the strength of the bones and establish ...",
+      "link": "https://www.pboi.com/pain-management-bone-density-scan-dxa-dexa-orthopaedic-surgeon-palm-beach-gardens-jupiter.html",
+      "domain": "pboi.com"
+     },
+     {
+      "title": "Who Needs a Bone Density Test (aka: DEXA Scan) and How Often?",
+      "snippet": "This simple test lets you know whether you have osteopenia (i.e., less than optimal bone mass), osteoporosis (i.e., actual bone mass loss) - ...",
+      "link": "https://www.wsc-lakeforest.com/post/who-needs-a-bone-density-test-aka-dexa-scan-and-how-often",
+      "domain": "wsc-lakeforest.com"
+     }
+    ]
+   }
+  }
+ },
+ "highlights": {
+  "n0": [
+   {
+    "turn": 0,
+    "role": "user",
+    "start": 127,
+    "end": 134
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 111,
+    "end": 118
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 258,
+    "end": 265
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 643,
+    "end": 650
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 342,
+    "end": 349
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 467,
+    "end": 474
+   }
+  ],
+  "n1": [
+   {
+    "turn": 0,
+    "role": "user",
+    "start": 136,
+    "end": 156
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 267,
+    "end": 287
+   }
+  ],
+  "n2": [
+   {
+    "turn": 0,
+    "role": "user",
+    "start": 162,
+    "end": 178
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 138,
+    "end": 154
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 293,
+    "end": 309
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 446,
+    "end": 462
+   }
+  ],
+  "n3": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 554,
+    "end": 566
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 836,
+    "end": 848
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 1012,
+    "end": 1024
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 826,
+    "end": 838
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 679,
+    "end": 691
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 999,
+    "end": 1011
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 1203,
+    "end": 1215
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 344,
+    "end": 356
+   }
+  ],
+  "n4": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 889,
+    "end": 901
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 461,
+    "end": 473
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 1032,
+    "end": 1044
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 1024,
+    "end": 1036
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 1426,
+    "end": 1438
+   }
+  ],
+  "n5": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 903,
+    "end": 913
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 1038,
+    "end": 1048
+   }
+  ],
+  "n6": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 919,
+    "end": 926
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 1054,
+    "end": 1061
+   }
+  ],
+  "n7": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 1093,
+    "end": 1108
+   }
+  ],
+  "n8": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 1112,
+    "end": 1127
+   }
+  ],
+  "n9": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 1267,
+    "end": 1318
+   }
+  ],
+  "n10": [
+   {
+    "turn": 1,
+    "role": "user",
+    "start": 20,
+    "end": 32
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 91,
+    "end": 103
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 263,
+    "end": 275
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 547,
+    "end": 559
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 35,
+    "end": 47
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 206,
+    "end": 218
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 286,
+    "end": 298
+   }
+  ],
+  "n11": [
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 276,
+    "end": 307
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 985,
+    "end": 1012
+   }
+  ],
+  "n12": [
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 1132,
+    "end": 1171
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 800,
+    "end": 815
+   }
+  ],
+  "n13": [
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 1180,
+    "end": 1186
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 555,
+    "end": 560
+   }
+  ],
+  "n14": [
+   {
+    "turn": 3,
+    "role": "user",
+    "start": 92,
+    "end": 101
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 532,
+    "end": 541
+   }
+  ]
+ },
+ "key": 36,
+ "role": "backup",
+ "question": "Which of the following is the most appropriate next step in evaluation?",
+ "options": [
+  "DEXA scan",
+  "Electromyography and nerve conduction studies",
+  "MRI of the cervical spine",
+  "Serum antinuclear antibody assay",
+  "Serum 25-hydroxyvitamin D assay",
+  "No additional evaluation is indicated"
+ ],
+ "selected_option": "A",
+ "correct_option": "E",
+ "answer_correct": false,
+ "model": "openai/gpt-4o-mini",
+ "temperature": 0.0
+}

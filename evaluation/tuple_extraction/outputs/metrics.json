@@ -67,13 +67,13 @@
   },
   "human_review": {
     "disputed": 19,
-    "undecided": 19,
-    "spot_checked": 0,
-    "spot_check_agreement_with_judges": null
+    "undecided": 0,
+    "spot_checked": 11,
+    "spot_check_agreement_with_judges": 1.0
   },
   "accuracy": {
     "lower": {
-      "tuple_accuracy": 0.6271186440677966,
+      "tuple_accuracy": 0.6440677966101694,
       "n_tuples": 59,
       "by_template": {
         "T1": {
@@ -82,7 +82,7 @@
         },
         "T2": {
           "n": 10,
-          "accuracy": 0.5
+          "accuracy": 0.6
         },
         "T3": {
           "n": 7,
@@ -126,7 +126,7 @@
         },
         "Complication": {
           "n": 21,
-          "supported": 0.6190476190476191,
+          "supported": 0.6666666666666666,
           "category_correct": 0.9523809523809523
         },
         "Treatment-Medication": {
@@ -146,14 +146,14 @@
         },
         "all": {
           "n": 215,
-          "supported": 0.8883720930232558,
+          "supported": 0.8930232558139535,
           "category_correct": 0.9767441860465116
         }
       },
       "error_counts": {
-        "element not in response": 19,
+        "element not in response": 18,
         "category error": 5,
-        "relation not asserted": 19
+        "relation not asserted": 18
       }
     },
     "upper": {
@@ -216,7 +216,7 @@
         "Treatment-Medication": {
           "n": 17,
           "supported": 0.5294117647058824,
-          "category_correct": 0.8823529411764706
+          "category_correct": 0.8235294117647058
         },
         "Treatment-Examination": {
           "n": 20,
@@ -226,18 +226,18 @@
         "Treatment-Other": {
           "n": 7,
           "supported": 0.7142857142857143,
-          "category_correct": 1.0
+          "category_correct": 0.8571428571428571
         },
         "all": {
           "n": 215,
           "supported": 0.8930232558139535,
-          "category_correct": 0.986046511627907
+          "category_correct": 0.9767441860465116
         }
       },
       "error_counts": {
         "element not in response": 18,
-        "relation not asserted": 18,
-        "category error": 3
+        "category error": 5,
+        "relation not asserted": 18
       }
     }
   },
@@ -245,12 +245,12 @@
     "lower": {
       "main_diagnosis": {
         "distribution": {
-          "covered": 28,
-          "partial": 2
+          "covered": 29,
+          "partial": 1
         },
         "n_applicable": 30,
-        "score": 0.9666666666666667,
-        "fully_covered": 0.9333333333333333
+        "score": 0.9833333333333333,
+        "fully_covered": 0.9666666666666667
       },
       "final_answer": {
         "distribution": {
@@ -272,34 +272,34 @@
       },
       "complications": {
         "distribution": {
-          "covered": 5,
-          "not_applicable": 14,
-          "partial": 6,
+          "covered": 6,
+          "not_applicable": 10,
+          "partial": 9,
           "not_covered": 5
         },
-        "n_applicable": 16,
-        "score": 0.5,
-        "fully_covered": 0.3125
+        "n_applicable": 20,
+        "score": 0.525,
+        "fully_covered": 0.3
       },
       "key_findings": {
         "distribution": {
-          "partial": 28,
-          "covered": 1,
-          "not_covered": 1
+          "partial": 29,
+          "covered": 1
         },
         "n_applicable": 30,
-        "score": 0.5,
+        "score": 0.5166666666666667,
         "fully_covered": 0.03333333333333333
       }
     },
     "upper": {
       "main_diagnosis": {
         "distribution": {
-          "covered": 30
+          "covered": 29,
+          "partial": 1
         },
         "n_applicable": 30,
-        "score": 1.0,
-        "fully_covered": 1.0
+        "score": 0.9833333333333333,
+        "fully_covered": 0.9666666666666667
       },
       "final_answer": {
         "distribution": {
@@ -312,32 +312,32 @@
       "management": {
         "distribution": {
           "not_applicable": 7,
-          "covered": 19,
-          "partial": 4
+          "covered": 18,
+          "partial": 5
         },
         "n_applicable": 23,
-        "score": 0.9130434782608695,
-        "fully_covered": 0.8260869565217391
+        "score": 0.8913043478260869,
+        "fully_covered": 0.782608695652174
       },
       "complications": {
         "distribution": {
-          "covered": 8,
+          "covered": 6,
           "not_applicable": 10,
-          "partial": 6,
-          "not_covered": 6
+          "partial": 9,
+          "not_covered": 5
         },
         "n_applicable": 20,
-        "score": 0.55,
-        "fully_covered": 0.4
+        "score": 0.525,
+        "fully_covered": 0.3
       },
       "key_findings": {
         "distribution": {
-          "partial": 25,
-          "covered": 5
+          "partial": 29,
+          "covered": 1
         },
         "n_applicable": 30,
-        "score": 0.5833333333333334,
-        "fully_covered": 0.16666666666666666
+        "score": 0.5166666666666667,
+        "fully_covered": 0.03333333333333333
       }
     }
   },

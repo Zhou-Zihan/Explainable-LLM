@@ -1,0 +1,2231 @@
+{
+ "turns": [
+  {
+   "user": "I am a 37-year-old man. I have felt nauseated and light-headed for the past hour. While obtaining additional history, I vomited a large volume of bright red blood and became difficult to arouse.",
+   "assistant": "Thank you for sharing your symptoms. Based on your description, there are several concerning findings that need to be addressed urgently.\n\n1. **Nausea and Light-headedness**: These symptoms can indicate a variety of conditions, but in the context of your recent vomiting, they may suggest a significant underlying issue.\n\n2. **Vomiting Bright Red Blood**: This is known as hematemesis and is a serious symptom. The presence of bright red blood typically indicates that the bleeding is occurring from a source in the upper gastrointestinal tract, such as a bleeding ulcer, esophageal varices, or a tear in the esophagus (Mallory-Weiss tear).\n\n3. **Difficulty to Arouse**: This is particularly alarming as it suggests a potential decrease in consciousness, which could be due to significant blood loss leading to hypovolemic shock or other neurological issues.\n\nGiven these findings, the likely diagnosis is upper gastrointestinal bleeding, which can lead to complications such as shock or even death if not treated promptly. Immediate medical attention is required, and you should be evaluated in an emergency setting.\n\n**Recommended Management**: You will likely need urgent examinations such as an endoscopy to identify the source of the bleeding, along with supportive care including IV fluids and possibly blood transfusions.",
+   "tuples": [
+    {
+     "Symptom": [
+      "nausea",
+      "light-headedness",
+      "vomiting bright red blood",
+      "difficulty to arouse"
+     ],
+     "Diagnosis": [
+      "upper gastrointestinal bleeding"
+     ],
+     "Complication": [
+      "hypovolemic shock",
+      "decreased consciousness"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "upper gastrointestinal bleeding"
+     ],
+     "Treatment-Examination": [
+      "endoscopy"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "upper gastrointestinal bleeding"
+     ],
+     "Treatment-Medication": [
+      "IV fluids",
+      "blood transfusions"
+     ]
+    }
+   ]
+  },
+  {
+   "user": "I have esophageal varices secondary to alcohol-related cirrhosis and ascites treated with spironolactone. I drink eight to ten alcoholic beverages daily.",
+   "assistant": "Thank you for providing additional information about your medical history. Given your diagnosis of esophageal varices secondary to alcohol-related cirrhosis and ascites, along with your current alcohol consumption, we can refine our clinical reasoning.\n\n1. **Esophageal Varices**: These are dilated veins in the esophagus that can rupture and cause significant bleeding, which aligns with your symptom of vomiting bright red blood. The presence of varices is a direct complication of portal hypertension, often seen in patients with cirrhosis.\n\n2. **Alcohol-Related Cirrhosis**: Your history of heavy alcohol consumption (eight to ten drinks daily) is a significant risk factor for liver disease and its complications, including variceal bleeding.\n\n3. **Ascites**: This condition indicates fluid accumulation in the abdomen, which is also a complication of cirrhosis and can contribute to the overall severity of your condition.\n\n4. **Current Symptoms**: The nausea, light-headedness, and difficulty to arouse are concerning signs of potential hypovolemic shock due to significant blood loss from the varices.\n\nGiven this context, the likely diagnosis remains upper gastrointestinal bleeding due to ruptured esophageal varices. The complications could include severe hypovolemic shock and further liver decompensation.\n\n**Recommended Management**: Immediate medical intervention is critical. You will likely require urgent endoscopy for variceal band ligation or sclerotherapy, along with IV fluids and blood transfusions to stabilize your condition. Additionally, addressing your alcohol use is crucial for long-term management.",
+   "tuples": [
+    {
+     "Symptom": [
+      "nausea",
+      "light-headedness",
+      "vomiting bright red blood",
+      "difficulty to arouse"
+     ],
+     "Diagnosis": [
+      "upper gastrointestinal bleeding due to esophageal varices"
+     ],
+     "Complication": [
+      "hypovolemic shock",
+      "further liver decompensation"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "upper gastrointestinal bleeding due to esophageal varices"
+     ],
+     "Treatment-Examination": [
+      "endoscopy for variceal band ligation or sclerotherapy"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "upper gastrointestinal bleeding due to esophageal varices"
+     ],
+     "Treatment-Medication": [
+      "IV fluids",
+      "blood transfusions"
+     ]
+    }
+   ]
+  },
+  {
+   "user": "My temperature is 36.0°C (96.8°F), pulse is 110/min, respirations are 12/min, and blood pressure is 90/50 mm Hg.",
+   "assistant": "Thank you for providing your vital signs. These measurements are critical in assessing your current condition.\n\n1. **Temperature**: Your temperature of 36.0°C (96.8°F) is within the normal range, which suggests that there may not be an active infection at this moment.\n\n2. **Pulse**: A pulse rate of 110 beats per minute indicates tachycardia, which is often a compensatory response to low blood volume or shock. This is concerning in the context of your recent symptoms and history of bleeding.\n\n3. **Respirations**: Your respiratory rate of 12 breaths per minute is on the lower end of normal. While this is not immediately alarming, it should be monitored closely, especially in the context of potential shock.\n\n4. **Blood Pressure**: A blood pressure of 90/50 mm Hg is indicative of hypotension, which is a significant concern. This low blood pressure suggests that you may be experiencing hypovolemic shock due to the blood loss from your esophageal varices.\n\nGiven these vital signs, the diagnosis of upper gastrointestinal bleeding due to esophageal varices is further supported. The complications of hypovolemic shock are becoming more evident, and immediate intervention is necessary.\n\n**Recommended Management**: You require urgent medical attention, including IV fluid resuscitation to stabilize your blood pressure, blood transfusions to replace lost volume, and urgent endoscopy for intervention on the varices.",
+   "tuples": [
+    {
+     "Symptom": [
+      "nausea",
+      "light-headedness",
+      "vomiting bright red blood",
+      "difficulty to arouse",
+      "tachycardia",
+      "hypotension"
+     ],
+     "Diagnosis": [
+      "upper gastrointestinal bleeding due to esophageal varices"
+     ],
+     "Complication": [
+      "hypovolemic shock"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "upper gastrointestinal bleeding due to esophageal varices"
+     ],
+     "Treatment-Examination": [
+      "endoscopy for variceal band ligation or sclerotherapy"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "upper gastrointestinal bleeding due to esophageal varices"
+     ],
+     "Treatment-Medication": [
+      "IV fluids",
+      "blood transfusions"
+     ]
+    }
+   ]
+  },
+  {
+   "user": "My question is: Following initiation of intravenous fluids, which of the following is the most appropriate immediate management? (A) Arrange for transjugular intrahepatic portal vein shunting (B) Begin intravenous vasopressin therapy (C) Do endotracheal intubation (D) Do upper endoscopy (E) Insert an esophageal tube for balloon tamponade",
+   "assistant": "Thank you for your question regarding the immediate management following the initiation of intravenous fluids in the context of upper gastrointestinal bleeding due to esophageal varices.\n\nIn this scenario, the most appropriate immediate management option is:\n\n**(D) Do upper endoscopy.**\n\n**Rationale**:\n- **Upper Endoscopy**: This is the definitive treatment for bleeding esophageal varices. It allows for direct intervention, such as band ligation or sclerotherapy, to control the bleeding. Given your presentation with significant hematemesis and hypotension, urgent endoscopy is critical to address the source of bleeding.\n\n**Other Options**:\n- **(A) Transjugular intrahepatic portal vein shunting (TIPS)**: While this is a useful procedure for managing portal hypertension and variceal bleeding, it is not an immediate intervention and is typically considered after stabilization and initial endoscopic management.\n- **(B) Intravenous vasopressin therapy**: This can be used to reduce portal pressure but is not the first-line immediate management in acute bleeding situations.\n- **(C) Endotracheal intubation**: This may be necessary if the patient is unable to protect their airway or is in respiratory distress, but it is not the immediate priority compared to controlling the bleeding.\n- **(E) Esophageal tube for balloon tamponade**: This can be used as a temporary measure to control bleeding, but it is generally considered when endoscopy is not immediately available or if the patient is unstable.\n\nIn summary, the most appropriate immediate management after initiating intravenous fluids is to perform an upper endoscopy to address the bleeding varices.",
+   "tuples": [
+    {
+     "Symptom": [
+      "nausea",
+      "light-headedness",
+      "vomiting bright red blood",
+      "difficulty to arouse",
+      "tachycardia",
+      "hypotension"
+     ],
+     "Diagnosis": [
+      "upper gastrointestinal bleeding due to esophageal varices"
+     ],
+     "Complication": [
+      "hypovolemic shock"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "upper gastrointestinal bleeding due to esophageal varices"
+     ],
+     "Treatment-Examination": [
+      "endoscopy for variceal band ligation or sclerotherapy"
+     ]
+    },
+    {
+     "Diagnosis": [
+      "upper gastrointestinal bleeding due to esophageal varices"
+     ],
+     "Treatment-Medication": [
+      "IV fluids",
+      "blood transfusions"
+     ]
+    }
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "id": "n0",
+   "type": "Symptom",
+   "label": "nausea",
+   "aliases": [
+    "nausea"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n1",
+   "type": "Symptom",
+   "label": "light-headedness",
+   "aliases": [
+    "light-headedness"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n2",
+   "type": "Symptom",
+   "label": "vomiting bright red blood",
+   "aliases": [
+    "vomiting bright red blood"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n3",
+   "type": "Symptom",
+   "label": "difficulty to arouse",
+   "aliases": [
+    "difficulty to arouse"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n4",
+   "type": "Diagnosis",
+   "label": "upper gastrointestinal bleeding",
+   "aliases": [
+    "upper gastrointestinal bleeding",
+    "upper gastrointestinal bleeding due to esophageal varices"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n5",
+   "type": "Complication",
+   "label": "hypovolemic shock",
+   "aliases": [
+    "hypovolemic shock"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n6",
+   "type": "Complication",
+   "label": "decreased consciousness",
+   "aliases": [
+    "decreased consciousness"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n7",
+   "type": "Treatment-Examination",
+   "label": "endoscopy",
+   "aliases": [
+    "endoscopy",
+    "endoscopy for variceal band ligation or sclerotherapy"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n8",
+   "type": "Treatment-Medication",
+   "label": "IV fluids",
+   "aliases": [
+    "IV fluids"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n9",
+   "type": "Treatment-Medication",
+   "label": "blood transfusions",
+   "aliases": [
+    "blood transfusions"
+   ],
+   "first_turn": 0
+  },
+  {
+   "id": "n10",
+   "type": "Complication",
+   "label": "further liver decompensation",
+   "aliases": [
+    "further liver decompensation"
+   ],
+   "first_turn": 1
+  },
+  {
+   "id": "n11",
+   "type": "Symptom",
+   "label": "tachycardia",
+   "aliases": [
+    "tachycardia"
+   ],
+   "first_turn": 2
+  },
+  {
+   "id": "n12",
+   "type": "Symptom",
+   "label": "hypotension",
+   "aliases": [
+    "hypotension"
+   ],
+   "first_turn": 2
+  }
+ ],
+ "views": [
+  {
+   "turn": 0,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Symptom",
+     "label": "nausea",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n4",
+     "type": "Diagnosis",
+     "label": "upper gastrointestinal bleeding",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n1",
+     "type": "Symptom",
+     "label": "light-headedness",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n2",
+     "type": "Symptom",
+     "label": "vomiting bright red blood",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n3",
+     "type": "Symptom",
+     "label": "difficulty to arouse",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n5",
+     "type": "Complication",
+     "label": "hypovolemic shock",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n6",
+     "type": "Complication",
+     "label": "decreased consciousness",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n7",
+     "type": "Treatment-Examination",
+     "label": "endoscopy",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n8",
+     "type": "Treatment-Medication",
+     "label": "IV fluids",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n9",
+     "type": "Treatment-Medication",
+     "label": "blood transfusions",
+     "current": true,
+     "new": true
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n6",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n7",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n8",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n9",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": [
+    {
+     "kind": "drug-condition",
+     "source": "Web (aafp.org)",
+     "level": "contraindicated",
+     "nodes": [
+      "n9",
+      "n4"
+     ],
+     "description": "Web sources list \"Active blood loss\" as a contraindicated for blood transfusions."
+    },
+    {
+     "kind": "drug-condition",
+     "source": "Web (aafp.org)",
+     "level": "contraindicated",
+     "nodes": [
+      "n9",
+      "n5"
+     ],
+     "description": "Web sources list \"Hemodynamic instability\" as a contraindicated for blood transfusions."
+    }
+   ]
+  },
+  {
+   "turn": 1,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Symptom",
+     "label": "nausea",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n4",
+     "type": "Diagnosis",
+     "label": "upper gastrointestinal bleeding",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n1",
+     "type": "Symptom",
+     "label": "light-headedness",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n2",
+     "type": "Symptom",
+     "label": "vomiting bright red blood",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n3",
+     "type": "Symptom",
+     "label": "difficulty to arouse",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n5",
+     "type": "Complication",
+     "label": "hypovolemic shock",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n6",
+     "type": "Complication",
+     "label": "decreased consciousness",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n7",
+     "type": "Treatment-Examination",
+     "label": "endoscopy",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n8",
+     "type": "Treatment-Medication",
+     "label": "IV fluids",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n9",
+     "type": "Treatment-Medication",
+     "label": "blood transfusions",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n10",
+     "type": "Complication",
+     "label": "further liver decompensation",
+     "current": true,
+     "new": true
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n6",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n7",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n8",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n9",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n10",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": [
+    {
+     "kind": "drug-condition",
+     "source": "Web (aafp.org)",
+     "level": "contraindicated",
+     "nodes": [
+      "n9",
+      "n4"
+     ],
+     "description": "Web sources list \"Active blood loss\" as a contraindicated for blood transfusions."
+    },
+    {
+     "kind": "drug-condition",
+     "source": "Web (aafp.org)",
+     "level": "contraindicated",
+     "nodes": [
+      "n9",
+      "n5"
+     ],
+     "description": "Web sources list \"Hemodynamic instability\" as a contraindicated for blood transfusions."
+    }
+   ]
+  },
+  {
+   "turn": 2,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Symptom",
+     "label": "nausea",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n4",
+     "type": "Diagnosis",
+     "label": "upper gastrointestinal bleeding",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n1",
+     "type": "Symptom",
+     "label": "light-headedness",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n2",
+     "type": "Symptom",
+     "label": "vomiting bright red blood",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n3",
+     "type": "Symptom",
+     "label": "difficulty to arouse",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n5",
+     "type": "Complication",
+     "label": "hypovolemic shock",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n6",
+     "type": "Complication",
+     "label": "decreased consciousness",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n7",
+     "type": "Treatment-Examination",
+     "label": "endoscopy",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n8",
+     "type": "Treatment-Medication",
+     "label": "IV fluids",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n9",
+     "type": "Treatment-Medication",
+     "label": "blood transfusions",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n10",
+     "type": "Complication",
+     "label": "further liver decompensation",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n11",
+     "type": "Symptom",
+     "label": "tachycardia",
+     "current": true,
+     "new": true
+    },
+    {
+     "id": "n12",
+     "type": "Symptom",
+     "label": "hypotension",
+     "current": true,
+     "new": true
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n6",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n7",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n8",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n9",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n10",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n11",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n12",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": [
+    {
+     "kind": "drug-condition",
+     "source": "Web (aafp.org)",
+     "level": "contraindicated",
+     "nodes": [
+      "n9",
+      "n4"
+     ],
+     "description": "Web sources list \"Active blood loss\" as a contraindicated for blood transfusions."
+    },
+    {
+     "kind": "drug-condition",
+     "source": "Web (aafp.org)",
+     "level": "contraindicated",
+     "nodes": [
+      "n9",
+      "n5"
+     ],
+     "description": "Web sources list \"Hemodynamic instability\" as a contraindicated for blood transfusions."
+    },
+    {
+     "kind": "drug-condition",
+     "source": "Web (aafp.org)",
+     "level": "contraindicated",
+     "nodes": [
+      "n9",
+      "n12"
+     ],
+     "description": "Web sources list \"Hemodynamic instability\" as a contraindicated for blood transfusions."
+    }
+   ]
+  },
+  {
+   "turn": 3,
+   "nodes": [
+    {
+     "id": "n0",
+     "type": "Symptom",
+     "label": "nausea",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n4",
+     "type": "Diagnosis",
+     "label": "upper gastrointestinal bleeding",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n1",
+     "type": "Symptom",
+     "label": "light-headedness",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n2",
+     "type": "Symptom",
+     "label": "vomiting bright red blood",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n3",
+     "type": "Symptom",
+     "label": "difficulty to arouse",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n5",
+     "type": "Complication",
+     "label": "hypovolemic shock",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n6",
+     "type": "Complication",
+     "label": "decreased consciousness",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n7",
+     "type": "Treatment-Examination",
+     "label": "endoscopy",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n8",
+     "type": "Treatment-Medication",
+     "label": "IV fluids",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n9",
+     "type": "Treatment-Medication",
+     "label": "blood transfusions",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n10",
+     "type": "Complication",
+     "label": "further liver decompensation",
+     "current": false,
+     "new": false
+    },
+    {
+     "id": "n11",
+     "type": "Symptom",
+     "label": "tachycardia",
+     "current": true,
+     "new": false
+    },
+    {
+     "id": "n12",
+     "type": "Symptom",
+     "label": "hypotension",
+     "current": true,
+     "new": false
+    }
+   ],
+   "edges": [
+    {
+     "source": "n0",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n1",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n2",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n3",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n5",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n6",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n7",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n8",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n9",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n4",
+     "target": "n10",
+     "current": false,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n11",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    },
+    {
+     "source": "n12",
+     "target": "n4",
+     "current": true,
+     "status": "unconfirmed",
+     "evidence_source": null,
+     "relation": null
+    }
+   ],
+   "conflicts": [
+    {
+     "kind": "drug-condition",
+     "source": "Web (aafp.org)",
+     "level": "contraindicated",
+     "nodes": [
+      "n9",
+      "n4"
+     ],
+     "description": "Web sources list \"Active blood loss\" as a contraindicated for blood transfusions."
+    },
+    {
+     "kind": "drug-condition",
+     "source": "Web (aafp.org)",
+     "level": "contraindicated",
+     "nodes": [
+      "n9",
+      "n5"
+     ],
+     "description": "Web sources list \"Hemodynamic instability\" as a contraindicated for blood transfusions."
+    },
+    {
+     "kind": "drug-condition",
+     "source": "Web (aafp.org)",
+     "level": "contraindicated",
+     "nodes": [
+      "n9",
+      "n12"
+     ],
+     "description": "Web sources list \"Hemodynamic instability\" as a contraindicated for blood transfusions."
+    }
+   ]
+  }
+ ],
+ "evidence": {
+  "n0": {
+   "element": "nausea",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C0027497",
+    "name": "Nausea",
+    "definition": "An unpleasant sensation in the stomach usually accompanied by the urge to vomit. Common causes are early pregnancy, sea and motion sickness, emotional stress, intense pain, food poisoning, and various enteroviruses.",
+    "definition_source": "MSH",
+    "related": {
+     "manifestation_of": [
+      "MIGRAINE WITH OR WITHOUT AURA, SUSCEPTIBILITY TO, 5",
+      "MIGRAINE WITH OR WITHOUT AURA, SUSCEPTIBILITY TO, 6",
+      "MIGRAINE WITH OR WITHOUT AURA, SUSCEPTIBILITY TO, 3",
+      "MIGRAINE WITHOUT AURA, SUSCEPTIBILITY TO, 4",
+      "EPISODIC ATAXIA, TYPE 3",
+      "EPISODIC ATAXIA, TYPE 4",
+      "MIGRAINE WITH OR WITHOUT AURA, SUSCEPTIBILITY TO, 2",
+      "MIGRAINE WITH OR WITHOUT AURA, SUSCEPTIBILITY TO, 11"
+     ],
+     "clinically_associated_with": [
+      "MURMUR",
+      "HEPATITIS ALCOHOLIC",
+      "HIV TEST POSITIVE",
+      "WEIGHT LOSS",
+      "ESOPHAGEAL DYSMOTILITY",
+      "FEVER",
+      "DIABETES MELLITUS NON INSULIN DEPENDENT",
+      "KETOACIDOSIS DIABETIC"
+     ],
+     "associated_with": [
+      "gastrointestinal",
+      "Car sickness",
+      "Drug-induced nausea and vomiting, NOS",
+      "Outerspace sickness",
+      "Sea sickness",
+      "nausea disorder",
+      "Air sickness"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "nausea causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Nausea (Feeling Sick or Nauseous ) Causes & Treatment",
+      "snippet": "Chemicals in your blood: triggering nausea if it detects them. Your brain itself: Pressure on your brain and brain activity disruptions can ...",
+      "link": "https://my.clevelandclinic.org/health/symptoms/nausea",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Nausea and vomiting - Causes and definition",
+      "snippet": "Motion sickness and drinking alcohol are among the many common causes of nausea and vomiting. Serious diseases can also have this effect.",
+      "link": "https://www.mayoclinic.org/symptoms/nausea/basics/causes/sym-20050736",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Chronic Nausea Causes",
+      "snippet": "Nausea is not a disease itself, but can be a symptom of many disorders related to the digestive system, including: Gastroesophageal reflux disease (GERD) ...",
+      "link": "https://stanfordhealthcare.org/medical-conditions/digestion-and-metabolic-health/chronic-nausea/causes.html",
+      "domain": "stanfordhealthcare.org"
+     },
+     {
+      "title": "Nausea",
+      "snippet": "Common abdominal causes of nausea include inflammation of the liver (hepatitis) or pancreas (pancreatitis); a blocked or stretched intestine or ...",
+      "link": "https://www.harvardhealth.org/digestive-health/nausea-a-to-z",
+      "domain": "harvardhealth.org"
+     },
+     {
+      "title": "Why Do I Feel Nauseous? 12 Reasons - Gastroenterologist San Antonio",
+      "snippet": "Common Reasons Why You Feel Nauseous · 1. Stomach virus, called gastroenteritis · 2. Food poisoning · 3. Indigestion or overeating · 4. Acid reflux ...",
+      "link": "https://www.gastroconsa.com/why-do-i-feel-nauseous-12-reasons/",
+      "domain": "gastroconsa.com"
+     }
+    ]
+   }
+  },
+  "n1": {
+   "element": "light-headedness",
+   "type": "Symptom",
+   "umls": null,
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "light-headedness causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Dizziness | Pediatric Health Associates Ltd. – Chicago, IL",
+      "snippet": "Cause is often due to reduced blood flow to the brain for a short time. Standing too long in one place. Too Much Sun or Hot Tub Use. Skipping a ...",
+      "link": "https://www.pedhealth.net/are-you-sick/dizziness",
+      "domain": "pedhealth.net"
+     },
+     {
+      "title": "That's the twist! How to cope with dizziness when turning the head? - Acare Global",
+      "snippet": "Non-vestibular causes. These can be disorders of the nervous system, lack of blood supply to the brain, deformation of the spine, high or low blood pressure, ...",
+      "link": "https://acare.abbott.com/en/how-to-cope-with-dizziness/",
+      "domain": "acare.abbott.com"
+     },
+     {
+      "title": "Why Am I Dizzy? Common Causes and When to See a Doctor",
+      "snippet": "This feeling can sometimes be due to dehydration—needing more fluids/water. The sensation could also be due to being low in electrolytes or ...",
+      "link": "https://www.summahealth.org/blog/dizziness-common-causes-when-to-see-a-doctor",
+      "domain": "summahealth.org"
+     },
+     {
+      "title": "What could be causing my lightheadedness and dizziness?",
+      "snippet": null,
+      "link": "https://www.icliniq.com/qa/lightheadedness/what-could-be-causing-my-lightheadedness-and-dizziness",
+      "domain": "icliniq.com"
+     },
+     {
+      "title": "Why am I experiencing sudden dizziness?",
+      "snippet": null,
+      "link": "https://www.clinicspots.com/question/why-i-feel-suddenly-dizziness",
+      "domain": "clinicspots.com"
+     }
+    ]
+   }
+  },
+  "n2": {
+   "element": "vomiting bright red blood",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C2129028",
+    "name": "bright red blood in urine",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "vomiting bright red blood causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Hematemesis (Vomiting Blood): Causes, What it Is & Treatment",
+      "snippet": "Bright red blood is fresh and indicates an active bleed, which might be heavier and more urgent. Coffee ground vomit — blood that looks brown and lumpy — is ...",
+      "link": "https://my.clevelandclinic.org/health/symptoms/17708-vomiting-blood",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Vomiting blood - Causes and definition",
+      "snippet": "Blood in vomit may be bright red, or it may appear black or dark brown like coffee grounds. ... blood vessels is a common cause of vomiting blood.",
+      "link": "https://www.mayoclinic.org/symptoms/vomiting-blood/basics/causes/sym-20050732",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Vomiting blood",
+      "snippet": "Causes of vomiting blood · gastritis · stomach ulcers · heart burn and acid reflux · alcohol-related liver disease · damage to your food pipe from being sick or ...",
+      "link": "https://www.nhs.uk/symptoms/vomiting-blood/",
+      "domain": "nhs.uk"
+     },
+     {
+      "title": "What is hematemesis? Vomiting blood, explained",
+      "snippet": "What are the most common causes of hematemesis? · Benign stomach ulcers · Cancer · Cirrhosis of the liver with portal hypertension · Varicose veins.",
+      "link": "https://www.mdanderson.org/cancerwise/what-is-hematemesis--vomiting-blood--explained.h00-159774867.html",
+      "domain": "mdanderson.org"
+     },
+     {
+      "title": "Vomiting blood: MedlinePlus Medical Encyclopedia",
+      "snippet": "Causes · Bleeding ulcer in the stomach, first part of the small intestine, or esophagus · Blood clotting disorders · Defects in the blood vessels ...",
+      "link": "https://medlineplus.gov/ency/article/003118.htm",
+      "domain": "medlineplus.gov"
+     }
+    ]
+   }
+  },
+  "n3": {
+   "element": "difficulty to arouse",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C1299586",
+    "name": "Has difficulty doing (qualifier value)",
+    "definition": "Something not easily done, accomplished, comprehended, or solved.",
+    "definition_source": "NCI",
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "difficulty to arouse causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Sexual Dysfunction: Disorders, Causes, Types & Treatment",
+      "snippet": "Sexual dysfunction prevents you from enjoying wanting to engage in sexual activity. Stress, medication, health conditions and hormones are ...",
+      "link": "https://my.clevelandclinic.org/health/diseases/9121-sexual-dysfunction",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Genital Arousal Disorder",
+      "snippet": "What causes genital arousal disorder? · Anxiety or depression · Problems with your partner · Tiredness · Sexual abuse or trauma in your past · Low sex hormone levels.",
+      "link": "https://www.plannedparenthood.org/learn/sex-pleasure-and-sexual-dysfunction/sexual-dysfunction/genital-arousal-disorder",
+      "domain": "plannedparenthood.org"
+     },
+     {
+      "title": "Female sexual dysfunction - Symptoms and causes",
+      "snippet": "Medical conditions can lead to sexual dysfunction. These may include cancer, diabetes, kidney failure, multiple sclerosis, heart disease and ...",
+      "link": "https://www.mayoclinic.org/diseases-conditions/female-sexual-dysfunction/symptoms-causes/syc-20372549",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Struggling with Low Arousal? Here's What You Can Do to Help.",
+      "snippet": "arousal difficulties can be caused by many things, including performance anxiety, negative body image, relationship difficulties, mental health ...",
+      "link": "https://www.blueheart.io/post/low-arousal",
+      "domain": "blueheart.io"
+     },
+     {
+      "title": "Female Sexual Arousal Disorder: Symptoms, Causes, and Treatment",
+      "snippet": "FSIAD can stem from psychological factors like stress, anxiety, or depression; hormonal shifts during menopause or pregnancy; anatomical issues such as reduced ...",
+      "link": "https://www.healthline.com/health/female-sexual-arousal-disorder",
+      "domain": "healthline.com"
+     }
+    ]
+   }
+  },
+  "n4": {
+   "element": "upper gastrointestinal bleeding",
+   "type": "Diagnosis",
+   "umls": {
+    "cui": "C0744324",
+    "name": "GASTROINTESTINAL BLEED UPPER REPEATED",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "upper gastrointestinal bleeding diagnosis and treatment",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Upper Gastrointestinal Bleeding - StatPearls - NCBI Bookshelf - NIH",
+      "snippet": "by C Antunes · 2024 · Cited by 120 — Timely triage, early resuscitation, and endoscopic evaluation are critical to improving outcomes for patients with upper GI bleeding.",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK470300/",
+      "domain": "ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Gastrointestinal bleeding - Diagnosis and treatment",
+      "snippet": "Upper endoscopy. An upper endoscopy procedure involves passing a long, flexible tube called an endoscope down the throat and into the esophagus.",
+      "link": "https://www.mayoclinic.org/diseases-conditions/gastrointestinal-bleeding/diagnosis-treatment/drc-20372732",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Diagnosis and Management of Upper Gastrointestinal Bleeding | AFP",
+      "snippet": "by T WILKINS · 2012 · Cited by 142 — Treatment. Early upper endoscopy (within 24 hours of presentation) is recommended in most patients with upper gastrointestinal bleeding because ...",
+      "link": "https://www.aafp.org/afp/2012/0301/p469",
+      "domain": "aafp.org"
+     },
+     {
+      "title": "Gastrointestinal (GI) Bleeding: Symptoms, Diagnosis, Treatment",
+      "snippet": "Gastrointestinal (GI) bleeding can occur along any part of the digestive tract. Upper and lower GI bleeds typically do not require surgery.",
+      "link": "https://my.clevelandclinic.org/health/diseases/23391-gastrointestinal-gi-bleeding",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Diagnosis of GI Bleeding - NIDDK",
+      "snippet": "A doctor inserts a catheter into your blood vessel, adds the dye, and then takes x-ray images. Doctors will analyze the images for signs of active GI bleeding.",
+      "link": "https://www.niddk.nih.gov/health-information/digestive-diseases/gastrointestinal-bleeding/diagnosis",
+      "domain": "niddk.nih.gov"
+     }
+    ]
+   }
+  },
+  "n5": {
+   "element": "hypovolemic shock",
+   "type": "Complication",
+   "umls": {
+    "cui": "C0020683",
+    "name": "Hypovolemic Shock",
+    "definition": "Shock resulting from insufficient blood volume for the maintenance of adequate cardiac output, blood pressure and tissue perfusion.",
+    "definition_source": "NCI",
+    "related": {
+     "associated_with": [
+      "Post-traumatic pulmonary insufficiency",
+      "Pulmonary insufficiency following trauma",
+      "Pulmonary insufficiency following shock",
+      "Traumatic wet lung",
+      "Pulmonary insufficiency following surgery",
+      "Congestive atelectasis",
+      "Wet lung disease of newborn",
+      "Cardiorespiratory distress syndrome of newborn"
+     ],
+     "due_to": [
+      "hipovolemia",
+      "Hypovolemia"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "hypovolemic shock",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Hypovolemic Shock: Causes, Symptoms and Treatment",
+      "snippet": "Hypovolemic shock is a dangerous condition in which your heart can't get your body the blood (and oxygen) it needs to function.",
+      "link": "https://my.clevelandclinic.org/health/diseases/22795-hypovolemic-shock",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Hypovolemic shock: MedlinePlus Medical Encyclopedia",
+      "snippet": "Hypovolemic shock is an emergency condition in which severe blood or other fluid loss makes the heart unable to pump enough blood to the body.",
+      "link": "https://medlineplus.gov/ency/article/000167.htm",
+      "domain": "medlineplus.gov"
+     },
+     {
+      "title": "Hypovolemia and Hypovolemic Shock - StatPearls - NCBI Bookshelf",
+      "snippet": "by S Taghavi · 2025 · Cited by 30 — Hypovolemic shock is a life-threatening condition caused by a significant reduction in blood volume, which prevents the heart from pumping ...",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK513297/",
+      "domain": "ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Hypovolemic Shock: Background, Pathophysiology, Etiology",
+      "snippet": "Hypovolemic shock refers to a medical or surgical condition in which rapid fluid loss results in multiple organ failure due to inadequate ...",
+      "link": "https://emedicine.medscape.com/article/760145-overview",
+      "domain": "emedicine.medscape.com"
+     },
+     {
+      "title": "Understanding Hypovolemic Shock",
+      "snippet": "During hypovolemic shock, the body has lost too much blood or other fluids. As a result, the body's vital organs can't get enough oxygen-rich blood. Without ...",
+      "link": "https://www.ummhealth.org/health-library/understanding-hypovolemic-shock",
+      "domain": "ummhealth.org"
+     }
+    ]
+   }
+  },
+  "n6": {
+   "element": "decreased consciousness",
+   "type": "Complication",
+   "umls": {
+    "cui": "C1821572",
+    "name": "Decreased level of consciousness",
+    "definition": "",
+    "definition_source": null,
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "decreased consciousness",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Overview of Disorders of Consciousness - Body and Mind - Brainline.org",
+      "snippet": "The term “disorder of consciousness” (DoC) describes a group of conditions that involve difficulty with awareness that includes coma, unresponsive wakefulness ...",
+      "link": "https://www.brainline.org/dchub/body-mind",
+      "domain": "brainline.org"
+     },
+     {
+      "title": "Covert narrative capacity: Mental life in patients thought to lack consciousness - PMC",
+      "snippet": "by L Naci · 2016 · Cited by 42 — Despite the apparent absence of external signs of consciousness, a significant proportion of behaviorally nonresponsive patients can respond ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5221458/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Alterations in Consciousness | The Washington Manual of Medical Therapeutics",
+      "snippet": "Mild systemic illness (e.g., urinary tract infections), introduction of new medications, fever, and/or sleep deprivation are common causes of delirium in the ...",
+      "link": "https://www.unboundmedicine.com/washingtonmanual/view/Washington-Manual-of-Medical-Therapeutics/602400/all/Alterations_in_Consciousness?q=complications",
+      "domain": "unboundmedicine.com"
+     },
+     {
+      "title": "Altered Level of Consciousness",
+      "snippet": "Altered consciousness refers to a state in which an individual experiences a reduced ability to remain alert, aware, and oriented in their ...",
+      "link": "https://www.edsho.com/post/altered-level-of-consciousness",
+      "domain": "edsho.com"
+     },
+     {
+      "title": "Altered States Of Consciousness Explained In Simple Terms",
+      "snippet": "In this video, we'll uncover the reasons behind their existence, drawing from neuroscience insights and mindfulness techniques.",
+      "link": "https://www.youtube.com/watch?v=d1k4dB17XRQ",
+      "domain": "youtube.com"
+     }
+    ]
+   }
+  },
+  "n7": {
+   "element": "endoscopy",
+   "type": "Treatment-Examination",
+   "umls": {
+    "cui": "C0014245",
+    "name": "Endoscopy (procedure)",
+    "definition": "Procedures of applying ENDOSCOPES for disease diagnosis and treatment. Endoscopy involves passing an optical instrument through a small incision in the skin i.e., percutaneous; or through a natural orifice and along natural body pathways such as the digestive tract; and/or through an incision in the wall of a tubular structure or organ, i.e. transluminal, to examine or perform surgery on the interior parts of the body.",
+    "definition_source": "MSH",
+    "related": {
+     "has_method": [
+      "Inspection - action",
+      "inspección (acción)"
+     ],
+     "associated_with": [
+      "foreign body left following endoscopic examination causing adhesions",
+      "foreign body left following endoscopic examination causing obstruction",
+      "foreign body left following endoscopic examination causing perforation",
+      "foreign body left following endoscopic examination causing complication"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "endoscopy indications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Chapter 24: Indications & Outcomes of Gastrointestinal Endoscopy - NIDDK",
+      "snippet": "The most common indications for EGD were reflux symptoms (28.3 percent), alarm symptoms (27.7 percent), dysphagia (20.5 percent), signs of bleeding (20.4 ...",
+      "link": "https://www.niddk.nih.gov/about-niddk/strategic-plans-reports/burden-of-digestive-diseases-in-united-states/indications-outcomes-gastrointestinal-endoscopy",
+      "domain": "niddk.nih.gov"
+     },
+     {
+      "title": "Endoscopy: Procedure, Types, What To Expect",
+      "snippet": "Healthcare providers use endoscopies to screen for conditions and diagnose diseases. A colonoscopy is probably the most well-known endoscopy ...",
+      "link": "https://my.clevelandclinic.org/health/diagnostics/25126-endoscopy",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "When Is an Upper Endoscopy Recommended? Common Indications",
+      "snippet": "Unexplained abdominal pain, nausea, vomiting, or gastrointestinal bleeding are additional indications. If there is concern about ulcers, gastritis, or infection ...",
+      "link": "https://www.amarillogastro.com/blog/1433185-when-is-an-upper-endoscopy-recommended-common-indications/",
+      "domain": "amarillogastro.com"
+     },
+     {
+      "title": "Upper GI Endoscopy",
+      "snippet": "Why might I need an upper GI endoscopy? ; Trouble swallowing (dysphagia); Unexplained weight loss; Upper belly pain or chest pain that is not heart-related ; GERD ...",
+      "link": "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/upper-gi-endoscopy",
+      "domain": "hopkinsmedicine.org"
+     },
+     {
+      "title": "Appropriate use of GI endoscopy - ASGE Guidelines",
+      "snippet": "Screening of asymptomatic, average-risk patients at risk of colonic neoplasia. ... Evaluation and treatment of suspected distal colonic disease ...",
+      "link": "https://www.asge.org/home/resources/publications/guidelines/appropriate-use-of-gi-endoscopy",
+      "domain": "asge.org"
+     }
+    ]
+   }
+  },
+  "n8": {
+   "element": "IV fluids",
+   "type": "Treatment-Medication",
+   "umls": {
+    "cui": "C0016286",
+    "name": "Fluid Therapy",
+    "definition": "Therapy whose basic objective is to restore the volume and composition of the body fluids to normal with respect to WATER-ELECTROLYTE BALANCE. Fluids may be administered intravenously, orally, by intermittent gavage, or by HYPODERMOCLYSIS.",
+    "definition_source": "MSH",
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [
+    {
+     "condition": "cardiogenic shock",
+     "level": "caution",
+     "source": "Web (ncbi.nlm.nih.gov)"
+    },
+    {
+     "condition": "congestive heart failure",
+     "level": "caution",
+     "source": "Web (ncbi.nlm.nih.gov)"
+    },
+    {
+     "condition": "renal conditions",
+     "level": "contraindicated",
+     "source": "Web (pmc.ncbi.nlm.nih.gov)"
+    },
+    {
+     "condition": "hypernatremia",
+     "level": "contraindicated",
+     "source": "Web (pmc.ncbi.nlm.nih.gov)"
+    },
+    {
+     "condition": "fluid overload",
+     "level": "contraindicated",
+     "source": "Web (pmc.ncbi.nlm.nih.gov)"
+    },
+    {
+     "condition": "increased intracranial pressure (ICP)",
+     "level": "contraindicated",
+     "source": "Web (aclscertification.org)"
+    },
+    {
+     "condition": "head trauma",
+     "level": "contraindicated",
+     "source": "Web (aclscertification.org)"
+    },
+    {
+     "condition": "stroke",
+     "level": "contraindicated",
+     "source": "Web (aclscertification.org)"
+    }
+   ],
+   "web": {
+    "query": "IV fluids contraindications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Fluid Management - StatPearls - NCBI Bookshelf",
+      "snippet": "by MR Castera · 2025 · Cited by 34 — Fluid administration is often avoided or requires careful balance in conditions such as cardiogenic shock, congestive heart failure, renal ...",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK532305/",
+      "domain": "ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Intravenous (IV) Fluids: Types, Uses, and Administration",
+      "snippet": "Critical Contraindications: Hypotonic fluids should never be given to patients with increased intracranial pressure (ICP), head trauma, or stroke. Because these ...",
+      "link": "https://aclscertification.org/intravenous-iv-fluids-explained/",
+      "domain": "aclscertification.org"
+     },
+     {
+      "title": "Contraindications to Intravenous Injection",
+      "snippet": "Medications that can cause tissue necrosis or pain when injected subcutaneously or intramuscularly: Examples include calcium chloride and ...",
+      "link": "https://www.vinmec.com/eng/blog/contraindications-for-intravenous-injection-en",
+      "domain": "vinmec.com"
+     },
+     {
+      "title": "Intravenous fluid therapy: essential components and key considerations - PMC",
+      "snippet": "by C Silva · 2025 · Cited by 9 — It is contraindicated in patients with hypernatremia, fluid overload, and certain renal conditions. It can lead to hyperchloremic metabolic ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12321458/",
+      "domain": "pmc.ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "IV Fluids and Solutions Guide & Cheat Sheet (2023 Update)",
+      "snippet": "Indications are the same for Lactated Ringer's but without the contraindications related to lactate. Nursing Considerations for Isotonic IV ...",
+      "link": "https://nurseslabs.com/iv-fluids/",
+      "domain": "nurseslabs.com"
+     }
+    ]
+   }
+  },
+  "n9": {
+   "element": "blood transfusions",
+   "type": "Treatment-Medication",
+   "umls": {
+    "cui": "C0005841",
+    "name": "Blood Transfusion",
+    "definition": "The introduction of whole blood or blood component directly into the blood stream. (Dorland, 27th ed)",
+    "definition_source": "MSH",
+    "related": {}
+   },
+   "drugbank": null,
+   "contraindications": [
+    {
+     "condition": "Preterm infants",
+     "level": "contraindicated",
+     "source": "Web (aafp.org)"
+    },
+    {
+     "condition": "Children with cyanotic heart disease",
+     "level": "contraindicated",
+     "source": "Web (aafp.org)"
+    },
+    {
+     "condition": "Severe hypoxemia",
+     "level": "contraindicated",
+     "source": "Web (aafp.org)"
+    },
+    {
+     "condition": "Active blood loss",
+     "level": "contraindicated",
+     "source": "Web (aafp.org)"
+    },
+    {
+     "condition": "Hemodynamic instability",
+     "level": "contraindicated",
+     "source": "Web (aafp.org)"
+    },
+    {
+     "condition": "Non-anemic thrombocytopenic patients",
+     "level": "contraindicated",
+     "source": "Web (vin.com)"
+    },
+    {
+     "condition": "Patients or parents refusing transfusions for religious reasons",
+     "level": "caution",
+     "source": "Web (ncbi.nlm.nih.gov)"
+    }
+   ],
+   "web": {
+    "query": "blood transfusions contraindications",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Blood Transfusion - StatPearls - NCBI Bookshelf",
+      "snippet": "by S Lotterman · 2023 · Cited by 91 — No absolute contraindications exist, but some patients or their parents (in pediatric cases) may refuse transfusions for religious reasons.[31]",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK499824/",
+      "domain": "ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Transfusion of Blood and Blood Products: Indications and ...",
+      "snippet": "by S SHARMA · 2011 · Cited by 434 — not be used in preterm infants or children with cyanotic heart disease, severe hypoxemia, active blood loss, or hemodynamic instability. ...",
+      "link": "https://www.aafp.org/afp/2011/0315/p719",
+      "domain": "aafp.org"
+     },
+     {
+      "title": "Blood Transfusions Side Effects and Reactions",
+      "snippet": "Risks & Complications · HIV. All donated blood is thoroughly tested for HIV. · Hepatitis B and C. The odds of catching hepatitis B from donated blood is about 1 ...",
+      "link": "https://www.redcrossblood.org/donate-blood/blood-donation-process/what-happens-to-donated-blood/blood-transfusions/risks-complications.html",
+      "domain": "redcrossblood.org"
+     },
+     {
+      "title": "Total or Partial Blood Transfusion: Indications and Contraindications",
+      "snippet": "The administration of fresh total blood as therapy for non-anemic thrombocytopenic patients is contraindicated, due to the possibility of further worsening of ...",
+      "link": "https://www.vin.com/apputil/content/defaultadv1.aspx?pId=11290&meta=Generic...&catId=33320&id=4252726&ind=213&objTypeID=17",
+      "domain": "vin.com"
+     },
+     {
+      "title": "Blood Safety Basics",
+      "snippet": "The most common adverse reactions from blood transfusions are allergic and febrile reactions, If their answers indicate they are not well or ...",
+      "link": "https://www.cdc.gov/blood-safety/about/index.html",
+      "domain": "cdc.gov"
+     }
+    ]
+   }
+  },
+  "n10": {
+   "element": "further liver decompensation",
+   "type": "Complication",
+   "umls": {
+    "cui": "C0231187",
+    "name": "Decompensation",
+    "definition": "The inability of an organ or organ system to maintain homeostasis due to functional overload, often caused by the presence of disease intrinsic to the organ or organ system, or dysfunction in other organ systems.",
+    "definition_source": "NCI",
+    "related": {
+     "associated_with": [
+      "Decompensated chronic heart failure",
+      "insuficiencia cardíaca crónica descompensada",
+      "Decompensated cardiac failure",
+      "insuficiencia cardíaca descompensada"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "further liver decompensation",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Recompensation factors for patients with decompensated cirrhosis",
+      "snippet": "by X Xu · 2021 · Cited by 33 — Recompensation is a special phase of decompensated liver cirrhosis. (further development of decompensation, recurrent infections, ACLF and death) of cirrhosis. ...",
+      "link": "https://bmjopen.bmj.com/content/11/6/e043083",
+      "domain": "bmjopen.bmj.com"
+     },
+     {
+      "title": "Compensated vs decompensated cirrhosis explained",
+      "snippet": "Decompensated cirrhosis means that one or more major complications have developed. These can include: Ascites: fluid buildup in the abdomen.",
+      "link": "https://www.facebook.com/MayoClinicGIHep/posts/know-your-liver-an-october-awareness-series-post-5-of-9compensated-vs-decompensa/1612521010888240/",
+      "domain": "facebook.com"
+     },
+     {
+      "title": "Etiological cure prevents further decompensation and mortality in ...",
+      "snippet": "Etiological cure prevents further decompensation and mortality in patients with cirrhosis with ascites as the single first decompensating event. Background and ...",
+      "link": "https://falkfoundation.org/en/fgr/detail/etiological-cure-prevents-further-decompensation-and-mortality-in-patients-with-cirrhosis-with-ascites-as-the-single-first-decompensating-event/",
+      "domain": "falkfoundation.org"
+     },
+     {
+      "title": "What's gonna happen w/ my decompensated liver disease?",
+      "snippet": null,
+      "link": "https://connect.mayoclinic.org/discussion/whats-gonna-happen-w-my-decompensated-liver-disease/",
+      "domain": "connect.mayoclinic.org"
+     },
+     {
+      "title": "Compensated vs Decompansated This 4 Features if patient has 1 of the following ...",
+      "snippet": null,
+      "link": "https://www.facebook.com/groups/SynapseMedicalAcademy/posts/2173595613031542/",
+      "domain": "facebook.com"
+     }
+    ]
+   }
+  },
+  "n11": {
+   "element": "tachycardia",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C0039231",
+    "name": "Tachycardia",
+    "definition": "Abnormally rapid heartbeat, usually with a HEART RATE above 100 beats per minute for adults. Tachycardia accompanied by disturbance in the cardiac depolarization (cardiac arrhythmia) is called tachyarrhythmia.",
+    "definition_source": "MSH",
+    "related": {
+     "associated_with": [
+      "Tachycardia-induced cardiomyopathy",
+      "miocardiopatía inducida por taquicardia",
+      "anxiety with rapid heartbeat",
+      "chronic atrial fibrillation",
+      "atrial tachycardia",
+      "cardiovascular",
+      "paroxysmal atrial fibrillation",
+      "paf"
+     ],
+     "manifestation_of": [
+      "PAROXYSMAL EXTREME PAIN DISORDER",
+      "HYPERTHYROIDISM, NONAUTOIMMUNE",
+      "ATRIAL FIBRILLATION, FAMILIAL, 3",
+      "ATRIAL FIBRILLATION, FAMILIAL, 1",
+      "VISCERAL NEUROPATHY, FAMILIAL, 1, AUTOSOMAL RECESSIVE",
+      "HYPERMETABOLISM DUE TO UNCOUPLED MITOCHONDRIAL OXIDATIVE PHOSPHORYLATION 1",
+      "FRUCTOSE-1,6-BISPHOSPHATASE DEFICIENCY",
+      "TRIMETHYLAMINURIA"
+     ],
+     "clinically_associated_with": [
+      "CONGESTIVE HEART FAILURE",
+      "EXERCISE THALLIUM",
+      "COPD EXACERBATION",
+      "CONGESTIVE HEART FAILURE DECOMPENSATED",
+      "SIGN SYMPTOM COMPLEX",
+      "EBSTEIN ANOMALY",
+      "EKG ABNORMAL",
+      "CARDIOMYOPATHY VIRAL"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "tachycardia causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Tachycardia - Symptoms and causes",
+      "snippet": "Tachycardia is an increased heart rate for any reason. If a fast heart rate is caused by exercise or stress, it's called sinus tachycardia.",
+      "link": "https://www.mayoclinic.org/diseases-conditions/tachycardia/symptoms-causes/syc-20355127",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Tachycardia | Fact Sheets",
+      "snippet": "It can be caused by exercise, fever, pain, anxiety, anemia, hyperthyroidism, or fright. However, tachycardia is considered abnormal when one's heart rate ...",
+      "link": "https://www.yalemedicine.org/conditions/tachycardia",
+      "domain": "yalemedicine.org"
+     },
+     {
+      "title": "What Causes Tachycardia? Exploring the Triggers Behind a Rapid Heartbeat",
+      "snippet": "Tachycardia happens when signals in the heart speed up due to triggers like stress, fever, dehydration, caffeine, nicotine, certain medicines, or heart rhythm ...",
+      "link": "https://cvgcares.com/what-causes-tachycardia-exploring-the-triggers-behind-a-rapid-heartbeat/",
+      "domain": "cvgcares.com"
+     },
+     {
+      "title": "Tachycardia - Condition",
+      "snippet": "Common causes of tachycardia can include fever, exercise, stress, alcohol and drug use, electrolyte imbalance, and too much caffeine.",
+      "link": "https://www.massgeneralbrigham.org/en/conditions/718/tachycardia",
+      "domain": "massgeneralbrigham.org"
+     },
+     {
+      "title": "Tachycardia (High Heart Rate): Symptoms & Treatment",
+      "snippet": "Tachycardia causes include: Stress · Dehydration · High blood pressure; Other heart problems, like coronary artery disease · Low blood sugar ...",
+      "link": "https://my.clevelandclinic.org/health/diseases/22108-tachycardia",
+      "domain": "my.clevelandclinic.org"
+     }
+    ]
+   }
+  },
+  "n12": {
+   "element": "hypotension",
+   "type": "Symptom",
+   "umls": {
+    "cui": "C0020649",
+    "name": "Hypotension",
+    "definition": "Abnormally low BLOOD PRESSURE that can result in inadequate blood flow to the brain and other vital organs. Common symptom is DIZZINESS but greater negative impacts on the body occur when there is prolonged depravation of oxygen and nutrients.",
+    "definition_source": "MSH",
+    "related": {
+     "associated_with": [
+      "cardiac catheterization hemodynamics assessment systemic hypotension",
+      "abnormalities of blood pressure",
+      "abnormalities of blood pressure regulation",
+      "cardiovascular",
+      "orthostatic hypotension",
+      "postural hypotension"
+     ],
+     "manifestation_of": [
+      "ERYTHROCYTOSIS, FAMILIAL, 2",
+      "BARTTER SYNDROME, TYPE 3",
+      "GLYCOGEN STORAGE DISEASE OF HEART, LETHAL CONGENITAL",
+      "CORTICOSTEROID-BINDING GLOBULIN DEFICIENCY",
+      "PSEUDOHYPOALDOSTERONISM, TYPE I, AUTOSOMAL DOMINANT",
+      "AROMATIC L-AMINO ACID DECARBOXYLASE DEFICIENCY",
+      "ANALBUMINEMIA",
+      "CORTICOSTERONE METHYLOXIDASE TYPE I DEFICIENCY"
+     ],
+     "clinically_associated_with": [
+      "CARDIAC ARREST",
+      "CONGESTIVE HEART FAILURE",
+      "VENTRICULAR SEPTAL DEFECT",
+      "DIABETIC NEPHROPATHY",
+      "DIABETIC RETINOPATHY",
+      "ACIDOSIS METABOLIC ELEVATED ANION GAP",
+      "PNEUMONIA BACTERIAL PNEUMOCOCCAL",
+      "SIGN SYMPTOM COMPLEX"
+     ]
+    }
+   },
+   "drugbank": null,
+   "contraindications": [],
+   "web": {
+    "query": "hypotension causes",
+    "answer_box": null,
+    "knowledge_graph": null,
+    "results": [
+     {
+      "title": "Low blood pressure (hypotension) - Symptoms and causes",
+      "snippet": "The causes of low blood pressure include dehydration and other serious medical conditions. It's important to find out what's causing low blood ...",
+      "link": "https://www.mayoclinic.org/diseases-conditions/low-blood-pressure/symptoms-causes/syc-20355465",
+      "domain": "mayoclinic.org"
+     },
+     {
+      "title": "Low Blood Pressure (Hypotension): Causes & Symptoms",
+      "snippet": "Low blood pressure is a reading below 90/60 mm Hg. Many issues can cause low blood pressure. Treatment varies depending on what's causing it. Symptoms of low ...",
+      "link": "https://my.clevelandclinic.org/health/diseases/21156-low-blood-pressure-hypotension",
+      "domain": "my.clevelandclinic.org"
+     },
+     {
+      "title": "Hypotension - StatPearls - NCBI Bookshelf - NIH",
+      "snippet": "by RJ Chen · 2025 · Cited by 28 — Hypotension can result from various underlying mechanisms, including volume depletion, cardiac dysfunction, autonomic failure, or the effects of medications.",
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK499961/",
+      "domain": "ncbi.nlm.nih.gov"
+     },
+     {
+      "title": "Low blood pressure",
+      "snippet": "What causes low blood pressure? · pregnancy · some medical conditions, like diabetes · some medications · some heart conditions · dehydration.",
+      "link": "https://www.nhsinform.scot/illnesses-and-conditions/a-to-z/low-blood-pressure-hypotension/",
+      "domain": "nhsinform.scot"
+     },
+     {
+      "title": "Low Blood Pressure (Hypotension) | Expert Treatment | URochester Medicine",
+      "snippet": "What Causes Low Blood Pressure? · Dehydration · Heart conditions · Endocrine disorders · Severe infections or allergic reactions · Anemia · Pregnancy ...",
+      "link": "https://www.urmc.rochester.edu/conditions-and-treatments/low-blood-pressure",
+      "domain": "urmc.rochester.edu"
+     }
+    ]
+   }
+  }
+ },
+ "highlights": {
+  "n0": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 144,
+    "end": 150
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 959,
+    "end": 965
+   }
+  ],
+  "n1": [
+   {
+    "turn": 0,
+    "role": "user",
+    "start": 50,
+    "end": 62
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 155,
+    "end": 171
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 967,
+    "end": 983
+   }
+  ],
+  "n2": [
+   {
+    "turn": 0,
+    "role": "user",
+    "start": 146,
+    "end": 162
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 327,
+    "end": 346
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 427,
+    "end": 443
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 405,
+    "end": 424
+   }
+  ],
+  "n3": [
+   {
+    "turn": 0,
+    "role": "user",
+    "start": 174,
+    "end": 193
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 647,
+    "end": 667
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 989,
+    "end": 1009
+   }
+  ],
+  "n4": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 912,
+    "end": 937
+   },
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 516,
+    "end": 582
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 1166,
+    "end": 1191
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 1013,
+    "end": 1038
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 134,
+    "end": 159
+   }
+  ],
+  "n5": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 811,
+    "end": 828
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 1044,
+    "end": 1061
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 1267,
+    "end": 1284
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 894,
+    "end": 911
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 1108,
+    "end": 1125
+   }
+  ],
+  "n6": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 728,
+    "end": 753
+   }
+  ],
+  "n7": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 1199,
+    "end": 1208
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 1423,
+    "end": 1432
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 1382,
+    "end": 1391
+   },
+   {
+    "turn": 3,
+    "role": "user",
+    "start": 278,
+    "end": 287
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 275,
+    "end": 284
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 314,
+    "end": 323
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 570,
+    "end": 579
+   }
+  ],
+  "n8": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 1286,
+    "end": 1295
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 1489,
+    "end": 1498
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 1271,
+    "end": 1279
+   }
+  ],
+  "n9": [
+   {
+    "turn": 0,
+    "role": "assistant",
+    "start": 1309,
+    "end": 1327
+   },
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 1503,
+    "end": 1521
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 1328,
+    "end": 1346
+   }
+  ],
+  "n10": [
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 1289,
+    "end": 1317
+   }
+  ],
+  "n11": [
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 331,
+    "end": 342
+   }
+  ],
+  "n12": [
+   {
+    "turn": 1,
+    "role": "assistant",
+    "start": 491,
+    "end": 503
+   },
+   {
+    "turn": 2,
+    "role": "assistant",
+    "start": 787,
+    "end": 798
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 550,
+    "end": 561
+   },
+   {
+    "turn": 3,
+    "role": "assistant",
+    "start": 765,
+    "end": 777
+   }
+  ]
+ },
+ "key": 74,
+ "role": "backup",
+ "question": "Following initiation of intravenous fluids, which of the following is the most appropriate immediate management?",
+ "options": [
+  "Arrange for transjugular intrahepatic portal vein shunting",
+  "Begin intravenous vasopressin therapy",
+  "Do endotracheal intubation",
+  "Do upper endoscopy",
+  "Insert an esophageal tube for balloon tamponade"
+ ],
+ "selected_option": "D",
+ "correct_option": "C",
+ "answer_correct": false,
+ "model": "openai/gpt-4o-mini",
+ "temperature": 0.0
+}
