@@ -62,10 +62,10 @@ const ChatInput: FC = () => {
     curFrontendMessages.push({
       id: -1,
       parentId: parentId, // last message id
-      content:
-        sendMessage +
-        'I wonder know what is the most appropriate intravenous pharmacotherapy at this time.\n (A) Cefuroxime alone \n(B) Cefuroxime and azithromycin \n(C) Levofloxacin alone \n(D) Levofloxacin and ticarcillin \n(E) Piperacillin-tazobactam',
-      // content: sendMessage,
+      // content:
+      //   sendMessage +
+      //   'I wonder know what is the most appropriate intravenous pharmacotherapy at this time.\n (A) Cefuroxime alone \n(B) Cefuroxime and azithromycin \n(C) Levofloxacin alone \n(D) Levofloxacin and ticarcillin \n(E) Piperacillin-tazobactam',
+      content: sendMessage,
       role: 'user'
     })
     setFrontendMessages(curFrontendMessages)

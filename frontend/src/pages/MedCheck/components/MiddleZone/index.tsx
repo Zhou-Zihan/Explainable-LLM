@@ -80,11 +80,11 @@ const MiddleZone: FC = () => {
   const { curReasoningTuples, curNodeIDList, setCurNodeIDList, curTopNodeIID, setCurTopNodeIID } =
     useStore()
 
-  const [nodes, setNodes] = useState<Node[]>([])
+  const [nodes, setNodes] = useState<ReasoningNode[]>([])
   const [links, setLinks] = useState<any[]>([])
   const [nodeCoors, setNodeCoors] = useState<any[]>([])
 
-  const handleClickedNode = (selected_node: Node) => {
+  const handleClickedNode = (selected_node: ReasoningNode) => {
     console.log('clicked node:', selected_node)
     setCurTopNodeIID(selected_node.id)
     // move the clicked node to the top
@@ -214,7 +214,7 @@ const MiddleZone: FC = () => {
               const key = JSON.stringify(entry)
               if (!contentSet.has(key)) {
                 contentSet.add(key)
-                acc.push({ id, type, content })
+                acc.push({ id, type, content: content })
                 id++
               }
             })
@@ -223,16 +223,18 @@ const MiddleZone: FC = () => {
             const key = JSON.stringify(entry)
             if (!contentSet.has(key)) {
               contentSet.add(key)
-              acc.push({ id, type, content: contents })
+              const temp: ReasoningNode = { id, type, content: contents }
+              acc.push(temp)
               id++
             }
           }
         })
         return acc
       },
-      [] as Array<{ id: number; type: string; content: string }>
+      [] as Array<ReasoningNode>
+      // [] as Array<{ id: number; type: string; content: string }>
     )
-    setNodes(node_list as Node[])
+    setNodes(node_list)
     setCurNodeIDList(node_list.map((node) => node.id))
     setCurTopNodeIID(node_list[0].id)
 

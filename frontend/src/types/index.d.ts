@@ -33,7 +33,7 @@ declare interface HomeState {
   messageIsStreaming: boolean
 }
 
-declare interface Node {
+declare interface ReasoningNode {
   id: number
   type: string
   content: string
