@@ -31,6 +31,23 @@ app = Flask(__name__)
 _log_lock = threading.Lock()
 
 
+class _StripApiPrefix:
+    """The front end calls /api/...; the dev server strips the prefix, and so does this middleware when
+    Flask serves the built front end directly (remote sessions)."""
+
+    def __init__(self, wsgi_app):
+        self.wsgi_app = wsgi_app
+
+    def __call__(self, environ, start_response):
+        path = environ.get("PATH_INFO", "")
+        if path.startswith("/api/"):
+            environ["PATH_INFO"] = path[len("/api"):]
+        return self.wsgi_app(environ, start_response)
+
+
+app.wsgi_app = _StripApiPrefix(app.wsgi_app)
+
+
 def _config():
     return json.loads(CONFIG.read_text())
 

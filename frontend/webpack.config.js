@@ -51,17 +51,18 @@ module.exports = {
   devServer: {
     hot: true,
     open: true,
-    host: '0.0.0.0',
+    host: 'localhost',
     port: 8042,
     historyApiFallback: true, //history路由下避免子页面刷新404
-    proxy: {
-      '/api': {
-        // target: 'http://10.76.0.165:8046/',
+    // webpack-dev-server v5: proxy is an array of rules
+    proxy: [
+      {
+        context: ['/api'],
         target: 'http://localhost:8047/',
         changeOrigin: true,
         pathRewrite: { '^/api': '' }
       }
-    },
+    ],
     client:{
       overlay: false
     }
@@ -80,7 +81,7 @@ module.exports = {
       {
         test: /\.(js|jsx|ts|tsx)$/,
         enforce: 'pre',
-        use: ['babel-loader', 'ts-loader'],
+        use: ['ts-loader'],
         include: path.resolve(__dirname, 'src'),
         exclude: /node_modules/
       },
